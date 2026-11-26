@@ -1,0 +1,45 @@
+@startuml
+title Diagrama de Comunicação — colaboração entre objetos no UC-012 (triagem de risco)
+
+skinparam object {
+  BackgroundColor #F7FAFD
+  BorderColor #2A5D84
+}
+hide circle
+
+object "at1 : Psicologo" as Psi
+object ":Interface" as UI
+object ":ServicoTriagem" as ST
+object ":Atendimento" as At
+object "tri1 : TriagemRisco" as Tri
+object "plano1 : PlanoSeguranca" as Plano
+object "cons1 : Consentimento" as Cons
+object ":ServicoNotificacao" as SN
+object "not1 : Notificacao" as Not
+object ":INotificador" as INot
+object ":ServicoAuditoria" as Aud
+
+Psi --> UI : 1: seleciona sinais
+UI --> ST : 2: registrarTriagem(atendimentoId, sinais)
+ST --> At : 3: localizar(atendimentoId)
+ST --> Tri : 4: classificar(sinais)
+ST --> Tri : 5: definirPlano(medidas)
+Tri --> Plano : 6: new + ativar()
+ST --> Aud : 7: registrar(TRIAGEM_REGISTRADA)
+UI --> ST : 8: encaminhar(triagemId)
+ST --> Cons : 9: estaValido(COMPARTILHAMENTO_RISCO)
+ST --> Tri : 10: encaminhar()
+Tri --> Not : 11: new Notificacao()
+ST --> SN : 12: notificar(destinatario, mensagem, canal)
+SN --> INot : 13: enviar(destinatario, mensagem)
+Not --> Not : 14: situacao = ENVIADA
+ST --> Aud : 15: registrar(ENCAMINHAMENTO_REALIZADO)
+
+note bottom of ST
+  Numeração crescente = ordem das mensagens.
+  Cada mensagem corresponde a uma operação
+  declarada no diagrama de classes.
+  Visão de colaboração (Communication Diagram).
+end note
+
+@enduml

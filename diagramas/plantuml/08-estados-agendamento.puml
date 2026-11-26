@@ -1,0 +1,38 @@
+@startuml
+title Máquina de Estados — ciclo de vida de Agendamento
+
+skinparam state {
+  BackgroundColor #F7FAFD
+  BorderColor #2A5D84
+}
+
+[*] --> Agendado : criar (UC-008)\n[RN-006: vínculo ativo + horário livre]
+
+Agendado --> Confirmado : confirmar()\n[RN-007: participante/autorizado]
+
+Agendado --> Cancelado : cancelar(motivo)\n[RN-008: antes de 2h]
+Agendado --> CancelamentoTardio : cancelar(motivo)\n[RN-008: dentro de 2h]
+
+Confirmado --> Realizado : concluir() /\nregistrar atendimento (UC-010)
+Confirmado --> Cancelado : cancelar(motivo)\n[RN-008: antes de 2h]
+Confirmado --> CancelamentoTardio : cancelar(motivo)\n[RN-008: dentro de 2h]
+Confirmado --> Falta : registrarFalta()\n[após o início sem comparecimento]
+
+Realizado --> [*]
+Cancelado --> [*]
+CancelamentoTardio --> [*]
+Falta --> [*]
+
+Agendado : entry / reservar intervalo
+Confirmado : entry / notificar participantes
+Cancelado : entry / liberar intervalo
+CancelamentoTardio : entry / liberar intervalo e auditar
+Realizado : entry / vincular Atendimento
+Falta : entry / registrar ausência
+
+note right of Confirmado
+  Transições possuem evento, guarda e ação,
+  atendendo à regra de consistência 9 do enunciado.
+end note
+
+@enduml

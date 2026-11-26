@@ -1,0 +1,69 @@
+@startuml
+title Diagrama de Sequência — UC-012 Registrar triagem de risco (inclui UC-019, estende UC-010)
+
+actor "Psicólogo" as Psi
+actor "Serviço externo" as Ext
+participant "Interface" as UI
+participant "ServicoTriagem" as ST
+participant "Atendimento" as At
+participant "TriagemRisco" as Tri
+participant "PlanoSeguranca" as Plano
+participant "Consentimento" as Cons
+participant "ServicoNotificacao" as SN
+participant "Notificacao" as Not
+participant "INotificador" as INot
+participant "ServicoAuditoria" as Aud
+database "BD triagem" as DB
+
+Psi -> UI : seleciona sinais e descreve conceitualmente
+UI -> ST : registrarTriagem(atendimentoId, sinais, descricao)
+ST -> At : localizar(atendimentoId)
+At --> ST : Atendimento finalizado
+ST -> Tri : classificar(sinais)
+Tri -> Tri : aplica RN-011 (sinais -> nivel)
+Tri --> ST : nivel = ALTO
+ST -> Tri : definirPlano(medidas)
+Tri -> Plano : new PlanoSeguranca(medidas)
+Plano -> Plano : ativar()
+ST -> DB : salvar(TriagemRisco, PlanoSeguranca)
+ST -> Aud : registrar(TRIAGEM_REGISTRADA, triagemId)
+Aud --> ST : auditado
+ST --> UI : nível Alto e plano criado
+
+Psi -> UI : solicita encaminhamento (UC-014)
+UI -> ST : encaminhar(triagemId)
+ST -> Cons : estaValido(COMPARTILHAMENTO_RISCO)
+Cons --> ST : resultado + versaoTermo
+
+alt consentimento válido (RN-012, RN-018)
+  ST -> Tri : encaminhar()
+  Tri -> Not : new Notificacao(destinatario, canal)
+  ST -> SN : notificar(destinatario, mensagem, canal)
+  SN -> INot : enviar(destinatario, mensagem)
+  INot -> Ext : entrega por e-mail/SMS/push
+  Ext --> INot : confirmation
+  INot --> SN : true
+  SN -> Not : situacao = ENVIADA
+  ST -> Aud : registrar(ENCAMINHAMENTO_REALIZADO)
+  ST --> UI : notificação enviada
+else consentimento revogado ou inválido
+  ST -> Aud : registrar(ENCAMINHAMENTO_BLOQUEADO)
+  ST --> UI : envio bloqueado; triagem mantida
+  UI --> Psi : motivo exibido sem expor dado clínico
+end
+
+alt falha do serviço externo
+  Ext --> INot : erro de entrega
+  Not -> Not : registrarFalha(motivo)
+  Not -> Not : reagendar()
+  ST -> Aud : registrar(NOTIFICACAO_FALHA)
+end
+
+note over Tri, Cons
+  Mesmo com consentimento inválido, a
+  triagem é registrada (RN-012) e a
+  tentativa é auditada (RN-013).
+  Nenhum dado real de paciente trafega.
+end note
+
+@enduml

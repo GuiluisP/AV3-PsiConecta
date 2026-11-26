@@ -1,0 +1,206 @@
+@startuml
+title DER lógico — PsiConecta (modelo relacional)
+
+hide circle
+skinparam linetype ortho
+skinparam entity {
+  BackgroundColor #F7FAFD
+  BorderColor #2A5D84
+}
+
+entity PERFIL {
+  * id : BIGINT <<PK>>
+  * nome : VARCHAR(80) <<UNIQUE>>
+  descricao : VARCHAR(255)
+}
+
+entity PERMISSAO {
+  * id : BIGINT <<PK>>
+  * codigo : VARCHAR(80) <<UNIQUE>>
+  descricao : VARCHAR(255)
+}
+
+entity PERFIL_PERMISSAO {
+  * perfil_id : BIGINT <<PK, FK>>
+  * permissao_id : BIGINT <<PK, FK>>
+}
+
+entity USUARIO {
+  * id : BIGINT <<PK>>
+  * perfil_id : BIGINT <<FK>>
+  * email : VARCHAR(255) <<UNIQUE>>
+  * senha_hash : VARCHAR(255)
+  tentativas_login : INT
+  ativo : BOOLEAN
+  bloqueado : BOOLEAN
+  criado_em : DATETIME
+  atualizado_em : DATETIME
+}
+
+entity PESSOA {
+  * id : BIGINT <<PK>>
+  * nome : VARCHAR(150)
+  codigo_externo : VARCHAR(60)
+  * tipo : ENUM(PROFISSIONAL, CLIENTE)
+  criado_em : DATETIME
+}
+
+entity PROFISSIONAL {
+  * id : BIGINT <<PK, FK>>
+  * area_atuacao_id : BIGINT <<FK>>
+  * registro_profissional : VARCHAR(30) <<UNIQUE>>
+  ativo : BOOLEAN
+}
+
+entity PSICOLOGO {
+  * id : BIGINT <<PK, FK>>
+  especialidades : VARCHAR(255)
+  carga_horaria : INT
+  modalidade : VARCHAR(40)
+}
+
+entity CLIENTE {
+  * id : BIGINT <<PK, FK>>
+  * situacao : ENUM(ATIVO, INATIVO, SUSPENSO)
+}
+
+entity AREA_ATUACAO {
+  * id : BIGINT <<PK>>
+  * nome : VARCHAR(100) <<UNIQUE>>
+  codigo : VARCHAR(20) <<UNIQUE>>
+}
+
+entity VINCULO {
+  * id : BIGINT <<PK>>
+  * psicologo_id : BIGINT <<FK>>
+  * cliente_id : BIGINT <<FK>>
+  * inicio : DATE
+  fim : DATE
+  * situacao : ENUM(ATIVO, ENCERRADO)
+  ativo_virtual : TINYINT <<GERADO>>
+}
+
+entity DISPONIBILIDADE {
+  * id : BIGINT <<PK>>
+  * psicologo_id : BIGINT <<FK>>
+  dia_semana : TINYINT
+  hora_inicio : TIME
+  hora_fim : TIME
+  recorrente : BOOLEAN
+  vigente_ate : DATE
+}
+
+entity AGENDAMENTO {
+  * id : BIGINT <<PK>>
+  * vinculo_id : BIGINT <<FK>>
+  * psicologo_id : BIGINT <<FK>>
+  * cliente_id : BIGINT <<FK>>
+  disponibilidade_id : BIGINT <<FK>>
+  * inicio : DATETIME
+  * fim : DATETIME
+  * situacao : ENUM(AGENDADO, CONFIRMADO, REALIZADO, CANCELADO, CANCELAMENTO_TARDIO, FALTA)
+  motivo_cancelamento : VARCHAR(255)
+  origem : VARCHAR(40)
+  criado_em : DATETIME
+}
+
+entity ATENDIMENTO {
+  * id : BIGINT <<PK>>
+  * agendamento_id : BIGINT <<FK, UNIQUE>>
+  resumo_conceitual : TEXT
+  * situacao : ENUM(RASCUNHO, FINALIZADO, ARQUIVADO)
+  iniciado_em : DATETIME
+  finalizado_em : DATETIME
+}
+
+entity REGISTRO_EVOLUCAO {
+  * id : BIGINT <<PK>>
+  * atendimento_id : BIGINT <<FK>>
+  * descricao_conceitual : TEXT
+  criado_em : DATETIME
+}
+
+entity TRIAGEM_RISCO {
+  * id : BIGINT <<PK>>
+  * atendimento_id : BIGINT <<FK, UNIQUE>>
+  sinais : JSON
+  descricao_conceitual : TEXT
+  * nivel : ENUM(BAIXO, MODERADO, ALTO)
+  * situacao : ENUM(ABERTA, PLANO_DEFINIDO, ENCAMINHADA, ENCERRADA)
+  regra_versao : VARCHAR(20)
+  criado_em : DATETIME
+}
+
+entity PLANO_SEGURANCA {
+  * id : BIGINT <<PK>>
+  * triagem_id : BIGINT <<FK, UNIQUE>>
+  medidas : JSON
+  contatos_autorizados : JSON
+  ativo : BOOLEAN
+  revisado_em : DATETIME
+}
+
+entity CONSENTIMENTO {
+  * id : BIGINT <<PK>>
+  * cliente_id : BIGINT <<FK>>
+  * tipo : ENUM(COMPARTILHAMENTO_RISCO, NOTIFICACAO, TELEATENDIMENTO)
+  ativo : BOOLEAN
+  concedido_em : DATETIME
+  revogado_em : DATETIME
+  * versao_termo : VARCHAR(20)
+}
+
+entity NOTIFICACAO {
+  * id : BIGINT <<PK>>
+  triagem_id : BIGINT <<FK>>
+  * destinatario : VARCHAR(255)
+  * canal : ENUM(EMAIL, SMS, PUSH)
+  conteudo : TEXT
+  * situacao : ENUM(PENDENTE, ENVIADA, FALHA)
+  tentativas : INT
+  criado_em : DATETIME
+}
+
+entity DOCUMENTO {
+  * id : BIGINT <<PK>>
+  * cliente_id : BIGINT <<FK>>
+  * titulo : VARCHAR(150)
+  tipo : VARCHAR(60)
+  * uri : VARCHAR(512)
+  criado_em : DATETIME
+}
+
+entity AUDITORIA {
+  * id : BIGINT <<PK>>
+  ator_id : BIGINT <<FK>>
+  * acao : VARCHAR(80)
+  * entidade : VARCHAR(80)
+  entidade_id : BIGINT
+  detalhes : JSON
+  ip_mascarado : VARCHAR(64)
+  * criado_em : DATETIME
+}
+
+PERFIL ||--o{ PERFIL_PERMISSAO : possui
+PERMISSAO ||--o{ PERFIL_PERMISSAO : pertence
+PERFIL ||--o{ USUARIO : atribui
+USUARIO ||--o| PROFISSIONAL : identidade
+AREA_ATUACAO ||--o{ PROFISSIONAL : classifica
+PESSOA ||--o| PROFISSIONAL : especializa
+PESSOA ||--o| CLIENTE : especializa
+PROFISSIONAL ||--o| PSICOLOGO : especializa
+PROFISSIONAL ||--o{ VINCULO : possui
+CLIENTE ||--o{ VINCULO : participa
+PSICOLOGO ||--o{ DISPONIBILIDADE : publica
+VINCULO ||--o{ AGENDAMENTO : gera
+DISPONIBILIDADE ||--o{ AGENDAMENTO : origem
+AGENDAMENTO ||--o| ATENDIMENTO : registra
+ATENDIMENTO ||--|{ REGISTRO_EVOLUCAO : compoe
+ATENDIMENTO ||--o| TRIAGEM_RISCO : avalia
+TRIAGEM_RISCO ||--o| PLANO_SEGURANCA : compoe
+CLIENTE ||--o{ CONSENTIMENTO : possui
+TRIAGEM_RISCO ||--o{ NOTIFICACAO : gera
+CLIENTE ||--o{ DOCUMENTO : agrega
+USUARIO ||--o{ AUDITORIA : realiza
+
+@enduml

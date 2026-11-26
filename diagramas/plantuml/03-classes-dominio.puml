@@ -1,0 +1,305 @@
+@startuml
+title Diagrama de Classes de Domínio — PsiConecta
+
+skinparam classAttributeIconSize 0
+skinparam class {
+  BackgroundColor #F7FAFD
+  BorderColor #2A5D84
+  ArrowColor #2A5D84
+}
+hide circle
+
+interface IRepositorio<T> {
+  + salvar(entidade: T): T
+  + buscarPorId(id: Long): T
+  + listar(): List<T>
+}
+
+interface INotificador {
+  + enviar(destinatario: String, mensagem: String): boolean
+}
+
+interface IAuditavel {
+  + registrar(acao: String, detalhes: String): void
+}
+
+class EmailNotificador <<service>> {
+  + enviar(destinatario: String, mensagem: String): boolean
+}
+class SmsNotificador <<service>> {
+  + enviar(destinatario: String, mensagem: String): boolean
+}
+class PushNotificador <<service>> {
+  + enviar(destinatario: String, mensagem: String): boolean
+}
+INotificador <|.. EmailNotificador
+INotificador <|.. SmsNotificador
+INotificador <|.. PushNotificador
+
+enum NivelRisco {
+  BAIXO
+  MODERADO
+  ALTO
+}
+enum SituacaoAgendamento {
+  AGENDADO
+  CONFIRMADO
+  REALIZADO
+  CANCELADO
+  CANCELAMENTO_TARDIO
+  FALTA
+}
+enum SituacaoAtendimento {
+  RASCUNHO
+  FINALIZADO
+  ARQUIVADO
+}
+enum TipoConsentimento {
+  COMPARTILHAMENTO_RISCO
+  NOTIFICACAO
+  TELEATENDIMENTO
+}
+
+abstract class Pessoa {
+  - id: Long
+  - nome: String
+  - codigoExterno: String
+  - criadoEm: DateTime
+  + atualizarNome(nome: String): void
+}
+
+abstract class Profissional {
+  - registroProfissional: String
+  - ativo: Boolean
+  + atualizarPerfil(dados: PerfilProfissional): void
+  + inativar(): void
+}
+
+class Psicologo {
+  - especialidades: String
+  - cargaHoraria: Integer
+  - modalidade: String
+  + definirDisponibilidade(inicio: Time, fim: Time, dia: Integer): Disponibilidade
+  + vincularCliente(cliente: Cliente): Vinculo
+  + registrarAtendimento(ag: Agendamento): Atendimento
+}
+
+class Cliente {
+  - situacao: SituacaoCliente
+  + atualizarSituacao(situacao: SituacaoCliente): void
+  + concederConsentimento(tipo: TipoConsentimento, versaoTermo: String): Consentimento
+  + revogarConsentimento(tipo: TipoConsentimento): void
+  + consentimentoValido(tipo: TipoConsentimento): boolean
+}
+
+Pessoa <|-- Profissional
+Profissional <|-- Psicologo
+Pessoa <|-- Cliente
+
+class Usuario {
+  - id: Long
+  - email: String
+  - senhaHash: String
+  - tentativasLogin: Integer
+  - ativo: Boolean
+  - bloqueado: Boolean
+  + autenticar(email: String, senha: String): Sessao
+  + bloquear(): void
+  + ativar(): void
+  + alterarSenha(novaSenha: String): void
+}
+
+class Permissao {
+  - id: Long
+  - codigo: String
+  - descricao: String
+  + possuiCodigo(codigo: String): boolean
+}
+
+class Perfil {
+  - id: Long
+  - nome: String
+  - descricao: String
+  + adicionarPermissao(p: Permissao): void
+  + removerPermissao(p: Permissao): void
+  + possuiPermissao(codigo: String): boolean
+}
+
+Profissional "1" -- "1" Usuario : identidade >
+Perfil "1" -- "0..*" Usuario : atribui >
+Perfil o-- "1..*" Permissao : agrega
+
+class AreaAtuacao {
+  - id: Long
+  - nome: String
+  - codigo: String
+}
+AreaAtuacao "1" -- "0..*" Profissional : classifica >
+
+class Vinculo {
+  - id: Long
+  - inicio: DateTime
+  - fim: DateTime
+  - situacao: SituacaoVinculo
+  + ativar(): void
+  + encerrar(motivo: String): void
+}
+Psicologo "1" -- "0..*" Vinculo : possui >
+Cliente "1" -- "0..*" Vinculo : participa >
+note right of Vinculo
+  Classe de associação que resolve
+  a relação N:N entre Psicólogo e Cliente.
+  RN-005: no máximo 1 vínculo ativo
+  por cliente.
+end note
+
+class Disponibilidade {
+  - id: Long
+  - diaSemana: Integer
+  - horaInicio: Time
+  - horaFim: Time
+  - recorrente: Boolean
+  - vigenteAte: Date
+  + conflitaCom(inicio: DateTime, fim: DateTime): boolean
+}
+Psicologo "1" -- "0..*" Disponibilidade : publica >
+
+class Agendamento {
+  - id: Long
+  - inicio: DateTime
+  - fim: DateTime
+  - situacao: SituacaoAgendamento
+  - motivoCancelamento: String
+  - origem: String
+  + confirmar(): void
+  + cancelar(motivo: String): void
+  + registrarFalta(): void
+  + concluir(): void
+}
+Vinculo "1" -- "0..*" Agendamento : gera >
+Disponibilidade "1" -- "0..*" Agendamento : origem >
+Agendamento "1" ..> SituacaoAgendamento : usa
+
+class Atendimento {
+  - id: Long
+  - resumoConceitual: String
+  - situacao: SituacaoAtendimento
+  - iniciadoEm: DateTime
+  - finalizadoEm: DateTime
+  + adicionarEvolucao(texto: String): void
+  + finalizar(): void
+  + arquivar(): void
+}
+Agendamento "1" -- "0..1" Atendimento : registra >
+Atendimento "1" ..> SituacaoAtendimento : usa
+
+class RegistroEvolucao {
+  - id: Long
+  - descricaoConceitual: String
+  - criadoEm: DateTime
+}
+Atendimento *-- "1..*" RegistroEvolucao : compõe
+
+class TriagemRisco {
+  - id: Long
+  - sinais: List<String>
+  - descricaoConceitual: String
+  - nivel: NivelRisco
+  - situacao: SituacaoTriagem
+  - criadoEm: DateTime
+  + classificar(sinais: List<String>): NivelRisco
+  + definirPlano(medidas: List<String>): PlanoSeguranca
+  + encaminhar(): Notificacao
+  + encerrar(): void
+}
+Atendimento "1" -- "0..1" TriagemRisco : avalia >
+TriagemRisco "1" ..> NivelRisco : usa
+
+class PlanoSeguranca {
+  - id: Long
+  - medidas: List<String>
+  - contatosAutorizados: List<String>
+  - ativo: Boolean
+  - revisadoEm: DateTime
+  + atualizar(medidas: List<String>): void
+  + ativar(): void
+}
+TriagemRisco *-- "0..1" PlanoSeguranca : compõe
+
+class Consentimento {
+  - id: Long
+  - tipo: TipoConsentimento
+  - ativo: Boolean
+  - concedidoEm: DateTime
+  - revogadoEm: DateTime
+  - versaoTermo: String
+  + estaValido(tipo: TipoConsentimento): boolean
+  + renovar(versaoTermo: String): void
+}
+Cliente *-- "0..*" Consentimento : possui >
+Consentimento "1" ..> TipoConsentimento : usa
+
+class Notificacao {
+  - id: Long
+  - destinatario: String
+  - canal: String
+  - conteudo: String
+  - situacao: SituacaoNotificacao
+  - tentativas: Integer
+  + enviar(): boolean
+  + registrarFalha(motivo: String): void
+  + reagendar(): void
+}
+TriagemRisco "1" -- "0..*" Notificacao : gera >
+Notificacao ..> INotificador : usa >
+
+class Documento {
+  - id: Long
+  - titulo: String
+  - tipo: String
+  - uri: String
+  - criadoEm: DateTime
+}
+Cliente o-- "0..*" Documento : agrega
+
+class Auditoria {
+  - id: Long
+  - acao: String
+  - entidade: String
+  - entidadeId: Long
+  - atorId: Long
+  - ipMascarado: String
+  - criadoEm: DateTime
+  - detalhes: String
+}
+Usuario "1" -- "0..*" Auditoria : realiza >
+Auditoria ..|> IAuditavel
+
+class ServicoAutorizacao <<service>> {
+  + pode(atorId: Long, codigo: String, entidade: String): boolean
+}
+class ServicoAuditoria <<service>> {
+  + registrar(atorId: Long, acao: String, entidade: String, entidadeId: Long, detalhes: String): void
+}
+class ServicoNotificacao <<service>> {
+  + notificar(destinatario: String, mensagem: String, canal: String): Notificacao
+}
+class ServicoTriagem <<service>> {
+  + avaliar(sinais: List<String>): NivelRisco
+  + encaminhar(triagem: TriagemRisco): Notificacao
+}
+
+ServicoAutorizacao ..> Perfil : consulta >
+ServicoAuditoria ..> Auditoria : persiste >
+ServicoNotificacao ..> INotificador : delega >
+ServicoTriagem ..> TriagemRisco : coordena >
+ServicoTriagem ..> Consentimento : valida >
+
+note bottom of Psicologo
+  Herança: Pessoa -> Profissional -> Psicologo
+  Polimorfismo: INotificador tem 3 implementações.
+  Composição: Atendimento/RegistroEvolucao e
+  TriagemRisco/PlanoSeguranca.
+end note
+
+@enduml

@@ -1,0 +1,53 @@
+@startuml
+title Diagrama de Componentes — PsiConecta
+
+skinparam componentStyle uml2
+skinparam component {
+  BackgroundColor #F7FAFD
+  BorderColor #2A5D84
+}
+
+component "API REST /api/v1\n(OpenAPI)" as API
+component "Serviços de Aplicação\n(Agenda, Triagem, Usuário)" as APP
+component "Núcleo de Domínio\n(Entidades e regras)" as DOM
+component "Autenticação / RBAC" as AUTH
+component "Serviço de Auditoria" as AUD
+
+interface "IRepositorio<T>" as IREPO
+interface "INotificador" as INOT
+interface "IAuditavel" as IAUD
+
+component "Repositório MySQL" as REPO
+component "Adaptador E-mail" as MAIL
+component "Adaptador SMS" as SMS
+component "Adaptador Push" as PUSH
+component "Armazenamento de Documentos\n(cifrado)" as DOC
+
+database "MySQL 8" as DB
+component "Provedor externo\nE-mail/SMS" as EXT
+
+API --> APP : invoca
+API --> AUTH : valida token
+APP --> DOM : coordena
+APP --> AUD : registra eventos
+APP --> IREPO : usa
+APP --> INOT : usa
+AUTH --> DOM : consulta Perfil/Usuario
+AUD ..|> IAUD
+IREPO <|.. REPO
+INOT <|.. MAIL
+INOT <|.. SMS
+INOT <|.. PUSH
+REPO --> DB : JDBC/TLS
+MAIL --> EXT
+SMS --> EXT
+PUSH --> EXT
+APP --> DOC : URI cifrada
+
+note right of DOM
+  O domínio conhece apenas interfaces.
+  Trocar MySQL ou o provedor de
+  notificação não altera as regras.
+end note
+
+@enduml

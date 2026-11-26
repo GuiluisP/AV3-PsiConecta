@@ -1,0 +1,55 @@
+@startuml
+title Diagrama de Pacotes — organização lógica e dependências
+
+skinparam package {
+  BackgroundColor #F7FAFD
+  BorderColor #2A5D84
+}
+
+package "Interface" as P1 {
+  [Web / Mobile] as Web
+  [API REST /api/v1] as Api
+}
+
+package "Aplicação" as P2 {
+  [Serviços de caso de uso] as UC
+  [ServicoAgenda] as SA
+  [ServicoTriagem] as ST
+  [ServicoNotificacao] as SN
+}
+
+package "Domínio" as P3 {
+  [Entidades de negócio] as Ent
+  [Contratos: IRepositorio, INotificador, IAuditavel] as Contratos
+}
+
+package "Segurança" as P4 {
+  [Autenticação e RBAC] as Auth
+  [Auditoria] as Aud
+}
+
+package "Infraestrutura" as P5 {
+  [Repositórios MySQL] as Repo
+  [Adaptadores de notificação] as Adapt
+  [Armazenamento de documentos] as Storage
+}
+
+package "Integração" as P6 {
+  [Provedor e-mail/SMS/push] as Ext
+}
+
+P1 ..> P2 : usa serviços
+P2 ..> P3 : depende de entidades e contratos
+P2 ..> P4 : solicita autorização e auditoria
+P4 ..> P3 : consulta Perfil e Auditoria
+P5 ..|> P3 : realiza IRepositorio / INotificador
+P5 ..> P6 : integra provedor externo
+P1 ..> P4 : sessão e permissões na interface
+
+note right of P3
+  Regra RNF-010: Domínio não depende
+  de Infraestrutura nem de Interface.
+  Dependências apontam para dentro.
+end note
+
+@enduml

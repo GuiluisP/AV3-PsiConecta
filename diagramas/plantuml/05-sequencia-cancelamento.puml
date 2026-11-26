@@ -1,0 +1,48 @@
+@startuml
+title Diagrama de Sequência — UC-009 Confirmar/cancelar sessão
+
+actor "Psicólogo / Cliente / Administrador" as Ator
+participant "Interface" as UI
+participant "ServicoAutorizacao" as Auth
+participant "ServicoAgenda" as SA
+participant "Agendamento" as Ag
+participant "ServicoAuditoria" as Aud
+database "BD agendamento" as DB
+
+Ator -> UI : solicita cancelar(agendamentoId, motivo)
+UI -> Auth : pode(atorId, "AGENDA.CANCELAR", "Agendamento")
+Auth -> DB : buscar vínculo do agendamento
+DB --> Auth : participantes
+Auth --> UI : autorizado / negado
+
+alt participante do vínculo ou administrador (RN-007)
+  UI -> SA : cancelar(agendamentoId, motivo, agora)
+  SA -> Ag : cancelar(motivo)
+
+  alt agora <= inicio - 2 horas (RN-008)
+    Ag -> Ag : situacao = CANCELADO
+    SA -> DB : atualizar(Agendamento)
+    SA -> Aud : registrar(AGENDAMENTO_CANCELADO)
+    SA --> UI : cancelado e horário liberado
+  else agora > inicio - 2 horas
+    Ag -> Ag : situacao = CANCELAMENTO_TARDIO
+    SA -> DB : atualizar(Agendamento)
+    SA -> Aud : registrar(CANCELAMENTO_TARDIO)
+    SA --> UI : cancelamento registrado fora do prazo
+  end
+
+  UI --> Ator : resultado e situação atual
+else ator não autorizado
+  UI --> Ator : operação negada
+  UI -> Aud : registrar(ACESSO_NEGADO)
+end
+
+opt não comparecimento
+  Ator -> UI : registrar falta
+  UI -> SA : registrarFalta(agendamentoId)
+  SA -> Ag : registrarFalta()
+  Ag -> Ag : situacao = FALTA
+  SA -> Aud : registrar(FALTA_REGISTRADA)
+end
+
+@enduml

@@ -1,0 +1,68 @@
+# AV3 — Dossiê de Modelagem Orientada a Objetos
+
+**Projeto:** PsiConecta — plataforma unificada para psicólogos de diferentes áreas de atuação  
+**Unidade curricular:** Modelagem Orientada a Objetos  
+**Valor:** AV3 — 10,0 pontos  
+**Status:** dossiê completo e rastreável (versão 1.0)
+
+> Este pacote contém a especificação modelada do sistema. **Não há implementação nem dados reais de pacientes.** Todos os nomes de integrantes são marcadores `[Aluno 1]` … `[Aluno 5]` e devem ser substituídos antes da entrega.
+
+---
+
+## 1. O que está aqui
+
+| Pasta / arquivo | Conteúdo |
+|---|---|
+| `DOSSIE-COMPLETO.md` | **Versão única consolidada** de todos os 13 capítulos, pronta para leitura/entrega como documento único |
+| `dossie/00-capa-e-resumo.md` | Capa, resumo executivo e identificação da equipe |
+| `dossie/01-contexto-e-escopo.md` | Contexto, situação-problema, objetivo, fronteiras, premissas e restrições |
+| `dossie/02-stakeholders-glossario.md` | Mapa de stakeholders, atores e glossário do domínio |
+| `dossie/03-requisitos-e-regras.md` | RF, RNF, RN, histórias de usuário, critérios de aceite e testes conceituais |
+| `dossie/04-casos-de-uso.md` | Catálogo e especificações textuais dos casos de uso |
+| `dossie/05-modelo-de-dominio.md` | Classes, responsabilidades, princípios OO e decisões de modelagem |
+| `dossie/06-diagramas-comportamentais.md` | Sequência, comunicação, atividades e máquinas de estados |
+| `dossie/07-arquitetura.md` | Pacotes, componentes, implantação e decisões arquiteturais (ISO/IEC/IEEE 42010:2022) |
+| `dossie/08-persistencia.md` | DER, modelo relacional, dicionário de dados, mapeamento objeto-relacional |
+| `dossie/09-qualidade-e-normas.md` | Plano ISO/IEC 25010:2023, qualidade em uso e aplicação das normas |
+| `dossie/10-processo-e-capacidade.md` | Autoavaliação ISO/IEC 330xx + ciclo de vida ISO/IEC/IEEE 12207:2026 |
+| `dossie/11-rastreabilidade.md` | Matriz de rastreabilidade e verificação de consistência |
+| `dossie/12-conclusao-e-referencias.md` | Conclusão, limitações, próximos passos e referências |
+| `diagramas/plantuml/*.puml` | **Fontes editáveis** de todos os diagramas UML e do DER |
+| `diagramas/exportados/*.svg` | Exportações legíveis (vetoriais) dos diagramas |
+| `persistencia/ddl-mysql.sql` | Script DDL MySQL 8 com PK, FK, UNIQUE, CHECK e índices |
+| `pitch/roteiro.md` | Roteiro de vídeo com falas, tempos e responsáveis |
+| `pitch/slides.md` | Slides Marp prontos para gravação/exportação |
+| `relatorio-equipe/funcoes-e-atuacao.md` | Função de cada integrante e atuação em todas as etapas |
+| `checklist-final.md` | Checklist do item 21 do enunciado com evidências |
+
+## 2. Como abrir os diagramas
+
+Os arquivos `.puml` são texto puro e podem ser editados em qualquer editor. Para visualizar:
+
+- **VS Code:** instale a extensão *PlantUML Language Support* + *PlantUML: Preview*;
+- **Online:** cole o conteúdo em <https://www.plantuml.com/plantuml/>;
+- **Exportações prontas:** abra os `.svg` em `diagramas/exportados/` (qualquer navegador);
+- **CLI (opcional):** `java -jar plantuml.jar -tsvg diagramas/plantuml/*.puml`.
+
+## 3. Antes de entregar
+
+1. Substitua `[Aluno 1]` … `[Aluno 5]` pelos nomes reais em `dossie/00-capa-e-resumo.md`, `relatorio-equipe/funcoes-e-atuacao.md` e `pitch/roteiro.md`.
+2. Confirme a turma, o professor e a data no resumo.
+3. Grave o vídeo com **pelo menos dois alunos falando**, usando `pitch/roteiro.md` e `pitch/slides.md`.
+4. Publique esta pasta em um repositório (pastas organizadas + README + histórico de versões), conforme o item 15 do enunciado.
+5. Anexe as exportações legíveis dos diagramas ao dossiê ou referencie os `.svg`.
+
+## 4. Convenção de identificadores
+
+| Prefixo | Significado | Exemplo |
+|---|---|---|
+| `RF-` | Requisito funcional | `RF-012` |
+| `RNF-` | Requisito não funcional | `RNF-003` |
+| `RN-` | Regra de negócio | `RN-012` |
+| `H-` | História de usuário | `H-04` |
+| `UC-` | Caso de uso | `UC-012` |
+| `CT-` | Teste conceitual | `CT-07` |
+| `Q-` | Critério de qualidade | `Q-06` |
+| `PR-` | Processo avaliado | `PR-03` |
+
+A matriz em `dossie/11-rastreabilidade.md` liga todos esses identificadores a classes, mensagens, tabelas e evidências.

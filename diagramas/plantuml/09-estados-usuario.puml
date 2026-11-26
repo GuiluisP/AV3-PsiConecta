@@ -1,0 +1,32 @@
+@startuml
+title Máquina de Estados — ciclo de vida de Usuario
+
+skinparam state {
+  BackgroundColor #F7FAFD
+  BorderColor #2A5D84
+}
+
+[*] --> Criado : cadastrar (UC-002)
+
+Criado --> Ativo : ativar()\n[administrador]
+Criado --> Inativo : inativar()\n[administrador]
+
+Ativo --> Bloqueado : bloquear()\n[RN-002: 3 falhas consecutivas]
+Ativo --> Inativo : inativar()\n[administrador / desligamento]
+
+Bloqueado --> Ativo : desbloquear()\n[somente administrador]
+Bloqueado --> Inativo : inativar()\n[administrador]
+
+Inativo --> [*]
+
+Criado : entry / gerar senhaHash com salt
+Ativo : entry / liberar autenticação
+Bloqueado : entry / negar LOGIN e auditar
+Inativo : entry / preservar auditoria (RN-015)
+
+note right of Bloqueado
+  Estado Bloqueado não expõe senha
+  e só é revertido por administrador (RN-014).
+end note
+
+@enduml

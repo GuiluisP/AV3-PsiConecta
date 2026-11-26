@@ -1,0 +1,48 @@
+@startuml
+title Diagrama de Sequência — UC-001 Autenticar-se
+
+actor "Usuário" as Usr
+participant "Interface Web" as UI
+participant "ServicoAutenticacao" as SA
+participant "Usuario" as U
+participant "Perfil" as Perfil
+participant "ServicoAuditoria" as Aud
+database "BD usuario" as DB
+
+Usr -> UI : informa e-mail e senha
+UI -> SA : autenticar(email, senha)
+SA -> DB : buscarPorEmail(email)
+DB --> SA : registro com senhaHash
+
+alt credenciais válidas e conta ativa
+  SA -> U : autenticar(email, senha)
+  U -> U : valida senhaHash (RN-001)
+  U --> SA : Sessao
+  SA -> Perfil : possuiPermissao(codigo)
+  Perfil --> SA : conjunto de permissões
+  SA -> Aud : registrar(LOGIN, atorId, ip)
+  Aud --> SA : auditado
+  SA --> UI : sessão autorizada
+  UI --> Usr : painel inicial do perfil
+else senha inválida
+  SA -> U : autenticar(email, senha)
+  U -> U : tentativasLogin++ (RN-002)
+  SA -> Aud : registrar(LOGIN_FALHA, atorId, ip)
+  alt tentativasLogin >= 3
+    U -> U : bloquear()
+    Aud -> Aud : registrar(BLOQUEIO_AUTO)
+    SA --> UI : conta bloqueada (orienta contatar administrador)
+  else menos de 3 tentativas
+    SA --> UI : credenciais inválidas (mensagem genérica)
+  end
+else conta bloqueada ou inativa
+  SA --> UI : acesso negado (RN-001)
+  SA -> Aud : registrar(ACESSO_NEGADO)
+end
+
+note over U, Aud
+  Nenhuma senha em texto puro é retornada
+  ou gravada em log (RN-014, RNF-001, RNF-009).
+end note
+
+@enduml

@@ -1,0 +1,92 @@
+@startuml
+title Diagrama de Casos de Uso — PsiConecta
+
+left to right direction
+skinparam actorStyle awesome
+skinparam usecase {
+  BackgroundColor #F4F9FD
+  BorderColor #2A5D84
+}
+
+actor "Usuário autenticado" as User
+actor "Administrador" as Admin
+actor "Psicólogo" as Psi
+actor "Atendente" as Atend
+actor "Cliente / paciente" as Cliente
+actor "Serviço externo" as Ext
+
+Admin --|> User
+Psi --|> User
+Atend --|> User
+Cliente --|> User
+
+rectangle "PsiConecta" {
+  usecase "UC-001\nAutenticar-se" as UC01
+  usecase "UC-002\nGerenciar usuários" as UC02
+  usecase "UC-003\nGerenciar perfis e permissões" as UC03
+  usecase "UC-004\nGerenciar profissional" as UC04
+  usecase "UC-005\nGerenciar cliente/paciente" as UC05
+  usecase "UC-006\nGerenciar vínculo" as UC06
+  usecase "UC-007\nDefinir disponibilidade" as UC07
+  usecase "UC-008\nAgendar sessão" as UC08
+  usecase "UC-009\nConfirmar / cancelar sessão" as UC09
+  usecase "UC-010\nRegistrar atendimento" as UC10
+  usecase "UC-011\nConsultar histórico" as UC11
+  usecase "UC-012\nRegistrar triagem de risco\n(INOVAÇÃO)" as UC12
+  usecase "UC-013\nGerenciar consentimento" as UC13
+  usecase "UC-014\nEncaminhar notificação de risco" as UC14
+  usecase "UC-015\nConsultar auditoria" as UC15
+  usecase "UC-016\nGerar indicadores agregados" as UC16
+  usecase "UC-017\nGerenciar documentos" as UC17
+  usecase "UC-018\nVerificar disponibilidade" as UC18
+  usecase "UC-019\nVerificar consentimento" as UC19
+}
+
+User --> UC01
+
+Admin --> UC02
+Admin --> UC03
+Admin --> UC04
+Admin --> UC05
+Admin --> UC06
+Admin --> UC09
+Admin --> UC11
+Admin --> UC15
+Admin --> UC16
+Admin --> UC17
+
+Psi --> UC04
+Psi --> UC06
+Psi --> UC07
+Psi --> UC08
+Psi --> UC09
+Psi --> UC10
+Psi --> UC11
+Psi --> UC12
+Psi --> UC13
+Psi --> UC17
+Psi --> UC19
+
+Atend --> UC04
+Atend --> UC05
+Atend --> UC08
+Atend --> UC17
+
+Cliente --> UC09
+Cliente --> UC11
+Cliente --> UC13
+
+Ext --> UC14
+
+UC08 ..> UC18 : <<include>>
+UC12 ..> UC19 : <<include>>
+UC12 ..> UC10 : <<extend>>\nsinais de risco observados
+UC14 ..> UC12 : <<extend>>\nrisco alto e consentimento válido
+
+note bottom of UC12
+  UC-012 depende de UC-019
+  (consentimento vigente) e
+  alimenta UC-014 (encaminhamento).
+end note
+
+@enduml

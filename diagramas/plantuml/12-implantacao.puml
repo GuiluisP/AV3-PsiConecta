@@ -1,0 +1,65 @@
+@startuml
+title Diagrama de Implantação — ambiente de execução do PsiConecta
+
+skinparam node {
+  BackgroundColor #F7FAFD
+  BorderColor #2A5D84
+}
+
+node "Dispositivo do usuário\n(navegador / app móvel)" as CL {
+  artifact "Cliente Web/Mobile" as SPA
+}
+
+node "Gateway / Balanceador" as GW {
+  artifact "TLS 1.2+ / WAF" as TLS
+}
+
+node "Servidor de Aplicação — instância A" as APP1 {
+  artifact "API REST v1" as API1
+  artifact "Serviços de domínio" as SVC1
+}
+
+node "Servidor de Aplicação — instância B" as APP2 {
+  artifact "API REST v1" as API2
+  artifact "Serviços de domínio" as SVC2
+}
+
+node "Servidor de Banco de Dados" as DBNODE {
+  artifact "MySQL 8 (primário)\nInnoDB + FK + CHECK" as DB
+  artifact "Réplica de leitura\n(consultas de agenda)" as REPL
+  artifact "Backup diário" as BKP
+}
+
+node "Armazenamento de objetos" as OBJ {
+  artifact "Documentos administrativos\nAES-256 em repouso" as DOC
+}
+
+node "Ambiente externo" as EXTNODE {
+  artifact "Provedor e-mail/SMS/push" as PROV
+  artifact "Destinatário autorizado\n(comitê/responsável)" as DEST
+}
+
+SPA --> TLS : HTTPS
+TLS --> API1
+TLS --> API2
+API1 --> SVC1
+API2 --> SVC2
+SVC1 --> DB : JDBC/TLS (escrita)
+SVC2 --> DB : JDBC/TLS (escrita)
+SVC1 --> REPL : leitura (RNF-004)
+SVC2 --> REPL : leitura (RNF-004)
+DB --> REPL : replicação
+DB --> BKP : backup diário (RNF-005)
+SVC1 --> DOC : cifrado
+SVC2 --> DOC : cifrado
+SVC1 --> PROV : HTTPS (notificação)
+SVC2 --> PROV : HTTPS (notificação)
+PROV --> DEST : entrega
+
+note right of GW
+  Duas instâncias de aplicação
+  sustentam 99,5% de disponibilidade
+  em horário comercial (RNF-005).
+end note
+
+@enduml

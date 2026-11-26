@@ -1,0 +1,78 @@
+@startuml
+title Diagrama de Objetos — cenário: triagem de risco alto com consentimento válido
+
+skinparam object {
+  BackgroundColor #F7FAFD
+  BorderColor #2A5D84
+}
+
+object "psi1 : Psicologo" as Psi {
+  registroProfissional = "CRP-06/12345"
+  especialidades = "clinica; crisis"
+  modalidade = "presencial/remoto"
+}
+object "cli1 : Cliente" as Cli {
+  codigoExterno = "CLI-102"
+  situacao = "ATIVO"
+}
+object "vin1 : Vinculo" as Vin {
+  inicio = "2026-09-01"
+  situacao = "ATIVO"
+}
+object "disp1 : Disponibilidade" as Disp {
+  diaSemana = "3 (quarta)"
+  horaInicio = "14:00"
+  horaFim = "15:00"
+  recorrente = "true"
+}
+object "ag1 : Agendamento" as Ag {
+  inicio = "2026-11-25T14:00"
+  fim = "2026-11-25T15:00"
+  situacao = "CONFIRMADO"
+}
+object "atend1 : Atendimento" as At {
+  resumoConceitual = "Sessao conceitual de acolhimento"
+  situacao = "FINALIZADO"
+}
+object "evol1 : RegistroEvolucao" as Ev {
+  descricaoConceitual = "Observacao conceitual sem identificacao"
+}
+object "tri1 : TriagemRisco" as Tri {
+  sinais = "[IDEACAO_SUICIDA, ISOLAMENTO]"
+  nivel = "ALTO"
+  situacao = "ABERTA"
+}
+object "plano1 : PlanoSeguranca" as Plano {
+  medidas = "[contato de apoio, acompanhamento]"
+  ativo = "true"
+}
+object "cons1 : Consentimento" as Cons {
+  tipo = "COMPARTILHAMENTO_RISCO"
+  ativo = "true"
+  versaoTermo = "v2.1"
+}
+object "not1 : Notificacao" as Not {
+  destinatario = "responsavel.autorizado@organizacao.example"
+  canal = "EMAIL"
+  situacao = "PENDENTE"
+}
+
+Psi "1" -- "1" Vin : possui >
+Cli "1" -- "1" Vin : participa >
+Psi "1" -- "1" Disp : publica >
+Disp "1" -- "1" Ag : origem >
+Vin "1" -- "1" Ag : gera >
+Ag "1" -- "1" At : registra >
+At *-- "1" Ev : compõe >
+At "1" -- "1" Tri : avalia >
+Tri *-- "1" Plano : compõe >
+Cli *-- "1" Cons : possui >
+Tri "1" -- "1" Not : gera >
+
+note right of Tri
+  Instância fictícia. Nenhum dado real
+  de paciente é representado.
+  CT-08 e CT-09 usam este cenário.
+end note
+
+@enduml

@@ -1,0 +1,58 @@
+@startuml
+title Diagrama de Contexto — PsiConecta (AV3)
+
+left to right direction
+skinparam actorStyle awesome
+skinparam rectangle {
+  BackgroundColor #EAF3FB
+  BorderColor #2A5D84
+}
+skinparam componentStyle rectangle
+
+actor "Administrador geral" as Admin
+actor "Psicólogo\n(clínico, organizacional, escolar,\nhospitalar, social, jurídico,\nesportivo e outros)" as Psi
+actor "Atendente" as Atend
+actor "Cliente / paciente" as Cliente
+actor "Comitê de ética /\nresponsável de segurança" as Comite
+
+rectangle "PSICONECTA — fronteira do sistema" as Sistema {
+  component "Identidade e acesso" as A1
+  component "Administração e auditoria" as A2
+  component "Agenda e vínculos" as A3
+  component "Atendimento conceitual" as A4
+  component "Triagem de risco\ncom consentimento (inovação)" as A5
+  A1 ..> A2
+  A2 ..> A3
+  A3 ..> A4
+  A4 ..> A5
+}
+
+rectangle "Serviço externo de\ne-mail / SMS / push" as Ext
+rectangle "Armazenamento de\ndocumentos administrativos" as Storage
+rectangle "Banco de dados relacional\n(MySQL 8)" as DB
+
+Admin --> A2 : gerencia usuários,\nperfil e permissões
+Admin --> A1 : autentica-se
+Psi --> A1 : autentica-se
+Psi --> A3 : agenda e vínculos
+Psi --> A4 : registra atendimento
+Psi --> A5 : registra risco
+Atend --> A2 : cadastros e consultas
+Atend --> A3 : agendamentos
+Cliente --> A1 : autentica-se
+Cliente --> A3 : consulta sessão
+Cliente --> A5 : consentimento
+Sistema --> Ext : notificações
+Sistema --> Storage : documentos
+Sistema --> DB : persistência
+Comite <.. Ext : destinatário autorizado
+
+note right of Sistema
+  Fora da fronteira nesta versão:
+  - prontuário clínico de terceiros
+  - instrumentos psicológicos validados
+  - provedor de identidade corporativo
+  Nenhum dado real de paciente é tratado.
+end note
+
+@enduml

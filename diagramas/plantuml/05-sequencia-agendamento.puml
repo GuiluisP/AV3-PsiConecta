@@ -1,0 +1,58 @@
+@startuml
+title Diagrama de Sequência — UC-008 Agendar sessão (inclui UC-018)
+
+actor "Psicólogo / Atendente / Cliente" as Ator
+participant "Interface" as UI
+participant "ServicoAutorizacao" as Auth
+participant "ServicoAgenda" as SA
+participant "Vinculo" as Vin
+participant "Disponibilidade" as Disp
+participant "Agendamento" as Ag
+participant "ServicoAuditoria" as Aud
+database "BD agendamento" as DB
+
+Ator -> UI : solicita agendamento(clienteId, inicio, fim)
+UI -> Auth : pode(atorId, "AGENDA.CRIAR", "Agendamento")
+Auth --> UI : autorizado / negado
+
+alt autorizado
+  UI -> SA : agendar(vinculoId, inicio, fim)
+  SA -> DB : buscar vinculo ativo
+  DB --> SA : Vinculo
+
+  alt vínculo ativo (RN-005)
+    SA -> Vin : situacao == ATIVO ?
+    Vin --> SA : true
+    SA -> Disp : conflitaCom(inicio, fim)
+    Disp --> SA : resultado
+
+    alt horário livre (RN-006)
+      SA -> Ag : new Agendamento(inicio, fim, AGENDADO)
+      SA -> DB : salvar(Agendamento)
+      DB --> SA : confirmado
+      SA -> Aud : registrar(AGENDAMENTO_CRIADO, agendamentoId)
+      Aud --> SA : auditado
+      SA --> UI : agendamento confirmado
+      UI --> Ator : horário reservado
+    else conflito detectado
+      Disp --> SA : ocupado
+      SA --> UI : recusa e sugere janelas próximas
+      UI --> Ator : conflito informado
+    end
+  else sem vínculo ativo
+    Vin --> SA : false
+    SA --> UI : operação negada (RN-005)
+    UI --> Ator : vincule o cliente antes de agendar
+  end
+else não autorizado
+  UI --> Ator : permissão negada (RNF-002)
+end
+
+note over Disp, Ag
+  UC-018 Verificar disponibilidade é
+  sempre incluído por UC-008.
+  Transação revertida em caso de falha
+  na gravação (sem agendamento parcial).
+end note
+
+@enduml

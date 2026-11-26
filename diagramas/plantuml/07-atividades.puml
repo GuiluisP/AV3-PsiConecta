@@ -1,0 +1,54 @@
+@startuml
+title Diagrama de Atividades — fluxo de registro e encaminhamento de triagem de risco
+
+|Psicólogo|
+start
+:identifica sinais no atendimento;
+:seleciona sinais categóricos;
+:escreve descrição conceitual;
+
+|Sistema|
+:TriagemRisco.classificar(sinais);
+
+if (nível = ALTO ?) then (sim)
+  :TriagemRisco.definirPlano(medidas);
+  :PlanoSeguranca.ativar();
+  |Psicólogo|
+  :solicita encaminhamento (UC-014);
+  |Sistema|
+  :Consentimento.estaValido(\nCOMPARTILHAMENTO_RISCO);
+
+  if (consentimento válido ?) then (sim)
+    fork
+      :Notificacao.enviar()\nvia INotificador;
+      |Serviço externo|
+      :entrega e-mail/SMS/push;
+      |Sistema|
+      :Notificacao.situacao = ENVIADA;
+    fork again
+      :ServicoAuditoria.registrar(\nENCAMINHAMENTO_REALIZADO);
+    end fork
+  else (não)
+    :bloqueia envio (RN-012);
+    :registrar(ENCAMINHAMENTO_BLOQUEADO);
+    |Psicólogo|
+    :exibe motivo sem dado clínico;
+  endif
+else (não)
+  :TriagemRisco.encerrar();
+  :registrar(TRIAGEM_REGISTRADA);
+endif
+
+|Sistema|
+:atualizar atendimento conceitual;
+stop
+
+note right
+  Decisão com guarda RN-018:
+  versão do termo e revogação
+  prevalecem sobre concessão anterior.
+  Paralelismo: envio e auditoria ocorrem
+  em ramos independentes.
+end note
+
+@enduml
