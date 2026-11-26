@@ -1,0 +1,211 @@
+# Auditoria de cobertura — enunciado AV3 × pacote entregue
+
+**Pergunta respondida:** “tudo o que o trabalho pede está aqui?”
+
+**Resumo:** todo o conteúdo **documentável e modelável** está presente. Restam **4 pendências que dependem de você**, porque não podem ser produzidas por este pacote: gravação real do vídeo, nomes/matrículas reais, publicação do repositório remoto e preenchimento de turma/professor/prazo.
+
+Legenda: ✅ atendido · ⚠️ parcial/depende de você
+
+## 1. Seções 1 a 4 — contexto, problema, proposta e objetivos
+
+| Item do enunciado | Onde está | Status |
+|---|---|---|
+| 1. Contexto da atividade | `dossie/01-contexto-e-escopo.md` §1.1 | ✅ |
+| 2. Situação-problema e questão do problema | `dossie/01-contexto-e-escopo.md` §1.2 | ✅ |
+| 3. Proposta (dossiê, não sistema programado) | Capa + §1.3 + `README.md` | ✅ |
+| 4. Objetivos de aprendizagem | Quadro abaixo | ✅ |
+
+### Cobertura dos objetivos de aprendizagem (item 4)
+
+| Objetivo do enunciado | Evidência no pacote |
+|---|---|
+| Abstração, encapsulamento, herança, polimorfismo, composição e associações | `05-modelo-de-dominio.md` §5.5 e diagrama de classes |
+| Identificar classes, atributos, métodos e responsabilidades | `05-modelo-de-dominio.md` §5.2 |
+| Construir diagramas UML estruturais e comportamentais | 15 diagramas UML em `diagramas/plantuml/` |
+| Relacionar casos de uso a classes, interações, estados e persistência | `11-rastreabilidade.md` §11.1 e §11.4 |
+| Aplicar SOLID e padrões de projeto justificados | `05-modelo-de-dominio.md` §5.5 e §5.6 |
+| Especificar requisitos funcionais, não funcionais e critérios de aceite | `03-requisitos-e-regras.md` |
+| Utilizar normas de qualidade, processos e ciclo de vida | `09-qualidade-e-normas.md`, `10-processo-e-capacidade.md` |
+| Comunicar decisões de modelagem de modo técnico, visual e argumentativo | Capítulos com justificativas + `pitch/` |
+
+## 2. Seções 5 e 6 — escopo mínimo e atores
+
+| Item do enunciado | Onde está | Status |
+|---|---|---|
+| Módulos: identidade, administração, psicólogos, clientes, agenda, atendimento, inovação | `01-contexto-e-escopo.md` §1.4 | ✅ |
+| Atores: administrador, psicólogo, atendente, cliente, serviço externo | `02-stakeholders-glossario.md` §2.2 | ✅ |
+| Responsabilidades de cada ator (inclui “não visualiza senha”) | `02-stakeholders-glossario.md` §2.2 | ✅ |
+
+## 3. Seção 7 — artefatos obrigatórios de requisitos
+
+| Item do enunciado | Onde está | Status |
+|---|---|---|
+| Documento de visão, contexto, problema, objetivos, fronteiras e premissas | `01-contexto-e-escopo.md` | ✅ |
+| Glossário do domínio | `02-stakeholders-glossario.md` §2.3 | ✅ |
+| Mapa de stakeholders e atores | `02-stakeholders-glossario.md` §2.1–2.2 | ✅ |
+| RF-001…RF-017 | `03-requisitos-e-regras.md` §3.1 | ✅ |
+| RNF-001…RNF-012 | `03-requisitos-e-regras.md` §3.2 | ✅ |
+| RN-001…RN-018 | `03-requisitos-e-regras.md` §3.3 | ✅ |
+| Histórias de usuário | H-01…H-06 em §3.4 | ✅ |
+| Critérios de aceite verificáveis | CA-01.1…CA-06.3 em §3.4 | ✅ |
+| Matriz de rastreabilidade | `11-rastreabilidade.md` | ✅ |
+
+## 4. Seção 8 — diagramas e modelos obrigatórios
+
+| Artefato exigido | Arquivo | Status |
+|---|---|---|
+| Diagrama de contexto | `01-contexto.puml` | ✅ |
+| Diagrama de casos de uso (include/extend/generalização) | `02-casos-de-uso.puml` | ✅ |
+| Especificações textuais dos casos de uso | `04-casos-de-uso.md` (19 UCs) | ✅ |
+| Classes de domínio com visibilidade, tipos, multiplicidades, composição, agregação, herança | `03-classes-dominio.puml` | ✅ |
+| Diagrama de objetos | `04-objetos.puml` | ✅ |
+| Sequência em pelo menos 3 casos críticos | 4 diagramas `05-sequencia-*.puml` | ✅ |
+| Diagrama de comunicação | `06-comunicacao.puml` | ✅ |
+| Diagrama de atividades com decisões, paralelismo e responsabilidades | `07-atividades.puml` | ✅ |
+| Máquina de estados (entidade relevante) | `08-estados-agendamento.puml` + `09-estados-usuario.puml` | ✅ |
+| Diagrama de pacotes | `10-pacotes.puml` | ✅ |
+| Diagrama de componentes | `11-componentes.puml` | ✅ |
+| Diagrama de implantação | `12-implantacao.puml` | ✅ |
+| Modelo de persistência / DER | `13-der.puml` | ✅ |
+| Dicionário de dados | `08-persistencia.md` §8.2 | ✅ |
+| Matriz de rastreabilidade | `11-rastreabilidade.md` | ✅ |
+
+**Validação:** os 16 arquivos `.puml` foram renderizados no servidor PlantUML — 16 OK, 0 erros de sintaxe.
+
+## 5. Seção 9 — regras de consistência
+
+| Regra do enunciado | Onde está | Status |
+|---|---|---|
+| Ator definido no documento | `11-rastreabilidade.md` §11.5, regra 1 | ✅ |
+| Caso de uso com requisito rastreável | §11.5, regra 2 e §11.4 | ✅ |
+| Conceitos dos UCs no domínio | §11.5, regra 3 | ✅ |
+| Classes com responsabilidade clara | §11.5, regra 4 | ✅ |
+| Mensagens = operações conhecidas | §6.9 + §11.5, regra 5 | ✅ |
+| Estados com eventos, condições e ações | §11.5, regra 6 | ✅ |
+| Classe ↔ tabela explícita | §8.3 + §11.5, regra 7 | ✅ |
+| FKs/cardinalidades respeitam multiplicidades | §8.5, §8.7 + §11.5, regra 8 | ✅ |
+| Componentes/pacotes com dependências planadas | `07-arquitetura.md` + §11.5, regra 9 | ✅ |
+| Mudanças geram revisão | PR-06 em `10-processo-e-capacidade.md` | ✅ |
+
+## 6. Seção 10 — persistência e mapeamento
+
+| Item do enunciado | Onde está | Status |
+|---|---|---|
+| DER lógico com entidades, relacionamentos e cardinalidades | `13-der.puml` | ✅ |
+| Modelo relacional com tabelas, PK, FK, UNIQUE, NOT NULL e domínio | `08-persistencia.md` §8.1 + `ddl-mysql.sql` | ✅ |
+| Dicionário de dados | §8.2 (20 tabelas) | ✅ |
+| Mapeamento classe ↔ tabela e atributo ↔ coluna | §8.3 | ✅ |
+| Estratégia para herança | §8.4 (TPT) | ✅ |
+| Tratamento de N:N | §8.5 | ✅ |
+| Integridade referencial e exclusão/inativação | §8.6 | ✅ |
+| Normalização justificada | §8.6 (3FN + desnormalização controlada) | ✅ |
+| Script DDL MySQL (bônus) | `persistencia/ddl-mysql.sql` | ✅ |
+
+## 7. Seções 11 e 12 — princípios OO e normas
+
+| Item | Onde está | Status |
+|---|---|---|
+| Abstração, encapsulamento, coesão, baixo acoplamento, herança, polimorfismo, composição, SOLID | `05-modelo-de-dominio.md` §5.5 | ✅ |
+| ISO/IEC 9126-1:2001 como referência retirada | `09-qualidade-e-normas.md` §9.3 | ✅ |
+| ISO/IEC 25010:2023 aplicada | §9.1 (Q-01…Q-09) | ✅ |
+| ISO/IEC 25019:2023 aplicada | §9.2 | ✅ |
+| ISO/IEC 15504 como referência retirada | §9.3 + capítulo 10 | ✅ |
+| Família ISO/IEC 330xx aplicada | `10-processo-e-capacidade.md` | ✅ |
+| ISO/IEC/IEEE 12207:2026 aplicada | §10.2 | ✅ |
+| ISO/IEC/IEEE 29148:2018 aplicada | capítulos 3 e 11 | ✅ |
+| ISO/IEC/IEEE 42010:2022 aplicada | capítulo 7 | ✅ |
+| ISO/IEC 19505-2:2012 / UML 2 aplicada | diagramas | ✅ |
+
+## 8. Seção 13 — plano de qualidade
+
+| Item | Onde está | Status |
+|---|---|---|
+| Pelo menos 5 características convertidas em critérios | 9 características, Q-01…Q-09, com meta e evidência | ✅ |
+
+## 9. Seção 14 — processo e capacidade
+
+| Item do enunciado | Onde está | Status |
+|---|---|---|
+| Planejamento e distribuição de responsabilidades | PR-01 | ✅ |
+| Levantamento e análise de requisitos | PR-02 | ✅ |
+| Produção e revisão dos modelos | PR-03, PR-04 | ✅ |
+| Controle de versão dos artefatos | PR-05 + commit Git local | ✅ |
+| Verificação de consistência | PR-04 + §11.5 | ✅ |
+| Gestão de mudanças | PR-06 + ADRs | ✅ |
+| Validação com critérios de aceite | PR-07 + CT-01…CT-12 | ✅ |
+| Lições aprendidas e melhorias | PR-08 + §10.4 | ✅ |
+| Quadro Processo → Objetivo → Atividades → Produto → Evidência → Situação → Melhoria | §10.1 | ✅ |
+
+## 10. Seção 15 — entregáveis obrigatórios
+
+| Entrega exigida | Onde está | Status |
+|---|---|---|
+| Dossiê de modelagem (documento único) | `DOSSIE-COMPLETO.md` + capítulos separados | ✅ |
+| Arquivos editáveis e exportações legíveis | `.puml`, `.sql`, `.svg` | ✅ ⚠️ |
+| Persistência (DER, relacional, dicionário, mapeamento) | capítulo 8 + DDL | ✅ |
+| Qualidade e normas | capítulos 9 e 10 | ✅ |
+| Repositório com histórico, pastas e README | Git local com 1 commit, pastas e README | ⚠️ |
+| Vídeo-pitch | `pitch/roteiro.md` e `pitch/slides.md` | ⚠️ |
+
+**Ajustes necessários nestes itens:**
+
+- **Arquivos editáveis:** `.puml` é fonte editável em texto. Se o professor exigir extensão nativa de uma ferramenta específica (draw.io/StarUML/Enterprise Architect/Vision), é preciso reexportar.
+- **Repositório:** o histórico existe localmente. Falta criar o remoto (GitHub/GitLab) e fazer `git push`.
+- **Vídeo:** o roteiro e os slides estão prontos, mas o arquivo de vídeo com dois alunos falando precisa ser gravado.
+
+## 11. Seção 16 — estrutura mínima do dossiê
+
+| Item | Onde está | Status |
+|---|---|---|
+| Capa, resumo e integrantes | `00-capa-e-resumo.md` | ✅ ⚠️ nomes |
+| Contexto, problema, escopo, premissas, restrições | capítulo 1 | ✅ |
+| Stakeholders, atores, glossário, requisitos, regras | capítulos 2 e 3 | ✅ |
+| Casos de uso e especificações | capítulo 4 | ✅ |
+| Modelo de domínio e estruturais | capítulo 5 | ✅ |
+| Diagramas comportamentais e justificativas | capítulo 6 | ✅ |
+| Arquitetura, pacotes, componentes, implantação | capítulo 7 | ✅ |
+| Persistência, DER, dicionário, mapeamento | capítulo 8 | ✅ |
+| Plano de qualidade e normas | capítulo 9 | ✅ |
+| Matriz e verificação de consistência | capítulo 11 | ✅ |
+| Autoavaliação do processo e melhorias | capítulo 10 | ✅ |
+| Conclusão, limitações, referências e anexos | capítulo 12 + pastas de anexos | ✅ |
+
+## 12. Seção 17 — vídeo em formato de pitch
+
+| Parte esperada | Onde está no roteiro/slides | Status do texto |
+|---|---|---|
+| Abertura (nome, integrantes, problema) | 0:00–0:45 / slide 1 | ✅ |
+| Contexto (usuários e necessidade) | 0:45–1:45 / slide 2 | ✅ |
+| Solução e inovação | 1:45–2:45 / slide 3 | ✅ |
+| Modelagem (UC, classes, sequência, estados, arquitetura, persistência) | 2:45–4:45 / slides 4–7 | ✅ |
+| Qualidade (normas, rastreabilidade, critérios) | 4:45–5:45 / slides 8–9 | ✅ |
+| Decisões e justificativas | 5:45–6:45 / slide 10 | ✅ |
+| Encerramento (valor, limitações, próximos passos) | 6:45–7:40 / slide 11 | ✅ |
+| Pelo menos dois alunos falando | [Aluno 1] e [Aluno 2] com falas alternadas | ⚠️ grave |
+
+## 13. Seções 18 a 24 — avaliação, condições, organização, checklist e referências
+
+| Item | Onde está | Status |
+|---|---|---|
+| 18. Evidências para todos os critérios de avaliação (5 + 5 pontos) | `11-rastreabilidade.md`, `09-qualidade-e-normas.md` §9.4, `checklist-final.md` | ✅ |
+| 19. Relatório com função de cada integrante e atuação | `relatorio-equipe/funcoes-e-atuacao.md` | ✅ ⚠️ nomes |
+| 19. Alunos não listados → nota zero | Tabela de declaração no relatório | ⚠️ preencher |
+| 19. Entrega no prazo | Fora do escopo do pacote | ⚠️ conferir |
+| 19. Grupo com mais de 6 alunos | 5 integrantes listados | ✅ |
+| 20. Organização sugerida (6 etapas) | Relatório §2 | ✅ |
+| 21. Checklist final (12 itens) | `checklist-final.md` | ✅ |
+| 22. Questão norteadora | Capa e `01-contexto-e-escopo.md` §1.2 | ✅ |
+| 23. Resultado esperado | `12-conclusao-e-referencias.md` §12.1 | ✅ |
+| 24. Referências normativas essenciais | §12.4 e §9.3 | ✅ |
+
+## 14. Lista final de pendências (dependem de você)
+
+| # | Pendência | Arquivos afetados | Como resolver |
+|---|---|---|---|
+| 1 | Gravar o vídeo com pelo menos dois alunos | `pitch/roteiro.md`, `pitch/slides.md` | Gravar seguindo o roteiro e salvar o MP4 na pasta `pitch/` |
+| 2 | Substituir `[Aluno 1]` … `[Aluno 5]` por nomes e matrículas | capa, relatório, roteiro, slides | Buscar e substituir os marcadores |
+| 3 | Publicar o repositório remoto | `.git` local + `README.md` | `git remote add origin <URL>` e `git push -u origin main` |
+| 4 | Preencher turma, professor e data de entrega | `00-capa-e-resumo.md` e `DOSSIE-COMPLETO.md` | Editar a tabela da capa e rodar o script de consolidação |
+| 5 | Confirmar formato de arquivo editável exigido | `diagramas/plantuml/` | Se o professor pedir outra ferramenta, exportar de `.puml` para o formato dela |
+
+**Conclusão da auditoria:** nada do que é competência da modelagem e da documentação ficou de fora. As pendências são exclusivamente de execução humana/publicação.
