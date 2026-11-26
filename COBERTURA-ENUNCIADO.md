@@ -141,7 +141,7 @@ Legenda: ✅ atendido · ⚠️ parcial/depende de você
 | Entrega exigida | Onde está | Status |
 |---|---|---|
 | Dossiê de modelagem (documento único) | `DOSSIE-COMPLETO.md` + capítulos separados | ✅ |
-| Arquivos editáveis e exportações legíveis | `.puml`, `.sql`, `.svg` | ✅ ⚠️ |
+| Arquivos editáveis e exportações legíveis | `.puml` (fonte nativa na ferramenta utilizada, PlantUML), `.sql` e `.svg` (exportações legíveis); instruções no README §2 | ✅ |
 | Persistência (DER, relacional, dicionário, mapeamento) | capítulo 8 + DDL | ✅ |
 | Qualidade e normas | capítulos 9 e 10 | ✅ |
 | Repositório com histórico, pastas e README | Git local com 1 commit, pastas e README | ⚠️ |
@@ -149,7 +149,7 @@ Legenda: ✅ atendido · ⚠️ parcial/depende de você
 
 **Ajustes necessários nestes itens:**
 
-- **Arquivos editáveis:** `.puml` é fonte editável em texto. Se o professor exigir extensão nativa de uma ferramenta específica (draw.io/StarUML/Enterprise Architect/Vision), é preciso reexportar.
+- **Arquivos editáveis — conferido:** o enunciado pede “fontes na ferramenta utilizada e exportações legíveis”, não um software específico. As fontes `.puml` são nativas do PlantUML e podem ser abertas em qualquer editor de texto e renderizadas no site gratuito do PlantUML; os `.svg` são as exportações. **Só seria necessário converter** se o professor exigir expressamente outra ferramenta (draw.io/StarUML/Enterprise Architect/Visio).
 - **Repositório:** o histórico existe localmente. Falta criar o remoto (GitHub/GitLab) e fazer `git push`.
 - **Vídeo:** o roteiro e os slides estão prontos, mas o arquivo de vídeo com dois alunos falando precisa ser gravado.
 
@@ -206,6 +206,6 @@ Legenda: ✅ atendido · ⚠️ parcial/depende de você
 | 2 | Substituir `[Aluno 1]` … `[Aluno 5]` por nomes e matrículas | capa, relatório, roteiro, slides | Buscar e substituir os marcadores |
 | 3 | Publicar o repositório remoto | `.git` local + `README.md` | `git remote add origin <URL>` e `git push -u origin main` |
 | 4 | Preencher turma, professor e data de entrega | `00-capa-e-resumo.md` e `DOSSIE-COMPLETO.md` | Editar a tabela da capa e rodar o script de consolidação |
-| 5 | Confirmar formato de arquivo editável exigido | `diagramas/plantuml/` | Se o professor pedir outra ferramenta, exportar de `.puml` para o formato dela |
+| 5 | Confirmar se o professor exige outra ferramenta além do PlantUML | `diagramas/plantuml/` | Se ele pedir draw.io/StarUML/Visio, converter os `.puml` para o formato pedido; caso contrário, nada a fazer |
 
 **Conclusão da auditoria:** nada do que é competência da modelagem e da documentação ficou de fora. As pendências são exclusivamente de execução humana/publicação.

@@ -35,14 +35,25 @@
 | `relatorio-equipe/funcoes-e-atuacao.md` | Função de cada integrante e atuação em todas as etapas |
 | `checklist-final.md` | Checklist do item 21 do enunciado com evidências |
 
-## 2. Como abrir os diagramas
+## 2. Como abrir e editar os diagramas
 
-Os arquivos `.puml` são texto puro e podem ser editados em qualquer editor. Para visualizar:
+A ferramenta utilizada para os diagramas foi **PlantUML**. Portanto, atendemos literalmente o item 15 do enunciado — *“Fontes dos diagramas na ferramenta utilizada e exportações legíveis”* — com:
 
-- **VS Code:** instale a extensão *PlantUML Language Support* + *PlantUML: Preview*;
-- **Online:** cole o conteúdo em <https://www.plantuml.com/plantuml/>;
-- **Exportações prontas:** abra os `.svg` em `diagramas/exportados/` (qualquer navegador);
+- **Fonte editável nativa:** `diagramas/plantuml/*.puml` — texto puro, editable em qualquer editor (Bloco de Notas, VS Code, Notepad++);
+- **Exportação legível:** `diagramas/exportados/*.svg` — vetorial, abre em qualquer navegador e mantém nitidez ao ampliar.
+
+Para editar e renderizar novamente (sem instalar nada):
+
+1. Abra o `.puml` em um editor de texto e altere o que for necessário;
+2. Cole o conteúdo em <https://www.plantuml.com/plantuml/> e clique em *Submit*;
+3. Baixe o SVG atualizado para `diagramas/exportados/`.
+
+Alternativas:
+
+- **VS Code:** extensões *PlantUML Language Support* + *PlantUML: Preview* (preview ao vivo);
 - **CLI (opcional):** `java -jar plantuml.jar -tsvg diagramas/plantuml/*.puml`.
+
+> Os `.svg` são exportações para leitura/apresentação. A edição do **diagrama** deve ser feita no `.puml` e depois reexportada — é isso que garante que fonte e imagem continuem idênticas.
 
 ## 3. Antes de entregar
 
