@@ -31,6 +31,7 @@
 | `diagramas/exportados/*.svg` | Exportações legíveis (vetoriais) dos diagramas |
 | `persistencia/ddl-mysql.sql` | Script DDL MySQL 8 com PK, FK, UNIQUE, CHECK e índices |
 | `pitch/roteiro.md` | Roteiro de vídeo com falas, tempos e responsáveis |
+| `pitch/roteiro-pitch.pdf` | PDF do roteiro com links clicáveis para os SVGs e índice de arquivos |
 | `pitch/slides.md` | Slides Marp prontos para gravação/exportação |
 | `pitch/quadro-participacao-whatsapp.txt` | Quadro enxuto para preencher e enviar no grupo |
 | `relatorio-equipe/funcoes-e-atuacao.md` | Função de cada integrante e atuação em todas as etapas |
