@@ -7,16 +7,18 @@
 
 > Legenda: **[A1]** … **[A6]** = fala do respectivo aluno; **[TELA]** = ação de quem está operando a tela; **[SLIDE n]** = troca de slide. Os marcadores `[Aluno n]` devem ser substituídos pelos nomes reais antes de gravar.
 
-## Quadro de participação
+## Quadro de participação (preencher antes de gravar)
 
-| Aluno | Função no vídeo | Blocos em que fala | Tempo aproximado |
-|---|---|---|---|
-| [Aluno 1] | Abertura, arquitetura, decisões e encerramento | 1, 2, 4, 6, 9 | ~1:45 |
-| [Aluno 2] | Requisitos, casos de uso, rastreabilidade | 1, 2, 4, 7, 9 | ~1:35 |
-| [Aluno 3] | Classes, sequência e máquina de estados | 4, 6 | ~1:05 |
-| [Aluno 4] | Persistência, DDL e decisão de desempenho | 4, 6 | ~0:55 |
-| [Aluno 5] | Processo, normas e coordenação dos slides | 5, 8 | ~0:55 |
-| [Aluno 6] | Inovação, consentimento e ética | 2, 3, 5, 9 | ~1:20 |
+| Aluno | Nome | Matrícula | O que fala no vídeo | Blocos | Tempo |
+|---|---|---|---|---|---|
+| 1 | ________________ | ____________ | Abertura, arquitetura, decisões, encerramento | 1, 2, 4, 6, 9 | ~1:45 |
+| 2 | ________________ | ____________ | Requisitos, casos de uso, rastreabilidade | 1, 2, 4, 7, 9 | ~1:35 |
+| 3 | ________________ | ____________ | Classes, sequência, estados | 4, 6 | ~1:05 |
+| 4 | ________________ | ____________ | Persistência, DDL, desempenho | 4, 6 | ~0:55 |
+| 5 | ________________ | ____________ | Normas, processo, slides | 5, 8 | ~0:55 |
+| 6 | ________________ | ____________ | Inovação, consentimento, ética | 2, 3, 5, 9 | ~1:20 |
+
+> Envie este quadro preenchido no grupo antes da gravação. Cada um confirma sua fala com “ok” ou pede troca de bloco.
 
 ---
 

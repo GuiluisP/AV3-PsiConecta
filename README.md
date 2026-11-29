@@ -32,6 +32,7 @@
 | `persistencia/ddl-mysql.sql` | Script DDL MySQL 8 com PK, FK, UNIQUE, CHECK e índices |
 | `pitch/roteiro.md` | Roteiro de vídeo com falas, tempos e responsáveis |
 | `pitch/slides.md` | Slides Marp prontos para gravação/exportação |
+| `pitch/quadro-participacao-whatsapp.txt` | Quadro enxuto para preencher e enviar no grupo |
 | `relatorio-equipe/funcoes-e-atuacao.md` | Função de cada integrante e atuação em todas as etapas |
 | `checklist-final.md` | Checklist do item 21 do enunciado com evidências |
 
