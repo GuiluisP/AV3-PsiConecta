@@ -151,7 +151,7 @@ Legenda: ✅ atendido · ⚠️ parcial/depende de você
 
 - **Arquivos editáveis — conferido:** o enunciado pede “fontes na ferramenta utilizada e exportações legíveis”, não um software específico. As fontes `.puml` são nativas do PlantUML e podem ser abertas em qualquer editor de texto e renderizadas no site gratuito do PlantUML; os `.svg` são as exportações. **Só seria necessário converter** se o professor exigir expressamente outra ferramenta (draw.io/StarUML/Enterprise Architect/Visio).
 - **Repositório:** o histórico existe localmente. Falta criar o remoto (GitHub/GitLab) e fazer `git push`.
-- **Vídeo:** o roteiro e os slides estão prontos, mas o arquivo de vídeo com dois alunos falando precisa ser gravado.
+- **Vídeo:** o roteiro e os slides estão prontos com falas dos seis alunos, mas o arquivo de vídeo precisa ser gravado.
 
 ## 11. Seção 16 — estrutura mínima do dossiê
 
@@ -181,7 +181,7 @@ Legenda: ✅ atendido · ⚠️ parcial/depende de você
 | Qualidade (normas, rastreabilidade, critérios) | 4:45–5:45 / slides 8–9 | ✅ |
 | Decisões e justificativas | 5:45–6:45 / slide 10 | ✅ |
 | Encerramento (valor, limitações, próximos passos) | 6:45–7:40 / slide 11 | ✅ |
-| Pelo menos dois alunos falando | [Aluno 1] e [Aluno 2] com falas alternadas | ⚠️ grave |
+| Pelo menos dois alunos falando | Roteiro com falas dos 6 integrantes; [Aluno 1] e [Aluno 2] como falantes principais | ⚠️ grave |
 
 ## 13. Seções 18 a 24 — avaliação, condições, organização, checklist e referências
 
@@ -191,7 +191,7 @@ Legenda: ✅ atendido · ⚠️ parcial/depende de você
 | 19. Relatório com função de cada integrante e atuação | `relatorio-equipe/funcoes-e-atuacao.md` | ✅ ⚠️ nomes |
 | 19. Alunos não listados → nota zero | Tabela de declaração no relatório | ⚠️ preencher |
 | 19. Entrega no prazo | Fora do escopo do pacote | ⚠️ conferir |
-| 19. Grupo com mais de 6 alunos | 5 integrantes listados | ✅ |
+| 19. Grupo com mais de 6 alunos | 6 integrantes listados — exatamente no limite permitido | ✅ |
 | 20. Organização sugerida (6 etapas) | Relatório §2 | ✅ |
 | 21. Checklist final (12 itens) | `checklist-final.md` | ✅ |
 | 22. Questão norteadora | Capa e `01-contexto-e-escopo.md` §1.2 | ✅ |
@@ -203,7 +203,7 @@ Legenda: ✅ atendido · ⚠️ parcial/depende de você
 | # | Pendência | Arquivos afetados | Como resolver |
 |---|---|---|---|
 | 1 | Gravar o vídeo com pelo menos dois alunos | `pitch/roteiro.md`, `pitch/slides.md` | Gravar seguindo o roteiro e salvar o MP4 na pasta `pitch/` |
-| 2 | Substituir `[Aluno 1]` … `[Aluno 5]` por nomes e matrículas | capa, relatório, roteiro, slides | Buscar e substituir os marcadores |
+| 2 | Substituir `[Aluno 1]` … `[Aluno 6]` por nomes e matrículas | capa, relatório, roteiro, slides, README | Buscar e substituir os marcadores |
 | 3 | Publicar o repositório remoto | `.git` local + `README.md` | `git remote add origin <URL>` e `git push -u origin main` |
 | 4 | Preencher turma, professor e data de entrega | `00-capa-e-resumo.md` e `DOSSIE-COMPLETO.md` | Editar a tabela da capa e rodar o script de consolidação |
 | 5 | Confirmar se o professor exige outra ferramenta além do PlantUML | `diagramas/plantuml/` | Se ele pedir draw.io/StarUML/Visio, converter os `.puml` para o formato pedido; caso contrário, nada a fazer |

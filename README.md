@@ -5,7 +5,7 @@
 **Valor:** AV3 — 10,0 pontos  
 **Status:** dossiê completo e rastreável (versão 1.0)
 
-> Este pacote contém a especificação modelada do sistema. **Não há implementação nem dados reais de pacientes.** Todos os nomes de integrantes são marcadores `[Aluno 1]` … `[Aluno 5]` e devem ser substituídos antes da entrega.
+> Este pacote contém a especificação modelada do sistema. **Não há implementação nem dados reais de pacientes.** Todos os nomes de integrantes são marcadores `[Aluno 1]` … `[Aluno 6]` e devem ser substituídos antes da entrega.
 
 ---
 
@@ -57,7 +57,7 @@ Alternativas:
 
 ## 3. Antes de entregar
 
-1. Substitua `[Aluno 1]` … `[Aluno 5]` pelos nomes reais em `dossie/00-capa-e-resumo.md`, `relatorio-equipe/funcoes-e-atuacao.md` e `pitch/roteiro.md`.
+1. Substitua `[Aluno 1]` … `[Aluno 6]` pelos nomes reais em `dossie/00-capa-e-resumo.md`, `relatorio-equipe/funcoes-e-atuacao.md`, `pitch/roteiro.md`, `pitch/slides.md` e neste README.
 2. Confirme a turma, o professor e a data no resumo.
 3. Grave o vídeo com **pelo menos dois alunos falando**, usando `pitch/roteiro.md` e `pitch/slides.md`.
 4. Publique esta pasta em um repositório (pastas organizadas + README + histórico de versões), conforme o item 15 do enunciado.

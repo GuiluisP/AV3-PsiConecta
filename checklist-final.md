@@ -14,7 +14,7 @@ Marque cada item após conferir a evidência. Todos os itens abaixo estão atend
 | ☑ | A matriz de rastreabilidade não possui elementos órfãos | `dossie/11-rastreabilidade.md` §11.6 — 0 órfãos em 12 conjuntos |
 | ☑ | As normas retiradas foram tratadas historicamente e as atuais foram aplicadas | `dossie/09-qualidade-e-normas.md` §9.3 |
 | ☑ | Os arquivos editáveis estão organizados no repositório | `diagramas/plantuml/*.puml`, `persistencia/ddl-mysql.sql`, `README.md` |
-| ☑ | O pitch possui pelo menos dois alunos falando | `pitch/roteiro.md` — [Aluno 1] e [Aluno 2] com falas alternadas |
+| ☑ | O pitch possui pelo menos dois alunos falando | `pitch/roteiro.md` — os 6 alunos falam; [Aluno 1] e [Aluno 2] são os falantes principais |
 | ☑ | Dossiê, diagramas e vídeo apresentam a mesma solução | Roteiro e slides derivados diretamente do capítulo 11 e da inovação UC-012/014 |
 
 ## Verificação adicional das condições (item 19)
@@ -28,13 +28,13 @@ Marque cada item após conferir a evidência. Todos os itens abaixo estão atend
 | Normas retiradas não usadas como atuais | Sim — tratamento histórico explícito |
 | Dados reais de pacientes proibidos | Sim — nenhum dado real; RN-010 |
 | Documentação e vídeo presentes | Dossiê completo; roteiro + slides prontos para gravação |
-| Relatório com a função de cada integrante | `relatorio-equipe/funcoes-e-atuacao.md` — 5 integrantes listados |
+| Relatório com a função de cada integrante | `relatorio-equipe/funcoes-e-atuacao.md` — 6 integrantes listados |
 | Entrega no prazo | A confirmar pela equipe no ato da entrega |
-| Grupo com no máximo 6 alunos | Sim — 5 integrantes |
+| Grupo com no máximo 6 alunos | Sim — 6 integrantes (o enunciado penaliza **mais de 6**) |
 
 ## Antes de fechar o pacote
 
-- [ ] Substituir `[Aluno 1]` … `[Aluno 5]` pelos nomes reais (3 arquivos).
+- [ ] Substituir `[Aluno 1]` … `[Aluno 6]` pelos nomes reais (capa, relatório, roteiro, slides e README).
 - [ ] Preencher turma, professor e data de entrega na capa.
 - [ ] Gravar o vídeo com os dois falantes e exportar os slides.
 - [ ] Publicar o repositório com commits por etapa e README.

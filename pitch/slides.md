@@ -6,52 +6,53 @@ size: 16:9
 title: PsiConecta — AV3 Modelagem Orientada a Objetos
 ---
 
+<!-- _class: lead -->
+<!-- Fala: [Aluno 1], [Aluno 2] -->
+
 # PsiConecta
 
 ## Modelagem Orientada a Objetos de uma plataforma para psicólogos
 
-**AV3 — Dossiê completo e rastreável**
+**AV3 — dossiê completo e rastreável**
 
-[Aluno 1] · [Aluno 2] · [Aluno 3] · [Aluno 4] · [Aluno 5]
+[Aluno 1] · [Aluno 2] · [Aluno 3] · [Aluno 4] · [Aluno 5] · [Aluno 6]
 
 ---
 
-# O problema
+<!-- Fala: [Aluno 2], [Aluno 1], [Aluno 6] -->
 
-Cadastros, permissões, agenda, atendimentos e documentos distribuídos em planilhas e ferramentas sem integração.
+# Contexto, problema e fronteira
+
+Cadastros, permissões, agenda, atendimentos e documentos distribuídos em planilhas sem integração.
 
 > **Questão:** como modelar uma plataforma flexível e segura para profissionais de Psicologia, garantindo que todos os artefatos descrevam o mesmo produto?
 
-- Não entregamos código: entregamos um **projeto de modelagem**
-- Nenhum dado real de paciente
-
----
-
-# Contexto e fronteira
-
 - **Atores internos:** administrador, psicólogo, atendente, cliente/paciente
-- **Externos:** comitê de ética/responsável de segurança e serviço de notificação
-- **Dentro:** identidade, administração, agenda, atendimento conceitual, triagem segura
-- **Fora:** prontuário clínico de terceiros e instrumentos validados
+- **Externos:** comitê de ética/responsável e serviço de notificação
+- **Fora da fronteira:** prontuário de terceiros e instrumentos validados
+- **Ética:** somente sinais categóricos, nunca relatos identificáveis
 
 ![Contexto](../diagramas/exportados/01-contexto.svg)
 
 ---
 
-# A solução em camadas
+<!-- Fala: [Aluno 1], [Aluno 6] -->
 
-Interface → Aplicação → Domínio  
-Infraestrutura realiza contratos do domínio · Segurança é transversal
+# A solução em camadas e a inovação
 
-**Inovação:** triagem de risco com consentimento
+Interface → Aplicação → Domínio → Infraestrutura · Segurança transversal
+
+**Inovação: triagem de risco com consentimento**
 
 - sinais categóricos → classificação → plano de segurança
 - encaminhamento **somente** com consentimento ativo e vigente
-- registro mantido mesmo quando o envio é bloqueado
+- registro mantido e auditado mesmo quando o envio é bloqueado
 
 ![Objetos](../diagramas/exportados/04-objetos.svg)
 
 ---
+
+<!-- Fala: [Aluno 2] -->
 
 # Casos de uso: o que o sistema faz
 
@@ -66,18 +67,22 @@ Infraestrutura realiza contratos do domínio · Segurança é transversal
 
 ---
 
+<!-- Fala: [Aluno 3] -->
+
 # Classes de domínio
 
 19 classes com responsabilidade focada:
 
 - **Herança real:** Pessoa → Profissional → Psicólogo
 - **Composição:** Atendimento → Registro de Evolução; Triagem → Plano de Segurança
+- **Agregação:** Perfil o– Permissão
 - **Polimorfismo:** `INotificador` com e-mail, SMS e push
-- **Contratos:** `IRepositorio<T>`, `IAuditavel`
 
 ![Classes](../diagramas/exportados/03-classes-dominio.svg)
 
 ---
+
+<!-- Fala: [Aluno 3] -->
 
 # Interação e ciclo de vida
 
@@ -89,6 +94,8 @@ Saídas: Cancelado, CancelamentoTardio e Falta — todas com evento, guarda e a�
 ![Sequência de triagem](../diagramas/exportados/05-sequencia-triagem.svg)
 
 ---
+
+<!-- Fala: [Aluno 4] -->
 
 # Persistência
 
@@ -103,6 +110,8 @@ Saídas: Cancelado, CancelamentoTardio e Falta — todas com evento, guarda e a�
 
 ---
 
+<!-- Fala: [Aluno 5], [Aluno 6] -->
+
 # Qualidade e normas
 
 ISO/IEC **25010:2023** — 9 características com critérios mensuráveis.
@@ -114,6 +123,21 @@ ISO/IEC **25010:2023** — 9 características com critérios mensuráveis.
 - 330xx, 12207:2026, 29148 e 42010:2022 aplicadas
 
 ---
+
+<!-- Fala: [Aluno 1], [Aluno 3], [Aluno 4] -->
+
+# Decisões defendidas
+
+| Decisão | Alternativa | Por quê |
+|---|---|---|
+| `Vinculo` como classe de associação | N:N sem semântica | Preserva vigência e histórico |
+| Notificação como entidade com estado | Chamada direta ao e-mail | Auditoria, falha e reagendamento |
+| Inativação lógica | Exclusão física | Histórico e auditoria preservados |
+| TPT para herança | TPH/TPC | Sem colunas nulas e sem duplicação |
+
+---
+
+<!-- Fala: [Aluno 2] -->
 
 # Rastreabilidade
 
@@ -127,16 +151,18 @@ Exemplo de linha completa:
 
 ---
 
-# Decisões defendidas
+<!-- Fala: [Aluno 5] -->
 
-| Decisão | Alternativa | Por quê |
-|---|---|---|
-| `Vinculo` como classe de associação | N:N sem semântica | Preserva vigência e histórico |
-| Notificação como entidade com estado | Chamada direta ao e-mail | Auditoria, falha e reagendamento |
-| Inativação lógica | Exclusão física | Histórico e auditoria preservados |
-| TPT para herança | TPH/TPC | Sem colunas nulas e sem duplicação |
+# Processo e equipe
+
+- 8 processos avaliados com objetivo, atividades, produto, evidência e melhoria
+- Níveis 330xx: cinco processos no nível 3 e três no nível 2
+- 6 integrantes com função e atuação por etapa no relatório
+- ISO/IEC/IEEE 12207:2026 estruturou concepção até retirada
 
 ---
+
+<!-- Fala: [Aluno 1], [Aluno 2], [Aluno 6] -->
 
 # Encerramento
 
@@ -144,8 +170,8 @@ Exemplo de linha completa:
 
 **Limitações:** sem código, sem dados reais, regra de triagem conceitual.
 
-**Próximos passos:** validar critérios de aceite com profissionais, automatizar 12 testes, gerar OpenAPI, testar 100 usuários concorrentes.
+**Próximos passos:** validar critérios com profissionais, automatizar 12 testes, gerar OpenAPI, testar 100 usuários concorrentes.
 
-> Dossiê, diagramas, DDL e este pitch descrevem o **mesmo** PsiConecta.
+> A inovação só é segura porque o consentimento é respeitado e cada ação sensível é auditada.
 
-Obrigados.
+**Obrigados.**

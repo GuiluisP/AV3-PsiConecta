@@ -23,6 +23,7 @@
 | [Aluno 3] | Modelador UML | Casos de uso, classes, objetos, sequência, comunicação, atividades e estados |
 | [Aluno 4] | Engenheiro de dados e qualidade | DER, modelo relacional, DDL, dicionário, ISO 25010 e testes conceituais |
 | [Aluno 5] | Documentação e apresentação | Consolidação do dossiê, processo/330xx, roteiro e slides do pitch |
+| [Aluno 6] | Segurança, inovação e ética | Triagem de risco com consentimento, regras RN-010…RN-018, revisão ética e demonstração da inovação |
 
 > O relatório completo de funções e atuação por etapa está em `../relatorio-equipe/funcoes-e-atuacao.md`.
 

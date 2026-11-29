@@ -84,7 +84,7 @@ A definição completa de atores e responsabilidades está em `02-stakeholders-g
 - **R3.** Normas retiradas (ISO/IEC 9126-1:2001 e ISO/IEC 15504) devem ser tratadas apenas como referência histórica.
 - **R4.** A entrega deve conter arquivos editáveis dos diagramas e histórico de versões.
 - **R5.** O vídeo-pitch deve ter no mínimo dois alunos falando e corresponder aos artefatos entregues.
-- **R6.** Equipes com mais de seis alunos são penalizadas; esta equipe tem cinco integrantes.
+- **R6.** Equipes com **mais de seis alunos** são penalizadas; esta equipe tem **seis integrantes**, portanto está dentro do limite.
 
 ## 1.9 Decisões de escopo e não escopo
 

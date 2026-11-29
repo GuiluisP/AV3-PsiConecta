@@ -1,120 +1,155 @@
-# Roteiro do vídeo-pitch — PsiConecta
+# Roteiro do vídeo-pitch — PsiConecta (equipe de 6 alunos)
 
 **Duração alvo:** 7 a 8 minutos  
-**Falantes obrigatórios:** [Aluno 1] (visão, arquitetura e decisões) e [Aluno 2] (requisitos, modelagem, qualidade)  
-**Apoio visual:** [Aluno 3] opera a tela; [Aluno 4] mostra o DDL/dicionário; [Aluno 5] controla o tempo e os slides  
-**Slides:** `slides.md` (Marp; exportar para PDF ou apresentar diretamente)  
-**Regra:** não ler o dossiê. Explicar decisões, mostrar um artefato e dizer por que ele existe.
+**Participação:** os 6 integrantes falam. O enunciado exige **no mínimo dois**; aqui todos têm uma fala com conteúdo técnico próprio.  
+**Slides:** `slides.md` (Marp — exportar para PDF ou apresentar diretamente)  
+**Regra de ouro:** não ler o dossiê. Cada fala deve (1) explicar uma decisão, (2) mostrar um artefato e (3) dizer **por que** ele existe.
 
-> Legenda de marcações: **[A1]** fala do [Aluno 1]; **[A2]** fala do [Aluno 2]; **[TELA]** ação na tela; **[SLIDE n]** troca de slide.
+> Legenda: **[A1]** … **[A6]** = fala do respectivo aluno; **[TELA]** = ação de quem está operando a tela; **[SLIDE n]** = troca de slide. Os marcadores `[Aluno n]` devem ser substituídos pelos nomes reais antes de gravar.
+
+## Quadro de participação
+
+| Aluno | Função no vídeo | Blocos em que fala | Tempo aproximado |
+|---|---|---|---|
+| [Aluno 1] | Abertura, arquitetura, decisões e encerramento | 1, 2, 4, 6, 9 | ~1:45 |
+| [Aluno 2] | Requisitos, casos de uso, rastreabilidade | 1, 2, 4, 7, 9 | ~1:35 |
+| [Aluno 3] | Classes, sequência e máquina de estados | 4, 6 | ~1:05 |
+| [Aluno 4] | Persistência, DDL e decisão de desempenho | 4, 6 | ~0:55 |
+| [Aluno 5] | Processo, normas e coordenação dos slides | 5, 8 | ~0:55 |
+| [Aluno 6] | Inovação, consentimento e ética | 2, 3, 5, 9 | ~1:20 |
 
 ---
 
-## 0:00 – 0:45 | Abertura — problema e equipe
+## Bloco 1 — 0:00 a 0:40 | Abertura: equipe e problema
 
 **[SLIDE 1 — capa]**
 
-**[A1]:** “Olá. Somos [Aluno 1], [Aluno 2], [Aluno 3], [Aluno 4] e [Aluno 5]. Modelamos o **PsiConecta**, uma plataforma unificada para psicólogos de diferentes áreas de atuação. Hoje, cadastros, permissões, agenda e atendimentos dessa organização vivem em planilhas sem integração. O problema que respondemos é: como modelar uma plataforma flexível e segura para profissionais de Psicologia, garantindo que requisitos, diagramas, dados e qualidade descrevam **o mesmo produto**?”
+**[A1]:** “Olá! Somos [Aluno 1], [Aluno 2], [Aluno 3], [Aluno 4], [Aluno 5] e [Aluno 6]. Modelamos o **PsiConecta**, uma plataforma unificada para psicólogos de diferentes áreas de atuação. Hoje, cadastros, permissões, agenda, atendimentos e documentos dessa organização vivem em planilhas e ferramentas sem integração, sem uma visão clara de quem acessa cada informação.”
 
-**[A2]:** “Importante deixar claro: entregamos um **projeto de modelagem**, não um sistema programado e nem dados reais de pacientes. Qualquer equipe deve conseguir implementar o sistema lendo apenas o nosso dossiê.”
+**[A2]:** “Nossa questão norteadora é: como modelar uma plataforma flexível e segura garantindo que requisitos, diagramas, dados e qualidade descrevam **o mesmo produto**? Entregamos um **projeto de modelagem**, não um sistema programado — e nenhum dado real de paciente.”
 
 ---
 
-## 0:45 – 1:45 | Contexto — usuários e necessidade de modelagem
+## Bloco 2 — 0:40 a 1:30 | Contexto: atores e fronteira
 
 **[SLIDE 2 — contexto e fronteira]**
 
-**[A2]:** “Mapeamos seis atores: administrador, psicólogo, atendente, cliente/paciente, o comitê de ética como destinatário autorizado e um serviço externo de notificação. Os quatro atores internos compartilham identidade e autenticação, por isso usamos uma generalização justificada, e não quatro desenhos repetidos.”
+**[A2]:** “Identificamos seis atores: administrador, psicólogo, atendente, cliente/paciente, comitê de ética como destinatário autorizado e serviço externo de notificação. Os quatro atores internos compartilham autenticação, por isso os generalizamos em vez de desenhar quatro vezes o mesmo usuário.”
 
-**[TELA]** Abrir `diagramas/exportados/01-contexto.svg` por 5 segundos.
+**[TELA]** Abrir `diagramas/exportados/01-contexto.svg` e apontar a fronteira.
 
-**[A1]:** “A fronteira é deliberada: prontuário clínico de terceiros e instrumentos psicológicos validados ficaram **fora**. Dentro estão identidade, administração, agenda, atendimento conceitual e a nossa inovação, que veremos adiante. Delimitar isso evita que o modelo cresça sem propósito.”
+**[A1]:** “A fronteira foi deliberada: prontuário clínico de terceiros e instrumentos psicológicos validados ficaram **fora**. Dentro ficaram identidade, administração, agenda, atendimento conceitual e a triagem. Delimitar evita que o modelo cresça sem propósito.”
+
+**[A6]:** “Essa delimitação também é uma decisão ética: o sistema registra **sinais categóricos**, nunca relatos identificáveis de pacientes.”
 
 ---
 
-## 1:45 – 2:45 | Solução — visão geral e inovação
+## Bloco 3 — 1:30 a 2:20 | Solução e inovação
 
 **[SLIDE 3 — visão da solução]**
 
-**[A1]:** “A solução é um sistema em camadas: interface web e móvel, serviços de aplicação, núcleo de domínio, infraestrutura e segurança transversal. O domínio não conhece banco nem interface — isso é o que chamamos de baixo acoplamento.”
+**[A1]:** “A arquitetura é em camadas: interface web e móvel, serviços de aplicação, núcleo de domínio, infraestrutura e segurança transversal. O domínio não conhece banco nem interface — é o nosso baixo acoplamento.”
 
-**[A2]:** “A inovação é a **triagem de risco com consentimento**. Registramos sinais categóricos durante o atendimento, classificamos em baixo, moderado ou alto, criamos um plano de segurança e — aqui está o ponto sensível — só encaminhamos a notificação se houver consentimento ativo e vigente. O registro da triagem nunca é apagado, mesmo quando o envio é bloqueado.”
+**[A6]:** “A inovação é a **triagem de risco com consentimento**. Durante o atendimento registramos sinais, classificamos em baixo, moderado ou alto e criamos um plano de segurança. O ponto sensível vem depois: só encaminhamos a notificação se o consentimento estiver **ativo e vigente**. Se o consentimento for revogado, o encaminhamento é bloqueado, mas a triagem continua registrada e auditada.”
 
 **[TELA]** Abrir `diagramas/exportados/04-objetos.svg` e apontar `tri1`, `cons1` e `not1`.
 
 ---
 
-## 2:45 – 4:45 | Modelagem — casos de uso, classes, sequência, estados e persistência
+## Bloco 4 — 2:20 a 3:55 | Modelagem: UC, classes, sequência e estados
 
 **[SLIDE 4 — casos de uso]**
 
-**[A2]:** “Temos 19 casos de uso. Dois relacionamentos merecem atenção: agendar **inclui** verificar disponibilidade, porque sem isso violaríamos a regra RN-006; e registrar triagem **inclui** verificar consentimento. Já o encaminhamento **estende** a triagem somente quando o nível é alto e o consentimento é válido. Generalizamos os atores internos porque todos autenticam, mas diferem nas permissões.”
+**[A2]:** “São 19 casos de uso. Agendar **inclui** verificar disponibilidade — sem isso violaríamos a RN-006. Registrar triagem **inclui** verificar consentimento. O encaminhamento **estende** a triagem apenas quando o risco é alto e o consentimento é válido.”
 
-**[TELA]** Abrir `02-casos-de-uso.svg`; mostrar as setas `<<include>>` e `<<extend>>`.
+**[TELA]** Abrir `02-casos-de-uso.svg`; mostrar `<<include>>` e `<<extend>>`.
 
 **[SLIDE 5 — classes de domínio]**
 
-**[A2]:** “No modelo de domínio, 19 classes têm responsabilidade focada. Usamos herança de verdade — Pessoa, Profissional e Psicólogo —, composição quando o ciclo de vida é dependente, como Atendimento e Registro de Evolução, e agregação quando a permissão sobrevive ao perfil. Onde o comportamento varia, usamos contrato: a interface INotificador tem três implementações, trocando e-mail por SMS sem alterar o domínio.”
+**[A3]:** “No domínio, 19 classes têm responsabilidade focada. Usamos herança real — Pessoa → Profissional → Psicólogo —, composição quando o ciclo de vida é dependente, como Atendimento e Registro de Evolução, e agregação quando a permissão sobrevive ao perfil. Quando o comportamento varia, entra um contrato: `INotificador` tem três implementações, e trocar e-mail por SMS não altera o domínio.”
 
-**[TELA]** Abrir `03-classes-dominio.svg`; apontar `Pessoa → Profissional → Psicologo` e `INotificador`.
+**[TELA]** Abrir `03-classes-dominio.svg`; apontar a herança e `INotificador`.
 
 **[SLIDE 6 — sequência e estados]**
 
-**[A2]:** “A sequência da triagem mostra a colaboração: classificar, definir plano, validar consentimento, enviar e auditar. Cada mensagem corresponde a uma operação que está no diagrama de classes — não inventamos mensagem fora do modelo. O agendamento tem seis estados com evento, guarda e ação: confirmar, cancelar antes de duas horas, cancelamento tardio, falta e realização.”
+**[A3]:** “A sequência da triagem mostra a colaboração: classificar, definir plano, validar consentimento, notificar e auditar. Cada mensagem corresponde a uma operação declarada no diagrama de classes — não inventamos mensagem. O agendamento tem seis estados com evento, guarda e ação: confirmar, cancelar até duas horas, cancelamento tardio, falta e realização.”
 
 **[TELA]** Abrir `05-sequencia-triagem.svg` e depois `08-estados-agendamento.svg`.
 
-**[SLIDE 7 — persistência]**
-
-**[A1]:** “Na persistência, o DER virou 20 tabelas em MySQL 8, com chaves estrangeiras, UNIQUE e CHECK. A relação muitos-para-muitos entre perfil e permissão virou tabela de junção; a relação entre psicólogo e cliente virou a classe de associação Vínculo, que guarda início, fim e situação. Para garantir um vínculo ativo por cliente, usamos uma coluna gerada e um índice único — a regra está no banco, não só na tela.”
-
-**[TELA]** Abrir `13-der.svg` e, se houver tempo, `persistencia/ddl-mysql.sql` na constraint `uq_cliente_ativo`.
-
 ---
 
-## 4:45 – 5:45 | Qualidade — normas, rastreabilidade e critérios
+## Bloco 5 — 3:55 a 4:50 | Persistência e qualidade
+
+**[SLIDE 7 — persistência]**
+
+**[A4]:** “O DER virou 20 tabelas em MySQL 8, com chaves estrangeiras, UNIQUE e CHECK. Perfil e Permissão, que são N:N, viraram tabela de junção. Psicólogo e Cliente viraram a classe de associação `Vínculo`, com início, fim e situação. Para garantir um vínculo ativo por cliente, usamos coluna gerada e índice único: a regra está no banco, não só na tela.”
+
+**[TELA]** Abrir `13-der.svg`; se houver tempo, mostrar `uq_cliente_ativo` no `ddl-mysql.sql`.
 
 **[SLIDE 8 — qualidade e normas]**
 
-**[A2]:** “Aplicamos as nove características da ISO/IEC 25010:2023. Segurança, por exemplo, virou: senha apenas como hash, RBAC com negação por padrão, auditoria imutável por cinco anos e consentimento versionado. Proteção operacional virou classificação de risco e agregação mínima de cinco registros para evitar reidentificação.”
+**[A5]:** “Aplicamos as nove características da ISO/IEC 25010:2023 com critérios mensuráveis. A 25019:2023 nos deu a qualidade em uso. As normas retiradas — 9126-1 e 15504 — aparecem só como contexto histórico. Para o processo usamos a família 330xx, para o ciclo de vida a 12207:2026, para requisitos a 29148 e para arquitetura a 42010:2022.”
 
-**[A1]:** “Tratamos as normas retiradas com honestidade: a ISO/IEC 9126-1:2001 e a ISO/IEC 15504 aparecem só como contexto histórico. Usamos a 25010:2023, a 25019:2023 para qualidade em uso, a família 330xx para autoavaliar nosso processo, a 12207:2026 para o ciclo de vida, a 29148 para requisitos e a 42010 para arquitetura.”
-
-**[SLIDE 9 — rastreabilidade]**
-
-**[A2]:** “A matriz de rastreabilidade é a nossa principal evidência: 17 requisitos funcionais, 19 casos de uso, 12 testes conceituais e 20 tabelas, com **zero elementos órfãos**. Se um requisito muda, sabemos quais artefatos revisar.”
+**[A6]:** “Em proteção operacional, isso virou classificação de risco e agregação mínima de cinco registros, para evitar reidentificação.”
 
 ---
 
-## 5:45 – 6:45 | Decisões — alternativas e justificativas
+## Bloco 6 — 4:50 a 5:40 | Decisões e alternativas defendidas
 
-**[SLIDE 10 — decisões]**
+**[SLIDE 9 — decisões]**
 
-**[A1]:** “Três decisões que gostaríamos de defender. Primeira: Vínculo como classe de associação, em vez de uma relação many-to-many sem semântica — assim preservamos histórico. Segunda: notificação como entidade com estado e falha, em vez de uma chamada direta ao e-mail — assim conseguimos auditar e reagendar. Terceira: inativação lógica em vez de exclusão física — auditoria e histórico conceitual sobrevivem.”
+**[A1]:** “Três decisões que defendemos. Primeira: `Vínculo` como classe de associação, em vez de um N:N sem semântica — preservamos vigência e histórico. Segunda: notificação como entidade com estado e falha, em vez de chamada direta ao e-mail — conseguimos auditar e reagendar. Terceira: inativação lógica em vez de exclusão física — histórico e auditoria sobrevivem.”
 
-**[A2]:** “Escolhemos também TPT para herança, índice com desnormalização controlada em Agendamento para desempenho, e contrato OpenAPI único para web e mobile. Cada alternativa e consequência está registrada como ADR no capítulo de arquitetura.”
+**[A3]:** “Escolhemos TPT para a herança, evitando colunas nulas e duplicação.”
+
+**[A4]:** “E desnormalizamos `psicologo_id` e `cliente_id` em Agendamento só para o índice de desempenho, com FK composta que impede divergência.”
+
+**[TELA]** Abrir `07-arquitetura.md` na tabela de ADRs.
 
 ---
 
-## 6:45 – 7:40 | Encerramento — valor, limitações e próximos passos
+## Bloco 7 — 5:40 a 6:20 | Rastreabilidade e verificação
 
-**[SLIDE 11 — encerramento]**
+**[SLIDE 10 — rastreabilidade]**
 
-**[A1]:** “O valor do modelo é permitir que outra equipe comece a implementar sem nos perguntar: o que o sistema faz, quem usa, como os objetos colaboram, como mudam de estado, como os dados são gravados e como tudo isso é avaliado.”
+**[A2]:** “A matriz é nossa principal evidência: 17 requisitos funcionais, 12 não funcionais, 18 regras, 19 casos de uso, 12 testes e 20 tabelas, com **zero elementos órfãos**. Se um requisito muda, sabemos exatamente quais artefatos revisar.”
 
-**[A2]:** “Limitações: não implementamos o código, não usamos dados reais e a regra de triagem é conceitual — não substitui instrumento clínico validado. Próximos passos: validar os critérios de aceite com profissionais, automatizar os 12 testes conceituais, gerar o contrato OpenAPI e executar o teste de carga de 100 usuários.”
+**[A2]:** “Exemplo completo da inovação: problema de risco não estruturado → RF-012 → UC-012 → `TriagemRisco.classificar()` → sequência, comunicação e atividades → `triagem_risco` e `plano_seguranca` → Q-09 → CT-08. É isso que prova que o vídeo e o dossiê descrevem o mesmo sistema.”
 
-**[A1]:** “Obrigados. O dossiê, as fontes editáveis dos diagramas, o DDL, o roteiro e este pitch descrevem exatamente a mesma solução: o PsiConecta.”
+**[TELA]** Abrir `dossie/11-rastreabilidade.md` §11.7.
 
-**[SLIDE 12 — referências/contato]**
+---
+
+## Bloco 8 — 6:20 a 6:50 | Processo e equipe
+
+**[SLIDE 11 — processo e equipe]**
+
+**[A5]:** “Registramos oito processos, de planejamento a lições aprendidas, com objetivo, atividades, produto, evidência e melhoria. Cinco deles estão no nível 3 da escala 330xx e três no nível 2. Cada um dos seis integrantes tem função e atuação por etapa no relatório — ninguém ficou de fora.”
+
+**[TELA]** Mostrar `relatorio-equipe/funcoes-e-atuacao.md` rapidamente.
+
+---
+
+## Bloco 9 — 6:50 a 7:35 | Encerramento
+
+**[SLIDE 12 — encerramento]**
+
+**[A1]:** “O valor do modelo é permitir que outra equipe comece a implementar sem precisar nos perguntar o que o sistema faz, quem usa, como os objetos colaboram, como mudam de estado, como os dados são gravados e como tudo é avaliado.”
+
+**[A2]:** “Limitações: não implementamos código, não usamos dados reais e a regra de triagem é conceitual — não substitui instrumento clínico validado. Próximos passos: validar critérios com profissionais, automatizar os 12 testes, gerar o contrato OpenAPI e testar 100 usuários concorrentes.”
+
+**[A6]:** “E o mais importante: a inovação só é segura porque o consentimento é respeitado e cada ação sensível é auditada.”
+
+**[A1]:** “Obrigados. Dossiê, fontes editáveis, DDL, slides e este pitch descrevem exatamente o mesmo **PsiConecta**.”
 
 ---
 
 ## Notas de gravação
 
 - **Tempo:** ensaiar com cronômetro; cada bloco tem margem de 10 a 15 segundos.
-- **Voz:** alternar [Aluno 1] e [Aluno 2] a cada bloco; os demais podem aparecer na demonstração de tela.
-- **Áudio:** gravar em ambiente silencioso; usar microfone externo se disponível.
-- **Imagem:** tela cheia no SVG, com zoom de 2 a 3 segundos antes de apontar um elemento.
+- **Ordem de fala:** A1 → A2 → A1 → A6 → A1 → A2 → A6 → A2 → A3 → A3 → A4 → A5 → A6 → A1 → A3 → A4 → A2 → A2 → A5 → A1 → A2 → A6 → A1.
+- **Voz:** falas curtas e alternadas; quem não fala opera a tela ou aponta o artefato no momento certo.
+- **Áudio:** ambiente silencioso; microfone externo se disponível; evitar ler diretamente o dossiê.
+- **Imagem:** SVG em tela cheia, com 2 a 3 segundos de zoom antes de apontar um elemento.
 - **Arquivo final:** `pitch/psiconecta-pitch.mp4` (ou formato aceito pelo professor), anexo ao repositório.
 - **Coerência:** se alterar qualquer afirmação do vídeo, revisar a matriz em `dossie/11-rastreabilidade.md`.
