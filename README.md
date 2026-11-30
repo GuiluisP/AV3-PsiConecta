@@ -33,6 +33,8 @@
 | `pitch/roteiro.md` | Roteiro do pitch em 5:00 (mínimo e limite), com falas, tempos e responsáveis |
 | `pitch/roteiro-pitch.pdf` | PDF do roteiro com links clicáveis para as **imagens PlantUML** e índice de arquivos |
 | `pitch/links-plantuml.txt` | URLs PNG/SVG dos 16 diagramas, geradas diretamente do PlantUML |
+| `pitch/fotos-por-slide.md` | Qual foto usar em cada slide, com o arquivo e a URL PlantUML |
+| `pitch/imagens-slide/*.png` | PNGs prontos para arrastar para os slides, baixados do PlantUML |
 | `pitch/slides.md` | 10 slides Marp com as imagens vindas do PlantUML |
 | `pitch/slides-exportados-locais.md` | Versão offline dos slides, com SVGs exportados (sem internet) |
 | `pitch/quadro-participacao-whatsapp.txt` | Quadro enxuto para preencher e enviar no grupo |
