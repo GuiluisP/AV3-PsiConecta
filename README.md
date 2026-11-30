@@ -28,11 +28,13 @@
 | `dossie/11-rastreabilidade.md` | Matriz de rastreabilidade e verificação de consistência |
 | `dossie/12-conclusao-e-referencias.md` | Conclusão, limitações, próximos passos e referências |
 | `diagramas/plantuml/*.puml` | **Fontes editáveis** de todos os diagramas UML e do DER |
-| `diagramas/exportados/*.svg` | Exportações legíveis (vetoriais) dos diagramas |
+| `diagramas/exportados/*.svg` | Exportações locais (vetoriais), mantidas como prova offline |
 | `persistencia/ddl-mysql.sql` | Script DDL MySQL 8 com PK, FK, UNIQUE, CHECK e índices |
 | `pitch/roteiro.md` | Roteiro do pitch em 5:00 (mínimo e limite), com falas, tempos e responsáveis |
-| `pitch/roteiro-pitch.pdf` | PDF do roteiro de 5 minutos com links clicáveis para os SVGs e índice de arquivos |
-| `pitch/slides.md` | 10 slides Marp alinhados ao roteiro de 5 minutos |
+| `pitch/roteiro-pitch.pdf` | PDF do roteiro com links clicáveis para as **imagens PlantUML** e índice de arquivos |
+| `pitch/links-plantuml.txt` | URLs PNG/SVG dos 16 diagramas, geradas diretamente do PlantUML |
+| `pitch/slides.md` | 10 slides Marp com as imagens vindas do PlantUML |
+| `pitch/slides-exportados-locais.md` | Versão offline dos slides, com SVGs exportados (sem internet) |
 | `pitch/quadro-participacao-whatsapp.txt` | Quadro enxuto para preencher e enviar no grupo |
 | `pitch/roteiro-7min35-arquivo.md` | Versão anterior arquivada (7:35) para referência |
 | `relatorio-equipe/funcoes-e-atuacao.md` | Função de cada integrante e atuação em todas as etapas |
@@ -56,7 +58,7 @@ Alternativas:
 - **VS Code:** extensões *PlantUML Language Support* + *PlantUML: Preview* (preview ao vivo);
 - **CLI (opcional):** `java -jar plantuml.jar -tsvg diagramas/plantuml/*.puml`.
 
-> Os `.svg` são exportações para leitura/apresentação. A edição do **diagrama** deve ser feita no `.puml` e depois reexportada — é isso que garante que fonte e imagem continuem idênticas.
+> No pitch, as **fotos dos diagramas vêm do PlantUML**, não dos SVGs exportados: as URLs em `pitch/links-plantuml.txt` e as imagens de `pitch/slides.md` são geradas pelo servidor a partir dos `.puml`. Os SVGs locais ficam apenas como cópia offline. A edição do diagrama continua sendo feita no `.puml`.
 
 ## 3. Antes de entregar
 

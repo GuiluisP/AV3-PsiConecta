@@ -3,9 +3,10 @@
 **Duração alvo:** 5:00 exatos — o enunciado define 5 minutos como mínimo **e** limite.  
 **Participação:** os 6 integrantes falam; o exigido é no mínimo 2.  
 **Slides:** `slides.md` (10 slides, cerca de 30 segundos por slide)  
+**Imagens:** renderizadas pelo PlantUML a partir dos `.puml`; links clicáveis no PDF e em `links-plantuml.txt`.  
 **Regra de ouro:** não ler o dossiê. Em cada fala: uma decisão, um artefato e o porquê.
 
-> Legenda: **[A1]** … **[A6]** = fala do aluno; **[TELA]** = abrir o SVG; **[SLIDE n]** = trocar de slide. Substitua os marcadores pelos nomes reais antes de gravar.
+> Legenda: **[A1]** … **[A6]** = fala do aluno; **[TELA]** = abrir a imagem PlantUML (link no PDF); **[SLIDE n]** = trocar de slide. Substitua os marcadores pelos nomes reais antes de gravar.
 
 ## Quadro de participação (preencher antes de gravar)
 
@@ -42,7 +43,7 @@
 
 **[A6]:** “E apenas sinais categóricos — nunca relatos identificáveis de pacientes.”
 
-**[TELA]** Abrir `diagramas/exportados/01-contexto.svg`.
+**[TELA]** Abrir `01-contexto.png`.
 
 ---
 
@@ -54,7 +55,7 @@
 
 **[A6]:** “A inovação é a **triagem de risco com consentimento**: registramos sinais, classificamos e criamos um plano de segurança. Só encaminhamos se o consentimento estiver ativo e vigente. Revogado? O envio é bloqueado, mas a triagem permanece registrada e auditada.”
 
-**[TELA]** Abrir `diagramas/exportados/04-objetos.svg`; apontar `tri1`, `cons1`, `not1`.
+**[TELA]** Abrir `04-objetos.png`; apontar `tri1`, `cons1`, `not1`.
 
 ---
 
@@ -64,13 +65,13 @@
 
 **[A2]:** “São 19 casos de uso. Agendar **inclui** verificar disponibilidade; triagem **inclui** verificar consentimento; encaminhamento **estende** a triagem só com risco alto e consentimento válido.”
 
-**[TELA]** Abrir `diagramas/exportados/02-casos-de-uso.svg`.
+**[TELA]** Abrir `02-casos-de-uso.png`.
 
 **[SLIDE 5 — classes]**
 
 **[A3]:** “19 classes com responsabilidade focada. Herança real: Pessoa → Profissional → Psicólogo. Composição em Atendimento e Registro; agregação em Perfil e Permissão. `INotificador` troca e-mail, SMS e push sem alterar o domínio.”
 
-**[TELA]** Abrir `diagramas/exportados/03-classes-dominio.svg`.
+**[TELA]** Abrir `03-classes-dominio.png`.
 
 ---
 
@@ -86,7 +87,7 @@
 
 **[A4]:** “Persistência: 20 tabelas com FK, UNIQUE e CHECK. Perfil e Permissão viram junção; Psicólogo e Cliente viram `Vínculo`, com coluna gerada que garante um vínculo ativo por cliente.”
 
-**[TELA]** Abrir `diagramas/exportados/05-sequencia-triagem.svg`, `diagramas/exportados/08-estados-agendamento.svg` e `diagramas/exportados/13-der.svg`.
+**[TELA]** Abrir `05-sequencia-triagem.png`, `08-estados-agendamento.png` e `13-der.png`.
 
 ---
 
