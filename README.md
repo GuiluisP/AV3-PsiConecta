@@ -46,21 +46,27 @@
 
 A ferramenta utilizada para os diagramas foi **PlantUML**. Portanto, atendemos literalmente o item 15 do enunciado — *“Fontes dos diagramas na ferramenta utilizada e exportações legíveis”* — com:
 
-- **Fonte editável nativa:** `diagramas/plantuml/*.puml` — texto puro, editable em qualquer editor (Bloco de Notas, VS Code, Notepad++);
-- **Exportação legível:** `diagramas/exportados/*.svg` — vetorial, abre em qualquer navegador e mantém nitidez ao ampliar.
+- **Fonte editável nativa:** `diagramas/plantuml/*.puml` — texto puro, editável em qualquer editor (Bloco de Notas, VS Code, Notepad++);
+- **Exportação legível:** `diagramas/exportados/*.svg` — vetorial, abre em qualquer navegador e mantém nitidez ao ampliar;
+- **Imagens do pitch:** PNGs gerados pelo PlantUML em `pitch/imagens-slide/`, com as URLs em `pitch/links-plantuml.txt`.
 
-Para editar e renderizar novamente (sem instalar nada):
+### Passo a passo para editar um diagrama
 
-1. Abra o `.puml` em um editor de texto e altere o que for necessário;
-2. Cole o conteúdo em <https://www.plantuml.com/plantuml/> e clique em *Submit*;
-3. Baixe o SVG atualizado para `diagramas/exportados/`.
+1. Abra `diagramas/plantuml/` e escolha o `.puml` (ex.: `05-sequencia-triagem.puml`).
+2. Abra o arquivo no Bloco de Notas, Notepad++ ou VS Code. Ele é só texto:
+   - classes: `class Psicologo { + criarTriagem() }`
+   - setas de sequência: `Psicologo -> Servico : registrar sinal`
+   - estados: `A --> B : evento`
+3. Salve e renderize:
+   - **Sem instalar nada:** copie todo o conteúdo, cole em <https://www.plantuml.com/plantuml/> e clique em *Submit*;
+   - **VS Code:** instale *PlantUML Language Support* + *PlantUML: Preview* e use *Open Preview* (Alt+D);
+   - **CLI (opcional):** `java -jar plantuml.jar -tsvg diagramas/plantuml/*.puml`.
+4. Atualize o que depende da imagem:
+   - copie a nova URL `.../plantuml/png/...` e troque a antiga em `pitch/slides.md` e `pitch/fotos-por-slide.md`;
+   - baixe o PNG para `pitch/imagens-slide/` mantendo o nome do arquivo;
+   - regenere `pitch/links-plantuml.txt` e `pitch/roteiro-pitch.pdf` (o OpenCode faz isso automaticamente se você pedir).
 
-Alternativas:
-
-- **VS Code:** extensões *PlantUML Language Support* + *PlantUML: Preview* (preview ao vivo);
-- **CLI (opcional):** `java -jar plantuml.jar -tsvg diagramas/plantuml/*.puml`.
-
-> No pitch, as **fotos dos diagramas vêm do PlantUML**, não dos SVGs exportados: as URLs em `pitch/links-plantuml.txt` e as imagens de `pitch/slides.md` são geradas pelo servidor a partir dos `.puml`. Os SVGs locais ficam apenas como cópia offline. A edição do diagrama continua sendo feita no `.puml`.
+> Se a mudança alterar requisitos, classes ou tabelas, revise também `dossie/11-rastreabilidade.md` para manter zero órfãos. Nunca edite o PNG/SVG diretamente: a fonte é sempre o `.puml`.
 
 ## 3. Antes de entregar
 
