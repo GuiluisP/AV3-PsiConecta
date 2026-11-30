@@ -30,10 +30,11 @@
 | `diagramas/plantuml/*.puml` | **Fontes editáveis** de todos os diagramas UML e do DER |
 | `diagramas/exportados/*.svg` | Exportações legíveis (vetoriais) dos diagramas |
 | `persistencia/ddl-mysql.sql` | Script DDL MySQL 8 com PK, FK, UNIQUE, CHECK e índices |
-| `pitch/roteiro.md` | Roteiro de vídeo com falas, tempos e responsáveis |
-| `pitch/roteiro-pitch.pdf` | PDF do roteiro com links clicáveis para os SVGs e índice de arquivos |
-| `pitch/slides.md` | Slides Marp prontos para gravação/exportação |
+| `pitch/roteiro.md` | Roteiro do pitch em 5:00 (mínimo e limite), com falas, tempos e responsáveis |
+| `pitch/roteiro-pitch.pdf` | PDF do roteiro de 5 minutos com links clicáveis para os SVGs e índice de arquivos |
+| `pitch/slides.md` | 10 slides Marp alinhados ao roteiro de 5 minutos |
 | `pitch/quadro-participacao-whatsapp.txt` | Quadro enxuto para preencher e enviar no grupo |
+| `pitch/roteiro-7min35-arquivo.md` | Versão anterior arquivada (7:35) para referência |
 | `relatorio-equipe/funcoes-e-atuacao.md` | Função de cada integrante e atuação em todas as etapas |
 | `checklist-final.md` | Checklist do item 21 do enunciado com evidências |
 

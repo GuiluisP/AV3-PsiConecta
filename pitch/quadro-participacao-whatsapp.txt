@@ -1,49 +1,50 @@
 QUADRO DE PARTICIPAÇÃO - PITCH PSICONECTA
-Duração: 7 a 8 minutos | 6 alunos (todos falam; o enunciado exige no mínimo 2)
+Duração: 5:00 (mínimo e limite) | 6 alunos (todos falam; o enunciado exige no mínimo 2)
 
 1) ALUNO 1
 Nome: ____________________________
 Matrícula: _______________________
-Fala: abertura, arquitetura, decisões e encerramento
-Blocos: 1, 2, 4, 6, 9  |  ~1:45
+Fala: abertura, fronteira, arquitetura, decisões, encerramento
+Blocos: 1, 2, 3, 5, 7, 8  |  ~1:12
 Confirmo: (  )
 
 2) ALUNO 2
 Nome: ____________________________
 Matrícula: _______________________
-Fala: requisitos, casos de uso, rastreabilidade
-Blocos: 1, 2, 4, 7, 9  |  ~1:35
+Fala: questão, atores, casos de uso, matriz, limitações
+Blocos: 1, 2, 4, 6, 8  |  ~1:23
 Confirmo: (  )
 
 3) ALUNO 3
 Nome: ____________________________
 Matrícula: _______________________
-Fala: classes, sequência e estados
-Blocos: 4, 6  |  ~1:05
+Fala: classes, sequência/estados, TPT
+Blocos: 4, 5, 7  |  ~0:40
 Confirmo: (  )
 
 4) ALUNO 4
 Nome: ____________________________
 Matrícula: _______________________
-Fala: persistência, DDL e desempenho
-Blocos: 4, 6  |  ~0:55
+Fala: DER, DDL, desempenho
+Blocos: 5, 7  |  ~0:30
 Confirmo: (  )
 
 5) ALUNO 5
 Nome: ____________________________
 Matrícula: _______________________
-Fala: normas, processo e controle dos slides
-Blocos: 5, 8  |  ~0:55
+Fala: normas, processo
+Blocos: 6, 7  |  ~0:25
 Confirmo: (  )
 
 6) ALUNO 6
 Nome: ____________________________
 Matrícula: _______________________
-Fala: inovação, consentimento e ética
-Blocos: 2, 3, 5, 9  |  ~1:20
+Fala: ética, inovação, consentimento
+Blocos: 2, 3, 6, 8  |  ~0:50
 Confirmo: (  )
 
 REGRAS RÁPIDAS
 - Não ler o dossiê: explicar decisão + mostrar artefato + dizer por quê.
 - Cada um responde no grupo: NOME / MATRÍCULA / OK (ou pede troca de bloco).
-- Depois eu substituo os marcadores no dossiê e gravo o psiconecta-pitch.mp4.
+- Ensaie com cronômetro: 5:00 é o mínimo e também o limite.
+
