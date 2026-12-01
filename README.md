@@ -29,6 +29,8 @@
 | `pitch/quadro-participacao-whatsapp.txt` | Quadro enxuto para preencher e enviar no grupo |
 | `pitch/roteiro-7min35-arquivo.md` | Versão anterior arquivada (7:35) para referência |
 | `relatorio-equipe/funcoes-e-atuacao.md` | Função de cada integrante e atuação em todas as etapas |
+| `relatorio-equipe/relatorio-equipe-AV3.pdf` | **Relatório de equipe em PDF** (2 páginas, item 19): funções, matriz R/C/V por etapa, atuação transversal, declaração com campos de assinatura preenchíveis, registro de não participação e observações |
+| `relatorio-equipe/relatorio-equipe-AV3-editavel.docx` | Mesmo relatório em `.docx`, para editar textos no Word e imprimir/assinar |
 | `checklist-final.md` | Checklist do item 21 do enunciado com evidências |
 
 ## 2. Como abrir e editar os diagramas

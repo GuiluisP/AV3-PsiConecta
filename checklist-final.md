@@ -28,7 +28,7 @@ Marque cada item após conferir a evidência. Todos os itens abaixo estão atend
 | Normas retiradas não usadas como atuais | Sim — tratamento histórico explícito |
 | Dados reais de pacientes proibidos | Sim — nenhum dado real; RN-010 |
 | Documentação e vídeo presentes | Dossiê completo; roteiro + slides prontos para gravação |
-| Relatório com a função de cada integrante | `relatorio-equipe/funcoes-e-atuacao.md` — 6 integrantes listados, 5 participantes ativos e registro de ausência do Aluno 2 |
+| Relatório com a função de cada integrante | `relatorio-equipe/relatorio-equipe-AV3.pdf` (2 páginas) e `relatorio-equipe-AV3-editavel.docx` — 6 integrantes listados, 5 participantes ativos e registro de ausência do Aluno 2 |
 | Entrega no prazo | Turma C — entrega em 01/12/2026 |
 | Grupo com no máximo 6 alunos | Sim — 6 integrantes (o enunciado penaliza **mais de 6**) |
 
@@ -37,7 +37,7 @@ Marque cada item após conferir a evidência. Todos os itens abaixo estão atend
 - [x] Dossiê consolidado em PDF: `DOSSIE-PsiConecta-AV3.pdf` (75 páginas, sumário com 86 entradas, 16 diagramas vetoriais).
 - [x] Nomes reais preenchidos (capa, relatório, roteiro, slides e README); falta a matrícula de Guilherme Santana (não participante).
 - [x] Turma e data preenchidas na capa (Turma C, entrega em 01/12/2026; professor CELSO BARRETO).
-- [ ] Preencher as assinaturas da declaração do relatório de equipe (5 participantes).
+- [ ] Preencher as assinaturas da declaração do relatório de equipe (5 participantes) no `relatorio-equipe/relatorio-equipe-AV3.pdf` ou à mão no `.docx` impresso.
 - [ ] Gravar o vídeo de **5:00** com os 5 participantes ativos (mínimo exigido: 2) e salvar em `pitch/psiconecta-pitch.mp4`.
 - [ ] (Opcional) Exportar os slides para PDF/PPTX para apoiar a gravação.
 - [x] Publicar o repositório com commits por etapa e README (branch `main`, publicado em https://github.com/GuiluisP/AV3-PsiConecta).

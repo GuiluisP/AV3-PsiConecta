@@ -4,6 +4,8 @@
 **Integrantes:** 6 matriculados no grupo (exatamente no limite permitido — o enunciado penaliza grupos com **mais de 6** alunos), sendo **5 participantes ativos**  
 **Professor(a):** CELSO BARRETO
 
+> **Entrega do item 19:** use `relatorio-equipe-AV3.pdf` (2 páginas, campos de assinatura preenchíveis) ou `relatorio-equipe-AV3-editavel.docx`. Este arquivo é a fonte em texto; o PDF e o `.docx` trazem o mesmo conteúdo no formato de entrega.
+
 > Todos os 6 integrantes estão listados abaixo, conforme o item 19 do enunciado (“alunos não listados recebem nota zero”). O **Aluno 2, Guilherme Santana, não participou** da elaboração do trabalho e não informou matrícula; sua ausência está registrada na seção 5. Os demais nomes e matrículas foram informados pela própria equipe.
 
 ## 1. Função de cada integrante

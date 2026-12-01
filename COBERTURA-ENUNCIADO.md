@@ -188,7 +188,7 @@ Legenda: ✅ atendido · ⚠️ parcial/depende de você
 | Item | Onde está | Status |
 |---|---|---|
 | 18. Evidências para todos os critérios de avaliação (5 + 5 pontos) | `DOSSIE-PsiConecta-AV3.pdf` §11 e §9.4, `checklist-final.md` | ✅ |
-| 19. Relatório com função de cada integrante e atuação | `relatorio-equipe/funcoes-e-atuacao.md` | ✅ |
+| 19. Relatório com função de cada integrante e atuação | `relatorio-equipe/relatorio-equipe-AV3.pdf` (2 páginas, campos de assinatura preenchíveis) e fonte em `relatorio-equipe/funcoes-e-atuacao.md` | ✅ |
 | 19. Alunos não listados → nota zero | Tabela de declaração no relatório — 6 listados, 5 participantes e ausência do Aluno 2 registrada | ✅ |
 | 19. Entrega no prazo | Turma C — entrega em 01/12/2026 | ✅ |
 | 19. Grupo com mais de 6 alunos | 6 integrantes listados — exatamente no limite permitido | ✅ |
