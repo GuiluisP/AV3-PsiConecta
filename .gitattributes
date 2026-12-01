@@ -1,0 +1,14 @@
+# Binários nunca devem sofrer conversão de fim de linha.
+*.pdf  binary
+*.png  binary
+*.zip  binary
+*.docx binary
+*.jpg  binary
+*.jpeg binary
+
+# Fontes e documentos em texto: normalizados para LF no repositório.
+*.puml text eol=lf
+*.svg  text eol=lf
+*.md   text eol=lf
+*.txt  text eol=lf
+*.sql  text eol=lf
