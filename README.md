@@ -3,7 +3,9 @@
 **Projeto:** PsiConecta — plataforma unificada para psicólogos de diferentes áreas de atuação  
 **Unidade curricular:** Modelagem Orientada a Objetos  
 **Valor:** AV3 — 10,0 pontos  
-**Status:** dossiê completo e rastreável (versão 1.0)
+**Status:** dossiê completo e rastreável (versão 1.0)  
+**Repositório:** https://github.com/GuiluisP/AV3-PsiConecta  
+**Turma:** C · **Professor:** CELSO BARRETO · **Entrega:** 01/12/2026
 
 > Este pacote contém a especificação modelada do sistema. **Não há implementação nem dados reais de pacientes.** Os 6 integrantes estão listados no dossiê, mas **5 participaram** da elaboração. O Aluno 2 (Guilherme Santana) não participou e não informou matrícula.
 

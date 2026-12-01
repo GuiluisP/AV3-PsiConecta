@@ -2,7 +2,7 @@
 
 **Pergunta respondida:** “tudo o que o trabalho pede está aqui?”
 
-**Resumo:** todo o conteúdo **documentável e modelável** está presente. A capa está completa (Turma C, professor CELSO BARRETO, entrega em 01/12/2026). Restam **4 pendências de execução**: gravação do vídeo, publicação do repositório remoto, confirmação da ferramenta exigida pelo professor e envio final do ZIP/Drive. A matrícula do Aluno 2 não bloqueia nada, pois ele não participou.
+**Resumo:** todo o conteúdo **documentável e modelável** está presente. A capa está completa (Turma C, professor CELSO BARRETO, entrega em 01/12/2026) e o repositório já está publicado. Restam **3 pendências de execução**: gravação do vídeo, confirmação da ferramenta exigida pelo professor e envio final do ZIP/Drive. A matrícula do Aluno 2 não bloqueia nada, pois ele não participou.
 
 Legenda: ✅ atendido · ⚠️ parcial/depende de você
 
@@ -144,7 +144,7 @@ Legenda: ✅ atendido · ⚠️ parcial/depende de você
 | Arquivos editáveis e exportações legíveis | `.puml` (fonte nativa na ferramenta utilizada, PlantUML), `.sql` e `.svg` (exportações legíveis); instruções no README §2 | ✅ |
 | Persistência (DER, relacional, dicionário, mapeamento) | capítulo 8 + DDL | ✅ |
 | Qualidade e normas | capítulos 9 e 10 | ✅ |
-| Repositório com histórico, pastas e README | Git local com commits por etapa, pastas e README | ⚠️ |
+| Repositório com histórico, pastas e README | Publicado em https://github.com/GuiluisP/AV3-PsiConecta (branch `main`, 15 commits) | ✅ |
 | Vídeo-pitch | `pitch/roteiro.md` e `pitch/slides.md` | ⚠️ |
 
 **Ajustes necessários nestes itens:**
@@ -203,9 +203,8 @@ Legenda: ✅ atendido · ⚠️ parcial/depende de você
 | # | Pendência | Arquivos afetados | Como resolver |
 |---|---|---|---|
 | 1 | Gravar o vídeo de 5:00 com os 5 participantes ativos (mínimo exigido: 2) | `pitch/roteiro.md`, `pitch/slides.md` | Gravar seguindo o roteiro e salvar o MP4 em `pitch/psiconecta-pitch.mp4` |
-| 2 | Informar a matrícula de Guilherme Santana (não participante) | capa, relatório, roteiro | Preencher o campo restante |
-| 3 | Publicar o repositório remoto | `.git` local + `README.md` | `git remote add origin <URL>` e `git push -u origin main` (o branch local é `main`) |
-| 4 | Confirmar se o professor exige outra ferramenta além do PlantUML | `diagramas/plantuml/` | Se ele pedir draw.io/StarUML/Visio, converter os `.puml` para o formato pedido; caso contrário, nada a fazer |
-| 5 | Enviar o ZIP/PDF final para o Drive ou plataforma | `AV3-PsiConecta-entrega.zip`, `pitch/roteiro-pitch.pdf` | Upload manual (o Drive não está sincronizado nesta máquina) |
+| 2 | Informar a matrícula de Guilherme Santana (não participante) | capa, relatório, roteiro | Preencher o campo restante (não bloqueia a entrega) |
+| 3 | Confirmar se o professor exige outra ferramenta além do PlantUML | `diagramas/plantuml/` | Se ele pedir draw.io/StarUML/Visio, converter os `.puml` para o formato pedido; caso contrário, nada a fazer |
+| 4 | Enviar o ZIP/PDF final para o Drive ou plataforma | `AV3-PsiConecta-entrega.zip`, `pitch/roteiro-pitch.pdf` | Upload manual (o Drive não está sincronizado nesta máquina) |
 
 **Conclusão da auditoria:** nada do que é competência da modelagem e da documentação ficou de fora. As pendências são exclusivamente de execução humana/publicação.
