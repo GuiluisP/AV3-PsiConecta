@@ -30,7 +30,7 @@
 |---|---|---|---|
 | Guilherme Luis Paixão Costa | 2250104461 | Líder de projeto e arquitetura | Visão, fronteiras, pacotes, componentes, implantação e decisões |
 | Guilherme Santana | não informada | Não participou | Não contribuiu com a elaboração nem com o pitch; listado apenas para atendimento ao item 19 |
-| Cláudio Correa | não informada | Modelador UML | Casos de uso, classes, objetos, sequência, comunicação, atividades e estados |
+| Cláudio Correa | 2260202601 | Modelador UML | Casos de uso, classes, objetos, sequência, comunicação, atividades e estados |
 | Glebson S. Dos S Júnior | 2250108564 | Engenheiro de dados e qualidade | DER, modelo relacional, DDL, dicionário, ISO 25010 e testes conceituais |
 | Tarcísio O. Santana | 2250107773 | Documentação e apresentação | Consolidação do dossiê, processo/330xx, roteiro e slides do pitch |
 | Theo Tavares Argolo | 2250105092 | Segurança, inovação e ética | Triagem de risco com consentimento, regras RN-010…RN-018, revisão ética e demonstração da inovação |

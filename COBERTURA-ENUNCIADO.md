@@ -203,7 +203,7 @@ Legenda: ✅ atendido · ⚠️ parcial/depende de você
 | # | Pendência | Arquivos afetados | Como resolver |
 |---|---|---|---|
 | 1 | Gravar o vídeo de 5:00 com os 5 participantes ativos (mínimo exigido: 2) | `pitch/roteiro.md`, `pitch/slides.md` | Gravar seguindo o roteiro e salvar o MP4 em `pitch/psiconecta-pitch.mp4` |
-| 2 | Informar as matrículas de Cláudio Correa e de Guilherme Santana (não participante) | capa, relatório, roteiro | Preencher os campos restantes |
+| 2 | Informar a matrícula de Guilherme Santana (não participante) | capa, relatório, roteiro | Preencher o campo restante |
 | 3 | Publicar o repositório remoto | `.git` local + `README.md` | `git remote add origin <URL>` e `git push -u origin master` (o branch local é `master`) |
 | 4 | Preencher turma e data de entrega (professor já preenchido) | `00-capa-e-resumo.md` e `DOSSIE-COMPLETO.md` | Editar as linhas `Turma` e `Data de entrega` na capa |
 | 5 | Confirmar se o professor exige outra ferramenta além do PlantUML | `diagramas/plantuml/` | Se ele pedir draw.io/StarUML/Visio, converter os `.puml` para o formato pedido; caso contrário, nada a fazer |

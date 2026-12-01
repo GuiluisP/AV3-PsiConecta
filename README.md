@@ -5,7 +5,7 @@
 **Valor:** AV3 — 10,0 pontos  
 **Status:** dossiê completo e rastreável (versão 1.0)
 
-> Este pacote contém a especificação modelada do sistema. **Não há implementação nem dados reais de pacientes.** Os 6 integrantes estão listados no dossiê, mas **5 participaram** da elaboração. O Aluno 2 (Guilherme Santana) não participou e não informou matrícula; a matrícula de Cláudio Correa também não foi informada.
+> Este pacote contém a especificação modelada do sistema. **Não há implementação nem dados reais de pacientes.** Os 6 integrantes estão listados no dossiê, mas **5 participaram** da elaboração. O Aluno 2 (Guilherme Santana) não participou e não informou matrícula.
 
 ---
 
@@ -70,7 +70,7 @@ A ferramenta utilizada para os diagramas foi **PlantUML**. Portanto, atendemos l
 
 ## 3. Antes de entregar
 
-1. Confira nomes e matrículas em `dossie/00-capa-e-resumo.md`, `relatorio-equipe/funcoes-e-atuacao.md`, `pitch/roteiro.md` e `pitch/slides.md`; faltam apenas as matrículas de Cláudio Correa e de Guilherme Santana (não participante).
+1. Confira nomes e matrículas em `dossie/00-capa-e-resumo.md`, `relatorio-equipe/funcoes-e-atuacao.md`, `pitch/roteiro.md` e `pitch/slides.md`; falta apenas a matrícula de Guilherme Santana (não participante).
 2. Preencha **turma e data de entrega** na capa do dossiê (o professor já está preenchido).
 3. Preencha as **assinaturas** na declaração de participação do relatório de equipe.
 4. Grave o vídeo de **5:00** com os 5 participantes ativos (mínimo exigido: 2) e salve em `pitch/psiconecta-pitch.mp4`.

@@ -13,7 +13,7 @@
 | Aluno | Nome | Matrícula | O que fala no vídeo | Blocos | Tempo |
 |---|---|---|---|---|---|
 | 1 | Guilherme Luis Paixão Costa | 2250104461 | Abertura, questão, fronteira, arquitetura, decisões, encerramento | 1, 2, 3, 5, 7, 8 | ~1:34 |
-| 3 | Cláudio Correa | não informada | Atores, casos de uso, classes, sequência/estados, TPT | 2, 4, 5, 7 | ~1:15 |
+| 3 | Cláudio Correa | 2260202601 | Atores, casos de uso, classes, sequência/estados, TPT | 2, 4, 5, 7 | ~1:15 |
 | 4 | Glebson S. Dos S Júnior | 2250108564 | Persistência, DDL, desempenho, limitações | 5, 7, 8 | ~0:47 |
 | 5 | Tarcísio O. Santana | 2250107773 | Normas, processo e rastreabilidade | 6, 7 | ~0:30 |
 | 6 | Theo Tavares Argolo | 2250105092 | Ética, inovação e consentimento | 2, 3, 6, 8 | ~0:54 |

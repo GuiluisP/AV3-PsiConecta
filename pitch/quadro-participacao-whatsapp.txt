@@ -19,7 +19,7 @@ Confirmo: (  )
 
 3) ALUNO 3
 Nome: Cláudio Correa
-Matrícula: não informada
+Matrícula: 2260202601
 Fala: atores, casos de uso, classes, sequência/estados, TPT
 Blocos: 2, 4, 5, 7  |  ~1:15
 Confirmo: ( X )
@@ -49,4 +49,4 @@ REGRAS RÁPIDAS
 - Não ler o dossiê: explicar decisão + mostrar artefato + dizer por quê.
 - Cada um responde no grupo: NOME / MATRÍCULA / OK (ou pede troca de bloco).
 - Ensaie com cronômetro: 5:00 é o mínimo e também o limite.
-- Faltam as matrículas de Cláudio Correa e de Guilherme Santana.
+- Falta a matrícula de Guilherme Santana (não participante).

@@ -34,7 +34,7 @@ Marque cada item após conferir a evidência. Todos os itens abaixo estão atend
 
 ## Antes de fechar o pacote
 
-- [x] Nomes reais preenchidos (capa, relatório, roteiro, slides e README); faltam as matrículas de Cláudio Correa e de Guilherme Santana.
+- [x] Nomes reais preenchidos (capa, relatório, roteiro, slides e README); falta a matrícula de Guilherme Santana (não participante).
 - [ ] Preencher turma e data de entrega na capa (professor já preenchido: CELSO BARRETO).
 - [ ] Preencher as assinaturas da declaração do relatório de equipe (5 participantes).
 - [ ] Gravar o vídeo de **5:00** com os 5 participantes ativos (mínimo exigido: 2) e salvar em `pitch/psiconecta-pitch.mp4`.
