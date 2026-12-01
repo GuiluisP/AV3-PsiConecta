@@ -13,9 +13,9 @@
 | Notação principal | UML 2.x (ISO/IEC 19505-2:2012) e modelo relacional de persistência |
 | Entrega | Dossiê, fontes editáveis, script DDL, roteiro/slides do pitch e relatório de equipe |
 | Versão do dossiê | 1.0 |
-| Turma | ____________ |
+| Turma | C |
 | Professor(a) | CELSO BARRETO |
-| Data de entrega | ____ / ____ / ______ |
+| Data de entrega | 01/12/2026 |
 
 ### Identificação da equipe
 

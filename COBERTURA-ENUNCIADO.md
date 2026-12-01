@@ -2,7 +2,7 @@
 
 **Pergunta respondida:** “tudo o que o trabalho pede está aqui?”
 
-**Resumo:** todo o conteúdo **documentável e modelável** está presente. Restam **6 pendências que dependem de você**, porque não podem ser produzidas por este pacote: gravação real do vídeo, matrículas faltantes, publicação do repositório remoto, preenchimento de turma/data, confirmação da ferramenta exigida pelo professor e envio final do ZIP/Drive.
+**Resumo:** todo o conteúdo **documentável e modelável** está presente. A capa está completa (Turma C, professor CELSO BARRETO, entrega em 01/12/2026). Restam **4 pendências de execução**: gravação do vídeo, publicação do repositório remoto, confirmação da ferramenta exigida pelo professor e envio final do ZIP/Drive. A matrícula do Aluno 2 não bloqueia nada, pois ele não participou.
 
 Legenda: ✅ atendido · ⚠️ parcial/depende de você
 
@@ -190,7 +190,7 @@ Legenda: ✅ atendido · ⚠️ parcial/depende de você
 | 18. Evidências para todos os critérios de avaliação (5 + 5 pontos) | `11-rastreabilidade.md`, `09-qualidade-e-normas.md` §9.4, `checklist-final.md` | ✅ |
 | 19. Relatório com função de cada integrante e atuação | `relatorio-equipe/funcoes-e-atuacao.md` | ✅ |
 | 19. Alunos não listados → nota zero | Tabela de declaração no relatório — 6 listados, 5 participantes e ausência do Aluno 2 registrada | ✅ |
-| 19. Entrega no prazo | Fora do escopo do pacote | ⚠️ conferir |
+| 19. Entrega no prazo | Turma C — entrega em 01/12/2026 | ✅ |
 | 19. Grupo com mais de 6 alunos | 6 integrantes listados — exatamente no limite permitido | ✅ |
 | 20. Organização sugerida (6 etapas) | Relatório §2 | ✅ |
 | 21. Checklist final (12 itens) | `checklist-final.md` | ✅ |
@@ -205,8 +205,7 @@ Legenda: ✅ atendido · ⚠️ parcial/depende de você
 | 1 | Gravar o vídeo de 5:00 com os 5 participantes ativos (mínimo exigido: 2) | `pitch/roteiro.md`, `pitch/slides.md` | Gravar seguindo o roteiro e salvar o MP4 em `pitch/psiconecta-pitch.mp4` |
 | 2 | Informar a matrícula de Guilherme Santana (não participante) | capa, relatório, roteiro | Preencher o campo restante |
 | 3 | Publicar o repositório remoto | `.git` local + `README.md` | `git remote add origin <URL>` e `git push -u origin master` (o branch local é `master`) |
-| 4 | Preencher turma e data de entrega (professor já preenchido) | `00-capa-e-resumo.md` e `DOSSIE-COMPLETO.md` | Editar as linhas `Turma` e `Data de entrega` na capa |
-| 5 | Confirmar se o professor exige outra ferramenta além do PlantUML | `diagramas/plantuml/` | Se ele pedir draw.io/StarUML/Visio, converter os `.puml` para o formato pedido; caso contrário, nada a fazer |
-| 6 | Enviar o ZIP/PDF final para o Drive ou plataforma | `AV3-PsiConecta-entrega.zip`, `pitch/roteiro-pitch.pdf` | Upload manual (o Drive não está sincronizado nesta máquina) |
+| 4 | Confirmar se o professor exige outra ferramenta além do PlantUML | `diagramas/plantuml/` | Se ele pedir draw.io/StarUML/Visio, converter os `.puml` para o formato pedido; caso contrário, nada a fazer |
+| 5 | Enviar o ZIP/PDF final para o Drive ou plataforma | `AV3-PsiConecta-entrega.zip`, `pitch/roteiro-pitch.pdf` | Upload manual (o Drive não está sincronizado nesta máquina) |
 
 **Conclusão da auditoria:** nada do que é competência da modelagem e da documentação ficou de fora. As pendências são exclusivamente de execução humana/publicação.

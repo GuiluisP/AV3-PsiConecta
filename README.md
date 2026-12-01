@@ -71,7 +71,7 @@ A ferramenta utilizada para os diagramas foi **PlantUML**. Portanto, atendemos l
 ## 3. Antes de entregar
 
 1. Confira nomes e matrículas em `dossie/00-capa-e-resumo.md`, `relatorio-equipe/funcoes-e-atuacao.md`, `pitch/roteiro.md` e `pitch/slides.md`; falta apenas a matrícula de Guilherme Santana (não participante).
-2. Preencha **turma e data de entrega** na capa do dossiê (o professor já está preenchido).
+2. Confirme na capa: **Turma C**, professor **CELSO BARRETO** e entrega em **01/12/2026**.
 3. Preencha as **assinaturas** na declaração de participação do relatório de equipe.
 4. Grave o vídeo de **5:00** com os 5 participantes ativos (mínimo exigido: 2) e salve em `pitch/psiconecta-pitch.mp4`.
 5. Publique esta pasta em um repositório (pastas organizadas + README + histórico de versões), conforme o item 15 do enunciado. O branch local é `master`.

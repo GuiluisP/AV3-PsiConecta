@@ -29,13 +29,13 @@ Marque cada item após conferir a evidência. Todos os itens abaixo estão atend
 | Dados reais de pacientes proibidos | Sim — nenhum dado real; RN-010 |
 | Documentação e vídeo presentes | Dossiê completo; roteiro + slides prontos para gravação |
 | Relatório com a função de cada integrante | `relatorio-equipe/funcoes-e-atuacao.md` — 6 integrantes listados, 5 participantes ativos e registro de ausência do Aluno 2 |
-| Entrega no prazo | A confirmar pela equipe no ato da entrega |
+| Entrega no prazo | Turma C — entrega em 01/12/2026 |
 | Grupo com no máximo 6 alunos | Sim — 6 integrantes (o enunciado penaliza **mais de 6**) |
 
 ## Antes de fechar o pacote
 
 - [x] Nomes reais preenchidos (capa, relatório, roteiro, slides e README); falta a matrícula de Guilherme Santana (não participante).
-- [ ] Preencher turma e data de entrega na capa (professor já preenchido: CELSO BARRETO).
+- [x] Turma e data preenchidas na capa (Turma C, entrega em 01/12/2026; professor CELSO BARRETO).
 - [ ] Preencher as assinaturas da declaração do relatório de equipe (5 participantes).
 - [ ] Gravar o vídeo de **5:00** com os 5 participantes ativos (mínimo exigido: 2) e salvar em `pitch/psiconecta-pitch.mp4`.
 - [ ] (Opcional) Exportar os slides para PDF/PPTX para apoiar a gravação.
