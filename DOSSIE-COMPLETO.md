@@ -21,21 +21,21 @@
 | Entrega | Dossiê, fontes editáveis, script DDL, roteiro/slides do pitch e relatório de equipe |
 | Versão do dossiê | 1.0 |
 | Turma | ____________ |
-| Professor(a) | ____________ |
+| Professor(a) | CELSO BARRETO |
 | Data de entrega | ____ / ____ / ______ |
 
-### Identificação da equipe (substituir os marcadores)
+### Identificação da equipe
 
-| Integrante | Função principal | Atuação resumida |
-|---|---|---|
-| [Aluno 1] | Líder de projeto e arquitetura | Visão, fronteiras, pacotes, componentes, implantação e decisões |
-| [Aluno 2] | Analista de requisitos | Stakeholders, RF/RNF/RN, histórias, critérios de aceite e rastreabilidade |
-| [Aluno 3] | Modelador UML | Casos de uso, classes, objetos, sequência, comunicação, atividades e estados |
-| [Aluno 4] | Engenheiro de dados e qualidade | DER, modelo relacional, DDL, dicionário, ISO 25010 e testes conceituais |
-| [Aluno 5] | Documentação e apresentação | Consolidação do dossiê, processo/330xx, roteiro e slides do pitch |
-| [Aluno 6] | Segurança, inovação e ética | Triagem de risco com consentimento, regras RN-010…RN-018, revisão ética e demonstração da inovação |
+| Integrante | Matrícula | Função principal | Atuação resumida |
+|---|---|---|---|
+| Guilherme Luis Paixão Costa | 2250104461 | Líder de projeto e arquitetura | Visão, fronteiras, pacotes, componentes, implantação e decisões |
+| Guilherme Santana | não informada | Não participou | Não contribuiu com a elaboração nem com o pitch; listado apenas para atendimento ao item 19 |
+| Cláudio Correa | não informada | Modelador UML | Casos de uso, classes, objetos, sequência, comunicação, atividades e estados |
+| Glebson S. Dos S Júnior | 2250108564 | Engenheiro de dados e qualidade | DER, modelo relacional, DDL, dicionário, ISO 25010 e testes conceituais |
+| Tarcísio O. Santana | 2250107773 | Documentação e apresentação | Consolidação do dossiê, processo/330xx, roteiro e slides do pitch |
+| Theo Tavares Argolo | 2250105092 | Segurança, inovação e ética | Triagem de risco com consentimento, regras RN-010…RN-018, revisão ética e demonstração da inovação |
 
-> O relatório completo de funções e atuação por etapa está em `../relatorio-equipe/funcoes-e-atuacao.md`.
+> O relatório completo de funções e atuação por etapa está em `../relatorio-equipe/funcoes-e-atuacao.md`. Dos 6 integrantes listados, **5 participaram** da elaboração; a ausência do Aluno 2 está registrada na seção 5 daquele relatório.
 
 ---
 

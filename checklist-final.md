@@ -14,7 +14,7 @@ Marque cada item após conferir a evidência. Todos os itens abaixo estão atend
 | ☑ | A matriz de rastreabilidade não possui elementos órfãos | `dossie/11-rastreabilidade.md` §11.6 — 0 órfãos em 12 conjuntos |
 | ☑ | As normas retiradas foram tratadas historicamente e as atuais foram aplicadas | `dossie/09-qualidade-e-normas.md` §9.3 |
 | ☑ | Os arquivos editáveis estão organizados no repositório | `diagramas/plantuml/*.puml`, `persistencia/ddl-mysql.sql`, `README.md` |
-| ☑ | O pitch possui pelo menos dois alunos falando | `pitch/roteiro.md` — os 6 alunos falam; [Aluno 1] e [Aluno 2] são os falantes principais |
+| ☑ | O pitch possui pelo menos dois alunos falando | `pitch/roteiro.md` — os 5 participantes ativos falam (mínimo exigido: 2); o Aluno 2 não participa |
 | ☑ | Dossiê, diagramas e vídeo apresentam a mesma solução | Roteiro e slides derivados diretamente do capítulo 11 e da inovação UC-012/014 |
 
 ## Verificação adicional das condições (item 19)
@@ -28,16 +28,16 @@ Marque cada item após conferir a evidência. Todos os itens abaixo estão atend
 | Normas retiradas não usadas como atuais | Sim — tratamento histórico explícito |
 | Dados reais de pacientes proibidos | Sim — nenhum dado real; RN-010 |
 | Documentação e vídeo presentes | Dossiê completo; roteiro + slides prontos para gravação |
-| Relatório com a função de cada integrante | `relatorio-equipe/funcoes-e-atuacao.md` — 6 integrantes listados |
+| Relatório com a função de cada integrante | `relatorio-equipe/funcoes-e-atuacao.md` — 6 integrantes listados, 5 participantes ativos e registro de ausência do Aluno 2 |
 | Entrega no prazo | A confirmar pela equipe no ato da entrega |
 | Grupo com no máximo 6 alunos | Sim — 6 integrantes (o enunciado penaliza **mais de 6**) |
 
 ## Antes de fechar o pacote
 
-- [ ] Substituir `[Aluno 1]` … `[Aluno 6]` pelos nomes reais (capa, relatório, roteiro, slides e README).
-- [ ] Preencher turma, professor(a) e data de entrega na capa.
-- [ ] Preencher nome, matrícula e assinatura na declaração do relatório de equipe.
-- [ ] Gravar o vídeo de **5:00** com os 6 integrantes (mínimo exigido: 2) e salvar em `pitch/psiconecta-pitch.mp4`.
+- [x] Nomes reais preenchidos (capa, relatório, roteiro, slides e README); faltam as matrículas de Cláudio Correa e de Guilherme Santana.
+- [ ] Preencher turma e data de entrega na capa (professor já preenchido: CELSO BARRETO).
+- [ ] Preencher as assinaturas da declaração do relatório de equipe (5 participantes).
+- [ ] Gravar o vídeo de **5:00** com os 5 participantes ativos (mínimo exigido: 2) e salvar em `pitch/psiconecta-pitch.mp4`.
 - [ ] (Opcional) Exportar os slides para PDF/PPTX para apoiar a gravação.
 - [ ] Publicar o repositório com commits por etapa e README (branch local: `master`).
 - [x] Manter os `.svg` exportados ao lado das fontes — já estão em `diagramas/exportados/`.

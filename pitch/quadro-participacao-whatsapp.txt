@@ -1,50 +1,52 @@
 QUADRO DE PARTICIPAÇÃO - PITCH PSICONECTA
-Duração: 5:00 (mínimo e limite) | 6 alunos (todos falam; o enunciado exige no mínimo 2)
+Duração: 5:00 (mínimo e limite) | 6 matriculados, 5 participantes ativos
+Professor: CELSO BARRETO
+Pitch: 5 pessoas falam (o enunciado exige no mínimo 2)
 
 1) ALUNO 1
-Nome: ____________________________
-Matrícula: _______________________
-Fala: abertura, fronteira, arquitetura, decisões, encerramento
-Blocos: 1, 2, 3, 5, 7, 8  |  ~1:12
+Nome: Guilherme Luis Paixão Costa
+Matrícula: 2250104461
+Fala: abertura, questão, fronteira, arquitetura, decisões, encerramento
+Blocos: 1, 2, 3, 5, 7, 8  |  ~1:34
 Confirmo: (  )
 
-2) ALUNO 2
-Nome: ____________________________
-Matrícula: _______________________
-Fala: questão, atores, casos de uso, matriz, limitações
-Blocos: 1, 2, 4, 6, 8  |  ~1:23
+2) ALUNO 2 - NÃO PARTICIPA
+Nome: Guilherme Santana
+Matrícula: não informada
+Situação: não participou da elaboração nem do pitch; listado no relatório apenas por causa do item 19
+Fala: nenhuma (as falas foram redistribuídas)
 Confirmo: (  )
 
 3) ALUNO 3
-Nome: ____________________________
-Matrícula: _______________________
-Fala: classes, sequência/estados, TPT
-Blocos: 4, 5, 7  |  ~0:40
-Confirmo: (  )
+Nome: Cláudio Correa
+Matrícula: não informada
+Fala: atores, casos de uso, classes, sequência/estados, TPT
+Blocos: 2, 4, 5, 7  |  ~1:15
+Confirmo: ( X )
 
 4) ALUNO 4
-Nome: ____________________________
-Matrícula: _______________________
-Fala: DER, DDL, desempenho
-Blocos: 5, 7  |  ~0:30
+Nome: Glebson S. Dos S Júnior
+Matrícula: 2250108564
+Fala: persistência, DDL, desempenho, limitações
+Blocos: 5, 7, 8  |  ~0:47
 Confirmo: (  )
 
 5) ALUNO 5
-Nome: ____________________________
-Matrícula: _______________________
-Fala: normas, processo
-Blocos: 6, 7  |  ~0:25
-Confirmo: (  )
+Nome: Tarcísio O. Santana
+Matrícula: 2250107773
+Fala: normas, processo e rastreabilidade
+Blocos: 6, 7  |  ~0:30
+Confirmo: ( X )
 
 6) ALUNO 6
-Nome: ____________________________
-Matrícula: _______________________
+Nome: Theo Tavares Argolo
+Matrícula: 2250105092
 Fala: ética, inovação, consentimento
-Blocos: 2, 3, 6, 8  |  ~0:50
-Confirmo: (  )
+Blocos: 2, 3, 6, 8  |  ~0:54
+Confirmo: ( X )
 
 REGRAS RÁPIDAS
 - Não ler o dossiê: explicar decisão + mostrar artefato + dizer por quê.
 - Cada um responde no grupo: NOME / MATRÍCULA / OK (ou pede troca de bloco).
 - Ensaie com cronômetro: 5:00 é o mínimo e também o limite.
-
+- Faltam as matrículas de Cláudio Correa e de Guilherme Santana.

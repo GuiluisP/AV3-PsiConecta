@@ -6,19 +6,19 @@ size: 16:9
 title: PsiConecta — pitch de 5 minutos
 ---
 
-<!-- Fala: [Aluno 1], [Aluno 2] -->
+<!-- Fala: Guilherme -->
 
 # PsiConecta
 
 ## Modelagem Orientada a Objetos — AV3
 
-[Aluno 1] · [Aluno 2] · [Aluno 3] · [Aluno 4] · [Aluno 5] · [Aluno 6]
+Guilherme Luis Paixão Costa · Cláudio Correa · Glebson S. Dos S Júnior · Tarcísio O. Santana · Theo Tavares Argolo
 
 **5 minutos | dossiê rastreável | nenhum dado real de paciente**
 
 ---
 
-<!-- Fala: [Aluno 2], [Aluno 1], [Aluno 6] -->
+<!-- Fala: Cláudio, Guilherme, Theo -->
 
 # Contexto e fronteira
 
@@ -32,7 +32,7 @@ title: PsiConecta — pitch de 5 minutos
 
 ---
 
-<!-- Fala: [Aluno 1], [Aluno 6] -->
+<!-- Fala: Guilherme, Theo -->
 
 # Solução e inovação
 
@@ -48,7 +48,7 @@ Interface → Aplicação → Domínio → Infraestrutura · Segurança transver
 
 ---
 
-<!-- Fala: [Aluno 2] -->
+<!-- Fala: Cláudio -->
 
 # Casos de uso
 
@@ -62,7 +62,7 @@ Interface → Aplicação → Domínio → Infraestrutura · Segurança transver
 
 ---
 
-<!-- Fala: [Aluno 3] -->
+<!-- Fala: Cláudio -->
 
 # Classes de domínio
 
@@ -77,7 +77,7 @@ Interface → Aplicação → Domínio → Infraestrutura · Segurança transver
 
 ---
 
-<!-- Fala: [Aluno 3], [Aluno 1] -->
+<!-- Fala: Cláudio, Guilherme -->
 
 # Interação e estados
 
@@ -90,7 +90,7 @@ Interface → Aplicação → Domínio → Infraestrutura · Segurança transver
 
 ---
 
-<!-- Fala: [Aluno 4] -->
+<!-- Fala: Glebson -->
 
 # Persistência
 
@@ -105,7 +105,7 @@ Interface → Aplicação → Domínio → Infraestrutura · Segurança transver
 
 ---
 
-<!-- Fala: [Aluno 5], [Aluno 6], [Aluno 2] -->
+<!-- Fala: Tarcísio, Theo -->
 
 # Qualidade e rastreabilidade
 
@@ -117,7 +117,7 @@ Interface → Aplicação → Domínio → Infraestrutura · Segurança transver
 
 ---
 
-<!-- Fala: [Aluno 1], [Aluno 3], [Aluno 4], [Aluno 5] -->
+<!-- Fala: Guilherme, Cláudio, Glebson, Tarcísio -->
 
 # Decisões e processo
 
@@ -128,11 +128,11 @@ Interface → Aplicação → Domínio → Infraestrutura · Segurança transver
 | Inativação lógica | Exclusão física | Histórico preservado |
 | TPT | TPH/TPC | Sem nulas e sem duplicação |
 
-8 processos avaliados · 6 integrantes com função no relatório.
+8 processos avaliados · funções e atuação registradas no relatório.
 
 ---
 
-<!-- Fala: [Aluno 1], [Aluno 2], [Aluno 6] -->
+<!-- Fala: Guilherme, Glebson, Theo -->
 
 # Encerramento
 

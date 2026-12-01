@@ -1,53 +1,68 @@
 # Relatório de equipe — funções e atuação no projeto
 
 **Projeto:** PsiConecta — AV3 de Modelagem Orientada a Objetos  
-**Integrantes:** 6 (exatamente no limite permitido — o enunciado penaliza grupos com **mais de 6** alunos)
+**Integrantes:** 6 matriculados no grupo (exatamente no limite permitido — o enunciado penaliza grupos com **mais de 6** alunos), sendo **5 participantes ativos**  
+**Professor(a):** CELSO BARRETO
 
-> Substitua os marcadores `[Aluno 1]` … `[Aluno 6]` pelos nomes completos antes da entrega. **Alunos não listados neste relatório recebem nota zero**, conforme o item 19 do enunciado.
+> Todos os 6 integrantes estão listados abaixo, conforme o item 19 do enunciado (“alunos não listados recebem nota zero”). O **Aluno 2, Guilherme Santana, não participou** da elaboração do trabalho e não informou matrícula; sua ausência está registrada na seção 5. Os demais nomes e matrículas foram informados pela própria equipe.
 
 ## 1. Função de cada integrante
 
 | Integrante | Função na equipe | Responsabilidades principais | Artefatos de autoria |
 |---|---|---|---|
-| **[Aluno 1]** | Líder de projeto e arquiteto | Coordenação geral, visão, fronteiras, pacotes, componentes, implantação e decisões arquiteturais | `01-contexto-e-escopo.md`, `07-arquitetura.md`, ADRs, abertura e encerramento do pitch |
-| **[Aluno 2]** | Analista de requisitos e rastreabilidade | Stakeholders, atores, glossário, RF/RNF/RN, histórias, critérios de aceite, matriz e verificação de consistência | `02-stakeholders-glossario.md`, `03-requisitos-e-regras.md`, `11-rastreabilidade.md` |
-| **[Aluno 3]** | Modelador UML | Casos de uso, diagrama de classes, objetos, sequência, comunicação, atividades e estados | `04-casos-de-uso.md`, `05-modelo-de-dominio.md`, `06-diagramas-comportamentais.md`, `.puml` correspondentes |
-| **[Aluno 4]** | Engenheiro de dados e qualidade | DER, modelo relacional, DDL, dicionário, mapeamento objeto-relacional, plano ISO 25010 e testes conceituais | `08-persistencia.md`, `ddl-mysql.sql`, `09-qualidade-e-normas.md`, `13-der.puml` |
-| **[Aluno 5]** | Documentação, processo e apresentação | Consolidação do dossiê, autoavaliação 330xx/12207, README, checklist, roteiro e slides | `00-capa-e-resumo.md`, `10-processo-e-capacidade.md`, `pitch/*`, `README.md`, `checklist-final.md` |
-| **[Aluno 6]** | Analista de segurança, inovação e ética | Módulo de triagem de risco com consentimento, regras RN-010…RN-018, revisão ética e demonstração da inovação | `05-sequencia-triagem.puml`, `07-atividades.puml`, seções de inovação em `03-requisitos-e-regras.md` e `04-casos-de-uso.md` |
+| **Guilherme Luis Paixão Costa** (2250104461) | Líder de projeto e arquiteto | Coordenação geral, visão, fronteiras, pacotes, componentes, implantação e decisões arquiteturais | `01-contexto-e-escopo.md`, `07-arquitetura.md`, ADRs, abertura e encerramento do pitch |
+| **Guilherme Santana** (matrícula não informada) | **Não participou** | Não contribuiu com a elaboração, não apresentou artefatos e não participou do pitch | — |
+| **Cláudio Correa** (matrícula não informada) | Modelador UML | Casos de uso, diagrama de classes, objetos, sequência, comunicação, atividades e estados | `04-casos-de-uso.md`, `05-modelo-de-dominio.md`, `06-diagramas-comportamentais.md`, `.puml` correspondentes |
+| **Glebson S. Dos S Júnior** (2250108564) | Engenheiro de dados e qualidade | DER, modelo relacional, DDL, dicionário, mapeamento objeto-relacional, plano ISO 25010 e testes conceituais | `08-persistencia.md`, `ddl-mysql.sql`, `09-qualidade-e-normas.md`, `13-der.puml` |
+| **Tarcísio O. Santana** (2250107773) | Documentação, processo e apresentação | Consolidação do dossiê, requisitos e rastreabilidade, autoavaliação 330xx/12207, README, checklist, roteiro e slides | `00-capa-e-resumo.md`, `02-stakeholders-glossario.md`, `03-requisitos-e-regras.md`, `10-processo-e-capacidade.md`, `11-rastreabilidade.md`, `pitch/*`, `README.md`, `checklist-final.md` |
+| **Theo Tavares Argolo** (2250105092) | Analista de segurança, inovação e ética | Módulo de triagem de risco com consentimento, regras RN-010…RN-018, revisão ética e demonstração da inovação | `05-sequencia-triagem.puml`, `07-atividades.puml`, seções de inovação em `03-requisitos-e-regras.md` e `04-casos-de-uso.md` |
 
 ## 2. Atuação por etapa do projeto
 
-Legenda: **R** = responsável pela etapa; **C** = colaborou; **V** = revisou.
+Legenda: **R** = responsável pela etapa; **C** = colaborou; **V** = revisou; **—** = não participou.
 
-| Etapa (item 20) | [Aluno 1] | [Aluno 2] | [Aluno 3] | [Aluno 4] | [Aluno 5] | [Aluno 6] |
-|---|---|---|---|---|---|---|
-| 1. Compreender o problema e delimitar o sistema | **R** | C | C | C | V | C |
-| 2. Levantar requisitos, regras, atores e casos | V | **R** | C | C | C | C (segurança) |
-| 3. Construir modelo de domínio e persistência | C | C | **R** (domínio) | **R** (persistência) | V | C (RN-010…018) |
-| 4. Modelar comportamento e arquitetura | **R** (arquitetura) | C | **R** (comportamento) | C | V | C (triagem) |
-| 5. Aplicar qualidade e revisar consistência | C | **R** (rastreabilidade) | C | **R** (ISO 25010) | C | C (ética/consentimento) |
-| 6. Consolidar dossiê e gravar o pitch | V | C | C | C | **R** | C (fala da inovação) |
+| Etapa (item 20) | Guilherme L. | Cláudio | Glebson | Tarcísio | Theo |
+|---|---|---|---|---|---|
+| 1. Compreender o problema e delimitar o sistema | **R** | C | C | V | C |
+| 2. Levantar requisitos, regras, atores e casos | V | **R** | C | **R** | C (segurança) |
+| 3. Construir modelo de domínio e persistência | C | **R** (domínio) | **R** (persistência) | V | C (RN-010…018) |
+| 4. Modelar comportamento e arquitetura | **R** (arquitetura) | **R** (comportamento) | C | V | C (triagem) |
+| 5. Aplicar qualidade e revisar consistência | C | C | **R** (ISO 25010) | **R** (rastreabilidade) | C (ética/consentimento) |
+| 6. Consolidar dossiê e gravar o pitch | V | C | C | **R** | C (fala da inovação) |
+
+> O Aluno 2 (Guilherme Santana) não aparece nesta matriz por não ter participado de nenhuma etapa.
 
 ## 3. Atuação transversal
 
 | Tema | Como cada integrante contribuiu |
 |---|---|
-| Revisão cruzada | [Aluno 2] coordenou a matriz; [Aluno 1] revisou arquitetura; [Aluno 3] revisou mensagens; [Aluno 4] revisou tabelas; [Aluno 5] consolidou o checklist; [Aluno 6] revisou consentimento e regras éticas |
-| Decisões de modelagem | [Aluno 1] registrou ADRs; [Aluno 3] justificou herança/composição; [Aluno 4] justificou normalização e TPT; [Aluno 2] ligou decisões a requisitos; [Aluno 6] justificou notificação condicionada ao consentimento |
-| Segurança e ética | Todos revisaram RN-010 a RN-018; [Aluno 4] validou a ausência de dados reais no DDL; [Aluno 2] validou os critérios de aceite de consentimento; [Aluno 6] coordenou a revisão ética da triagem |
-| Apresentação | [Aluno 1] faz abertura, arquitetura e encerramento; [Aluno 2] faz requisitos, casos de uso e rastreabilidade; [Aluno 3] apresenta classes/sequência/estados; [Aluno 4] apresenta persistência/DDL; [Aluno 5] apresenta processo/normas e controla os slides; [Aluno 6] apresenta a inovação e o consentimento |
-| Controle de versão | [Aluno 5] organizou pastas e README; todos os commits foram feitos por funcionalidade/etapa |
+| Revisão cruzada | Tarcísio coordenou a matriz; Guilherme revisou arquitetura; Cláudio revisou mensagens; Glebson revisou tabelas; Theo revisou consentimento e regras éticas |
+| Decisões de modelagem | Guilherme registrou ADRs; Cláudio justificou herança/composição; Glebson justificou normalização e TPT; Tarcísio ligou decisões a requisitos; Theo justificou notificação condicionada ao consentimento |
+| Segurança e ética | Todos os cinco participantes revisaram RN-010 a RN-018; Glebson validou a ausência de dados reais no DDL; Tarcísio validou os critérios de aceite de consentimento; Theo coordenou a revisão ética da triagem |
+| Apresentação | Guilherme faz abertura, questão, arquitetura, decisões e encerramento; Cláudio apresenta atores, casos de uso, classes e estados; Glebson apresenta persistência, DDL, desempenho e limitações; Tarcísio apresenta normas, processo e rastreabilidade e controla os slides; Theo apresenta a inovação e o consentimento |
+| Controle de versão | Tarcísio organizou pastas e README; todos os commits foram feitos por funcionalidade/etapa |
 
 ## 4. Declaração de participação
 
-Declaramos que todos os integrantes listados participaram das etapas indicadas, com as funções descritas, e que nenhum outro aluno participou da elaboração deste dossiê.
+Declaramos que os integrantes **1, 3, 4, 5 e 6** participaram das etapas indicadas, com as funções descritas. O integrante **2** consta nesta lista apenas para fins de registro, conforme o item 19 do enunciado, e **não participou** da elaboração.
 
-| Integrante | Nome completo | Matrícula | Assinatura / confirmação |
-|---|---|---|---|
-| [Aluno 1] | ______________________ | ____________ | ________________ |
-| [Aluno 2] | ______________________ | ____________ | ________________ |
-| [Aluno 3] | ______________________ | ____________ | ________________ |
-| [Aluno 4] | ______________________ | ____________ | ________________ |
-| [Aluno 5] | ______________________ | ____________ | ________________ |
-| [Aluno 6] | ______________________ | ____________ | ________________ |
+| # | Nome completo | Matrícula | Situação | Assinatura / confirmação |
+|---:|---|---|---|---|
+| 1 | Guilherme Luis Paixão Costa | 2250104461 | Participante | ________________ |
+| 2 | Guilherme Santana | não informada | **Não participou** | ________________ |
+| 3 | Cláudio Correa | não informada | Participante | ________________ |
+| 4 | Glebson S. Dos S Júnior | 2250108564 | Participante | ________________ |
+| 5 | Tarcísio O. Santana | 2250107773 | Participante | ________________ |
+| 6 | Theo Tavares Argolo | 2250105092 | Participante | ________________ |
+
+## 5. Registro de não participação
+
+| Campo | Registro |
+|---|---|
+| Integrante | Aluno 2 — Guilherme Santana |
+| Matrícula | Não informada pelo próprio aluno |
+| Situação | Não participou da elaboração do dossiê, não produziu artefatos, não respondeu às solicitações do grupo e não participou do pitch |
+| Tratamento no pitch | As falas previstas para ele foram redistribuídas entre os cinco participantes, mantendo a duração total de 5:00 |
+| Tratamento no dossiê | Permanece listado neste relatório para atendimento ao item 19; nenhuma autoria lhe é atribuída |
+
+> Registro feito pelo grupo em 01/12/2026. A matrícula de Cláudio Correa também ficou pendente de envio pelo próprio integrante até o fechamento desta versão.

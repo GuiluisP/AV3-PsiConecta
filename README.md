@@ -5,7 +5,7 @@
 **Valor:** AV3 — 10,0 pontos  
 **Status:** dossiê completo e rastreável (versão 1.0)
 
-> Este pacote contém a especificação modelada do sistema. **Não há implementação nem dados reais de pacientes.** Todos os nomes de integrantes são marcadores `[Aluno 1]` … `[Aluno 6]` e devem ser substituídos antes da entrega.
+> Este pacote contém a especificação modelada do sistema. **Não há implementação nem dados reais de pacientes.** Os 6 integrantes estão listados no dossiê, mas **5 participaram** da elaboração. O Aluno 2 (Guilherme Santana) não participou e não informou matrícula; a matrícula de Cláudio Correa também não foi informada.
 
 ---
 
@@ -70,10 +70,10 @@ A ferramenta utilizada para os diagramas foi **PlantUML**. Portanto, atendemos l
 
 ## 3. Antes de entregar
 
-1. Substitua `[Aluno 1]` … `[Aluno 6]` pelos nomes e matrículas em `dossie/00-capa-e-resumo.md`, `relatorio-equipe/funcoes-e-atuacao.md`, `pitch/roteiro.md`, `pitch/slides.md` e neste README.
-2. Preencha **turma, professor(a) e data de entrega** na capa do dossiê.
-3. Preencha **nome, matrícula e assinatura** na declaração de participação do relatório de equipe.
-4. Grave o vídeo de **5:00** com os 6 integrantes (mínimo exigido: 2) e salve em `pitch/psiconecta-pitch.mp4`.
+1. Confira nomes e matrículas em `dossie/00-capa-e-resumo.md`, `relatorio-equipe/funcoes-e-atuacao.md`, `pitch/roteiro.md` e `pitch/slides.md`; faltam apenas as matrículas de Cláudio Correa e de Guilherme Santana (não participante).
+2. Preencha **turma e data de entrega** na capa do dossiê (o professor já está preenchido).
+3. Preencha as **assinaturas** na declaração de participação do relatório de equipe.
+4. Grave o vídeo de **5:00** com os 5 participantes ativos (mínimo exigido: 2) e salve em `pitch/psiconecta-pitch.mp4`.
 5. Publique esta pasta em um repositório (pastas organizadas + README + histórico de versões), conforme o item 15 do enunciado. O branch local é `master`.
 6. Confira as exportações legíveis em `diagramas/exportados/`; elas já estão ao lado das fontes `.puml`.
 7. Envie o ZIP final (`AV3-PsiConecta-entrega.zip`) para o Drive ou para a plataforma de entrega.
