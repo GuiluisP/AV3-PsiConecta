@@ -74,7 +74,7 @@ A ferramenta utilizada para os diagramas foi **PlantUML**. Portanto, atendemos l
 2. Confirme na capa: **Turma C**, professor **CELSO BARRETO** e entrega em **01/12/2026**.
 3. Preencha as **assinaturas** na declaração de participação do relatório de equipe.
 4. Grave o vídeo de **5:00** com os 5 participantes ativos (mínimo exigido: 2) e salve em `pitch/psiconecta-pitch.mp4`.
-5. Publique esta pasta em um repositório (pastas organizadas + README + histórico de versões), conforme o item 15 do enunciado. O branch local é `master`.
+5. Publique esta pasta em um repositório (pastas organizadas + README + histórico de versões), conforme o item 15 do enunciado. O branch local é `main`.
 6. Confira as exportações legíveis em `diagramas/exportados/`; elas já estão ao lado das fontes `.puml`.
 7. Envie o ZIP final (`AV3-PsiConecta-entrega.zip`) para o Drive ou para a plataforma de entrega.
 

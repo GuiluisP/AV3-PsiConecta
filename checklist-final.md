@@ -39,6 +39,6 @@ Marque cada item após conferir a evidência. Todos os itens abaixo estão atend
 - [ ] Preencher as assinaturas da declaração do relatório de equipe (5 participantes).
 - [ ] Gravar o vídeo de **5:00** com os 5 participantes ativos (mínimo exigido: 2) e salvar em `pitch/psiconecta-pitch.mp4`.
 - [ ] (Opcional) Exportar os slides para PDF/PPTX para apoiar a gravação.
-- [ ] Publicar o repositório com commits por etapa e README (branch local: `master`).
+- [ ] Publicar o repositório com commits por etapa e README (branch local: `main`).
 - [x] Manter os `.svg` exportados ao lado das fontes — já estão em `diagramas/exportados/`.
 - [ ] Enviar o ZIP final (`AV3-PsiConecta-entrega.zip`) para o Drive/plataforma.

@@ -204,7 +204,7 @@ Legenda: ✅ atendido · ⚠️ parcial/depende de você
 |---|---|---|---|
 | 1 | Gravar o vídeo de 5:00 com os 5 participantes ativos (mínimo exigido: 2) | `pitch/roteiro.md`, `pitch/slides.md` | Gravar seguindo o roteiro e salvar o MP4 em `pitch/psiconecta-pitch.mp4` |
 | 2 | Informar a matrícula de Guilherme Santana (não participante) | capa, relatório, roteiro | Preencher o campo restante |
-| 3 | Publicar o repositório remoto | `.git` local + `README.md` | `git remote add origin <URL>` e `git push -u origin master` (o branch local é `master`) |
+| 3 | Publicar o repositório remoto | `.git` local + `README.md` | `git remote add origin <URL>` e `git push -u origin main` (o branch local é `main`) |
 | 4 | Confirmar se o professor exige outra ferramenta além do PlantUML | `diagramas/plantuml/` | Se ele pedir draw.io/StarUML/Visio, converter os `.puml` para o formato pedido; caso contrário, nada a fazer |
 | 5 | Enviar o ZIP/PDF final para o Drive ou plataforma | `AV3-PsiConecta-entrega.zip`, `pitch/roteiro-pitch.pdf` | Upload manual (o Drive não está sincronizado nesta máquina) |
 
