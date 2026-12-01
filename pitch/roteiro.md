@@ -100,7 +100,7 @@
 
 **[A5]:** “Matriz: 17 RF, 19 UC, 12 testes, 20 tabelas — **zero órfãos**.”
 
-**[TELA]** Abrir `dossie/11-rastreabilidade.md`.
+**[TELA]** Abrir `DOSSIE-PsiConecta-AV3.pdf` §11.
 
 ---
 
@@ -116,7 +116,7 @@
 
 **[A5]:** “Oito processos avaliados e cinco integrantes ativos com função no relatório.”
 
-**[TELA]** Abrir `dossie/07-arquitetura.md` e `relatorio-equipe/funcoes-e-atuacao.md`.
+**[TELA]** Abrir `DOSSIE-PsiConecta-AV3.pdf` §7 e `relatorio-equipe/funcoes-e-atuacao.md`.
 
 ---
 
@@ -142,4 +142,4 @@
 - **Áudio:** ambiente silencioso; microfone externo se houver; nunca ler o dossiê.
 - **Imagem:** SVG em tela cheia; sem zoom longo — o tempo não permite.
 - **Arquivo final:** `pitch/psiconecta-pitch.mp4`.
-- **Coerência:** qualquer mudança no vídeo exige revisar `dossie/11-rastreabilidade.md`.
+- **Coerência:** qualquer mudança no vídeo exige revisar a matriz de rastreabilidade no `DOSSIE-PsiConecta-AV3.pdf` (§11).

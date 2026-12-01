@@ -10,12 +10,12 @@
 
 | Integrante | Função na equipe | Responsabilidades principais | Artefatos de autoria |
 |---|---|---|---|
-| **Guilherme Luis Paixão Costa** (2250104461) | Líder de projeto e arquiteto | Coordenação geral, visão, fronteiras, pacotes, componentes, implantação e decisões arquiteturais | `01-contexto-e-escopo.md`, `07-arquitetura.md`, ADRs, abertura e encerramento do pitch |
+| **Guilherme Luis Paixão Costa** (2250104461) | Líder de projeto e arquiteto | Coordenação geral, visão, fronteiras, pacotes, componentes, implantação e decisões arquiteturais | §1 e §7 do `DOSSIE-PsiConecta-AV3.pdf`, ADRs, abertura e encerramento do pitch |
 | **Guilherme Santana** (matrícula não informada) | **Não participou** | Não contribuiu com a elaboração, não apresentou artefatos e não participou do pitch | — |
-| **Cláudio Correa** (2260202601) | Modelador UML | Casos de uso, diagrama de classes, objetos, sequência, comunicação, atividades e estados | `04-casos-de-uso.md`, `05-modelo-de-dominio.md`, `06-diagramas-comportamentais.md`, `.puml` correspondentes |
-| **Glebson S. Dos S Júnior** (2250108564) | Engenheiro de dados e qualidade | DER, modelo relacional, DDL, dicionário, mapeamento objeto-relacional, plano ISO 25010 e testes conceituais | `08-persistencia.md`, `ddl-mysql.sql`, `09-qualidade-e-normas.md`, `13-der.puml` |
-| **Tarcísio O. Santana** (2250107773) | Documentação, processo e apresentação | Consolidação do dossiê, requisitos e rastreabilidade, autoavaliação 330xx/12207, README, checklist, roteiro e slides | `00-capa-e-resumo.md`, `02-stakeholders-glossario.md`, `03-requisitos-e-regras.md`, `10-processo-e-capacidade.md`, `11-rastreabilidade.md`, `pitch/*`, `README.md`, `checklist-final.md` |
-| **Theo Tavares Argolo** (2250105092) | Analista de segurança, inovação e ética | Módulo de triagem de risco com consentimento, regras RN-010…RN-018, revisão ética e demonstração da inovação | `05-sequencia-triagem.puml`, `07-atividades.puml`, seções de inovação em `03-requisitos-e-regras.md` e `04-casos-de-uso.md` |
+| **Cláudio Correa** (2260202601) | Modelador UML | Casos de uso, diagrama de classes, objetos, sequência, comunicação, atividades e estados | §4 a §6 do `DOSSIE-PsiConecta-AV3.pdf` e os `.puml` correspondentes |
+| **Glebson S. Dos S Júnior** (2250108564) | Engenheiro de dados e qualidade | DER, modelo relacional, DDL, dicionário, mapeamento objeto-relacional, plano ISO 25010 e testes conceituais | §8 e §9 do `DOSSIE-PsiConecta-AV3.pdf`, `ddl-mysql.sql` e `13-der.puml` |
+| **Tarcísio O. Santana** (2250107773) | Documentação, processo e apresentação | Consolidação do dossiê, requisitos e rastreabilidade, autoavaliação 330xx/12207, README, checklist, roteiro e slides | capa, §2, §3, §10 e §11 do `DOSSIE-PsiConecta-AV3.pdf`, `pitch/*`, `README.md` e `checklist-final.md` |
+| **Theo Tavares Argolo** (2250105092) | Analista de segurança, inovação e ética | Módulo de triagem de risco com consentimento, regras RN-010…RN-018, revisão ética e demonstração da inovação | `05-sequencia-triagem.puml`, `07-atividades.puml`, seções de inovação em §3 e §4 do `DOSSIE-PsiConecta-AV3.pdf` |
 
 ## 2. Atuação por etapa do projeto
 

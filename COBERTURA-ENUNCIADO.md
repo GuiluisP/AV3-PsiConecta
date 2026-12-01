@@ -2,7 +2,7 @@
 
 **Pergunta respondida:** “tudo o que o trabalho pede está aqui?”
 
-**Resumo:** todo o conteúdo **documentável e modelável** está presente. A capa está completa (Turma C, professor CELSO BARRETO, entrega em 01/12/2026) e o repositório já está publicado. Restam **3 pendências de execução**: gravação do vídeo, confirmação da ferramenta exigida pelo professor e envio final do ZIP/Drive. A matrícula do Aluno 2 não bloqueia nada, pois ele não participou.
+**Resumo:** todo o conteúdo **documentável e modelável** está presente no dossiê em PDF (`DOSSIE-PsiConecta-AV3.pdf`, 75 páginas, 16 diagramas vetoriais e sumário navegável). A capa está completa (Turma C, professor CELSO BARRETO, entrega em 01/12/2026) e o repositório já está publicado. Restam **3 pendências de execução**: gravação do vídeo, confirmação da ferramenta exigida pelo professor e envio final do ZIP/Drive. A matrícula do Aluno 2 não bloqueia nada, pois ele não participou.
 
 Legenda: ✅ atendido · ⚠️ parcial/depende de você
 
@@ -10,8 +10,8 @@ Legenda: ✅ atendido · ⚠️ parcial/depende de você
 
 | Item do enunciado | Onde está | Status |
 |---|---|---|
-| 1. Contexto da atividade | `dossie/01-contexto-e-escopo.md` §1.1 | ✅ |
-| 2. Situação-problema e questão do problema | `dossie/01-contexto-e-escopo.md` §1.2 | ✅ |
+| 1. Contexto da atividade | `DOSSIE-PsiConecta-AV3.pdf` §1.1 | ✅ |
+| 2. Situação-problema e questão do problema | `DOSSIE-PsiConecta-AV3.pdf` §1.2 | ✅ |
 | 3. Proposta (dossiê, não sistema programado) | Capa + §1.3 + `README.md` | ✅ |
 | 4. Objetivos de aprendizagem | Quadro abaixo | ✅ |
 
@@ -19,36 +19,36 @@ Legenda: ✅ atendido · ⚠️ parcial/depende de você
 
 | Objetivo do enunciado | Evidência no pacote |
 |---|---|
-| Abstração, encapsulamento, herança, polimorfismo, composição e associações | `05-modelo-de-dominio.md` §5.5 e diagrama de classes |
-| Identificar classes, atributos, métodos e responsabilidades | `05-modelo-de-dominio.md` §5.2 |
+| Abstração, encapsulamento, herança, polimorfismo, composição e associações | `DOSSIE-PsiConecta-AV3.pdf` §5.5 e diagrama de classes |
+| Identificar classes, atributos, métodos e responsabilidades | `DOSSIE-PsiConecta-AV3.pdf` §5.2 |
 | Construir diagramas UML estruturais e comportamentais | 15 diagramas UML em `diagramas/plantuml/` |
-| Relacionar casos de uso a classes, interações, estados e persistência | `11-rastreabilidade.md` §11.1 e §11.4 |
-| Aplicar SOLID e padrões de projeto justificados | `05-modelo-de-dominio.md` §5.5 e §5.6 |
-| Especificar requisitos funcionais, não funcionais e critérios de aceite | `03-requisitos-e-regras.md` |
-| Utilizar normas de qualidade, processos e ciclo de vida | `09-qualidade-e-normas.md`, `10-processo-e-capacidade.md` |
+| Relacionar casos de uso a classes, interações, estados e persistência | `DOSSIE-PsiConecta-AV3.pdf` §11.1 e §11.4 |
+| Aplicar SOLID e padrões de projeto justificados | `DOSSIE-PsiConecta-AV3.pdf` §5.5 e §5.6 |
+| Especificar requisitos funcionais, não funcionais e critérios de aceite | `DOSSIE-PsiConecta-AV3.pdf` |
+| Utilizar normas de qualidade, processos e ciclo de vida | `DOSSIE-PsiConecta-AV3.pdf`, `DOSSIE-PsiConecta-AV3.pdf` |
 | Comunicar decisões de modelagem de modo técnico, visual e argumentativo | Capítulos com justificativas + `pitch/` |
 
 ## 2. Seções 5 e 6 — escopo mínimo e atores
 
 | Item do enunciado | Onde está | Status |
 |---|---|---|
-| Módulos: identidade, administração, psicólogos, clientes, agenda, atendimento, inovação | `01-contexto-e-escopo.md` §1.4 | ✅ |
-| Atores: administrador, psicólogo, atendente, cliente, serviço externo | `02-stakeholders-glossario.md` §2.2 | ✅ |
-| Responsabilidades de cada ator (inclui “não visualiza senha”) | `02-stakeholders-glossario.md` §2.2 | ✅ |
+| Módulos: identidade, administração, psicólogos, clientes, agenda, atendimento, inovação | `DOSSIE-PsiConecta-AV3.pdf` §1.4 | ✅ |
+| Atores: administrador, psicólogo, atendente, cliente, serviço externo | `DOSSIE-PsiConecta-AV3.pdf` §2.2 | ✅ |
+| Responsabilidades de cada ator (inclui “não visualiza senha”) | `DOSSIE-PsiConecta-AV3.pdf` §2.2 | ✅ |
 
 ## 3. Seção 7 — artefatos obrigatórios de requisitos
 
 | Item do enunciado | Onde está | Status |
 |---|---|---|
-| Documento de visão, contexto, problema, objetivos, fronteiras e premissas | `01-contexto-e-escopo.md` | ✅ |
-| Glossário do domínio | `02-stakeholders-glossario.md` §2.3 | ✅ |
-| Mapa de stakeholders e atores | `02-stakeholders-glossario.md` §2.1–2.2 | ✅ |
-| RF-001…RF-017 | `03-requisitos-e-regras.md` §3.1 | ✅ |
-| RNF-001…RNF-012 | `03-requisitos-e-regras.md` §3.2 | ✅ |
-| RN-001…RN-018 | `03-requisitos-e-regras.md` §3.3 | ✅ |
+| Documento de visão, contexto, problema, objetivos, fronteiras e premissas | `DOSSIE-PsiConecta-AV3.pdf` | ✅ |
+| Glossário do domínio | `DOSSIE-PsiConecta-AV3.pdf` §2.3 | ✅ |
+| Mapa de stakeholders e atores | `DOSSIE-PsiConecta-AV3.pdf` §2.1–2.2 | ✅ |
+| RF-001…RF-017 | `DOSSIE-PsiConecta-AV3.pdf` §3.1 | ✅ |
+| RNF-001…RNF-012 | `DOSSIE-PsiConecta-AV3.pdf` §3.2 | ✅ |
+| RN-001…RN-018 | `DOSSIE-PsiConecta-AV3.pdf` §3.3 | ✅ |
 | Histórias de usuário | H-01…H-06 em §3.4 | ✅ |
 | Critérios de aceite verificáveis | CA-01.1…CA-06.3 em §3.4 | ✅ |
-| Matriz de rastreabilidade | `11-rastreabilidade.md` | ✅ |
+| Matriz de rastreabilidade | `DOSSIE-PsiConecta-AV3.pdf` | ✅ |
 
 ## 4. Seção 8 — diagramas e modelos obrigatórios
 
@@ -56,7 +56,7 @@ Legenda: ✅ atendido · ⚠️ parcial/depende de você
 |---|---|---|
 | Diagrama de contexto | `01-contexto.puml` | ✅ |
 | Diagrama de casos de uso (include/extend/generalização) | `02-casos-de-uso.puml` | ✅ |
-| Especificações textuais dos casos de uso | `04-casos-de-uso.md` (19 UCs) | ✅ |
+| Especificações textuais dos casos de uso | `DOSSIE-PsiConecta-AV3.pdf` (19 UCs) | ✅ |
 | Classes de domínio com visibilidade, tipos, multiplicidades, composição, agregação, herança | `03-classes-dominio.puml` | ✅ |
 | Diagrama de objetos | `04-objetos.puml` | ✅ |
 | Sequência em pelo menos 3 casos críticos | 4 diagramas `05-sequencia-*.puml` | ✅ |
@@ -67,8 +67,8 @@ Legenda: ✅ atendido · ⚠️ parcial/depende de você
 | Diagrama de componentes | `11-componentes.puml` | ✅ |
 | Diagrama de implantação | `12-implantacao.puml` | ✅ |
 | Modelo de persistência / DER | `13-der.puml` | ✅ |
-| Dicionário de dados | `08-persistencia.md` §8.2 | ✅ |
-| Matriz de rastreabilidade | `11-rastreabilidade.md` | ✅ |
+| Dicionário de dados | `DOSSIE-PsiConecta-AV3.pdf` §8.2 | ✅ |
+| Matriz de rastreabilidade | `DOSSIE-PsiConecta-AV3.pdf` | ✅ |
 
 **Validação:** os 16 arquivos `.puml` foram renderizados no servidor PlantUML — 16 OK, 0 erros de sintaxe.
 
@@ -76,7 +76,7 @@ Legenda: ✅ atendido · ⚠️ parcial/depende de você
 
 | Regra do enunciado | Onde está | Status |
 |---|---|---|
-| Ator definido no documento | `11-rastreabilidade.md` §11.5, regra 1 | ✅ |
+| Ator definido no documento | `DOSSIE-PsiConecta-AV3.pdf` §11.5, regra 1 | ✅ |
 | Caso de uso com requisito rastreável | §11.5, regra 2 e §11.4 | ✅ |
 | Conceitos dos UCs no domínio | §11.5, regra 3 | ✅ |
 | Classes com responsabilidade clara | §11.5, regra 4 | ✅ |
@@ -84,15 +84,15 @@ Legenda: ✅ atendido · ⚠️ parcial/depende de você
 | Estados com eventos, condições e ações | §11.5, regra 6 | ✅ |
 | Classe ↔ tabela explícita | §8.3 + §11.5, regra 7 | ✅ |
 | FKs/cardinalidades respeitam multiplicidades | §8.5, §8.7 + §11.5, regra 8 | ✅ |
-| Componentes/pacotes com dependências planadas | `07-arquitetura.md` + §11.5, regra 9 | ✅ |
-| Mudanças geram revisão | PR-06 em `10-processo-e-capacidade.md` | ✅ |
+| Componentes/pacotes com dependências planadas | `DOSSIE-PsiConecta-AV3.pdf` + §11.5, regra 9 | ✅ |
+| Mudanças geram revisão | PR-06 em `DOSSIE-PsiConecta-AV3.pdf` | ✅ |
 
 ## 6. Seção 10 — persistência e mapeamento
 
 | Item do enunciado | Onde está | Status |
 |---|---|---|
 | DER lógico com entidades, relacionamentos e cardinalidades | `13-der.puml` | ✅ |
-| Modelo relacional com tabelas, PK, FK, UNIQUE, NOT NULL e domínio | `08-persistencia.md` §8.1 + `ddl-mysql.sql` | ✅ |
+| Modelo relacional com tabelas, PK, FK, UNIQUE, NOT NULL e domínio | `DOSSIE-PsiConecta-AV3.pdf` §8.1 + `ddl-mysql.sql` | ✅ |
 | Dicionário de dados | §8.2 (20 tabelas) | ✅ |
 | Mapeamento classe ↔ tabela e atributo ↔ coluna | §8.3 | ✅ |
 | Estratégia para herança | §8.4 (TPT) | ✅ |
@@ -105,12 +105,12 @@ Legenda: ✅ atendido · ⚠️ parcial/depende de você
 
 | Item | Onde está | Status |
 |---|---|---|
-| Abstração, encapsulamento, coesão, baixo acoplamento, herança, polimorfismo, composição, SOLID | `05-modelo-de-dominio.md` §5.5 | ✅ |
-| ISO/IEC 9126-1:2001 como referência retirada | `09-qualidade-e-normas.md` §9.3 | ✅ |
+| Abstração, encapsulamento, coesão, baixo acoplamento, herança, polimorfismo, composição, SOLID | `DOSSIE-PsiConecta-AV3.pdf` §5.5 | ✅ |
+| ISO/IEC 9126-1:2001 como referência retirada | `DOSSIE-PsiConecta-AV3.pdf` §9.3 | ✅ |
 | ISO/IEC 25010:2023 aplicada | §9.1 (Q-01…Q-09) | ✅ |
 | ISO/IEC 25019:2023 aplicada | §9.2 | ✅ |
 | ISO/IEC 15504 como referência retirada | §9.3 + capítulo 10 | ✅ |
-| Família ISO/IEC 330xx aplicada | `10-processo-e-capacidade.md` | ✅ |
+| Família ISO/IEC 330xx aplicada | `DOSSIE-PsiConecta-AV3.pdf` | ✅ |
 | ISO/IEC/IEEE 12207:2026 aplicada | §10.2 | ✅ |
 | ISO/IEC/IEEE 29148:2018 aplicada | capítulos 3 e 11 | ✅ |
 | ISO/IEC/IEEE 42010:2022 aplicada | capítulo 7 | ✅ |
@@ -140,24 +140,24 @@ Legenda: ✅ atendido · ⚠️ parcial/depende de você
 
 | Entrega exigida | Onde está | Status |
 |---|---|---|
-| Dossiê de modelagem (documento único) | `DOSSIE-COMPLETO.md` + capítulos separados | ✅ |
+| Dossiê de modelagem (documento único) | `DOSSIE-PsiConecta-AV3.pdf` — 75 páginas, 16 diagramas | ✅ |
 | Arquivos editáveis e exportações legíveis | `.puml` (fonte nativa na ferramenta utilizada, PlantUML), `.sql` e `.svg` (exportações legíveis); instruções no README §2 | ✅ |
 | Persistência (DER, relacional, dicionário, mapeamento) | capítulo 8 + DDL | ✅ |
 | Qualidade e normas | capítulos 9 e 10 | ✅ |
-| Repositório com histórico, pastas e README | Publicado em https://github.com/GuiluisP/AV3-PsiConecta (branch `main`, 15 commits) | ✅ |
+| Repositório com histórico, pastas e README | Publicado em https://github.com/GuiluisP/AV3-PsiConecta (branch `main`, 20 commits) | ✅ |
 | Vídeo-pitch | `pitch/roteiro.md` e `pitch/slides.md` | ⚠️ |
 
 **Ajustes necessários nestes itens:**
 
 - **Arquivos editáveis — conferido:** o enunciado pede “fontes na ferramenta utilizada e exportações legíveis”, não um software específico. As fontes `.puml` são nativas do PlantUML e podem ser abertas em qualquer editor de texto e renderizadas no site gratuito do PlantUML; os `.svg` são as exportações. **Só seria necessário converter** se o professor exigir expressamente outra ferramenta (draw.io/StarUML/Enterprise Architect/Visio).
-- **Repositório:** o histórico existe localmente. Falta criar o remoto (GitHub/GitLab) e fazer `git push`.
+- **Repositório:** publicado em https://github.com/GuiluisP/AV3-PsiConecta (branch `main`), com histórico, pastas e README.
 - **Vídeo:** o roteiro e os slides estão prontos com falas dos cinco participantes ativos, mas o arquivo de vídeo precisa ser gravado.
 
 ## 11. Seção 16 — estrutura mínima do dossiê
 
 | Item | Onde está | Status |
 |---|---|---|
-| Capa, resumo e integrantes | `00-capa-e-resumo.md` | ✅ ⚠️ nomes |
+| Capa, resumo e integrantes | `DOSSIE-PsiConecta-AV3.pdf` (páginas 1 a 5) | ✅ |
 | Contexto, problema, escopo, premissas, restrições | capítulo 1 | ✅ |
 | Stakeholders, atores, glossário, requisitos, regras | capítulos 2 e 3 | ✅ |
 | Casos de uso e especificações | capítulo 4 | ✅ |
@@ -187,16 +187,16 @@ Legenda: ✅ atendido · ⚠️ parcial/depende de você
 
 | Item | Onde está | Status |
 |---|---|---|
-| 18. Evidências para todos os critérios de avaliação (5 + 5 pontos) | `11-rastreabilidade.md`, `09-qualidade-e-normas.md` §9.4, `checklist-final.md` | ✅ |
+| 18. Evidências para todos os critérios de avaliação (5 + 5 pontos) | `DOSSIE-PsiConecta-AV3.pdf` §11 e §9.4, `checklist-final.md` | ✅ |
 | 19. Relatório com função de cada integrante e atuação | `relatorio-equipe/funcoes-e-atuacao.md` | ✅ |
 | 19. Alunos não listados → nota zero | Tabela de declaração no relatório — 6 listados, 5 participantes e ausência do Aluno 2 registrada | ✅ |
 | 19. Entrega no prazo | Turma C — entrega em 01/12/2026 | ✅ |
 | 19. Grupo com mais de 6 alunos | 6 integrantes listados — exatamente no limite permitido | ✅ |
 | 20. Organização sugerida (6 etapas) | Relatório §2 | ✅ |
 | 21. Checklist final (12 itens) | `checklist-final.md` | ✅ |
-| 22. Questão norteadora | Capa e `01-contexto-e-escopo.md` §1.2 | ✅ |
-| 23. Resultado esperado | `12-conclusao-e-referencias.md` §12.1 | ✅ |
-| 24. Referências normativas essenciais | §12.4 e §9.3 | ✅ |
+| 22. Questão norteadora | Capa e `DOSSIE-PsiConecta-AV3.pdf` §1.2 | ✅ |
+| 23. Resultado esperado | `DOSSIE-PsiConecta-AV3.pdf` §12.1 | ✅ |
+| 24. Referências normativas essenciais | `DOSSIE-PsiConecta-AV3.pdf` §12.4 e §9.3 | ✅ |
 
 ## 14. Lista final de pendências (dependem de você)
 
