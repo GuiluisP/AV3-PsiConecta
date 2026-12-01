@@ -59,17 +59,7 @@ A ferramenta utilizada para os diagramas foi **PlantUML**. Portanto, atendemos l
 
 > Se a mudança alterar requisitos, classes ou tabelas, revise também a matriz de rastreabilidade (`DOSSIE-PsiConecta-AV3.pdf` §11) para manter zero órfãos. Nunca edite o PNG/SVG diretamente: a fonte é sempre o `.puml`.
 
-## 3. Antes de entregar
-
-1. Confira nomes e matrículas na capa do `DOSSIE-PsiConecta-AV3.pdf`, no `relatorio-equipe/funcoes-e-atuacao.md`, no `pitch/roteiro.md` e no `pitch/slides.md`; falta apenas a matrícula de Guilherme Santana (não participante).
-2. Confirme na capa: **Turma C**, professor **CELSO BARRETO** e entrega em **01/12/2026**.
-3. Preencha as **assinaturas** na declaração de participação do relatório de equipe.
-4. Grave o vídeo de **5:00** com os 5 participantes ativos (mínimo exigido: 2) e salve em `pitch/psiconecta-pitch.mp4`.
-5. Repositório já publicado em **https://github.com/GuiluisP/AV3-PsiConecta** (branch `main`) — nenhuma ação necessária.
-6. Confira as exportações legíveis em `diagramas/exportados/`; elas já estão ao lado das fontes `.puml`.
-7. Envie o ZIP final (`AV3-PsiConecta-entrega.zip`) para o Drive ou para a plataforma de entrega.
-
-## 4. Convenção de identificadores
+## 3. Convenção de identificadores
 
 | Prefixo | Significado | Exemplo |
 |---|---|---|
