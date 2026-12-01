@@ -35,7 +35,10 @@ Marque cada item após conferir a evidência. Todos os itens abaixo estão atend
 ## Antes de fechar o pacote
 
 - [ ] Substituir `[Aluno 1]` … `[Aluno 6]` pelos nomes reais (capa, relatório, roteiro, slides e README).
-- [ ] Preencher turma, professor e data de entrega na capa.
-- [ ] Gravar o vídeo com os dois falantes e exportar os slides.
-- [ ] Publicar o repositório com commits por etapa e README.
-- [ ] Anexar os `.svg` exportados ao dossiê ou mantê-los ao lado das fontes.
+- [ ] Preencher turma, professor(a) e data de entrega na capa.
+- [ ] Preencher nome, matrícula e assinatura na declaração do relatório de equipe.
+- [ ] Gravar o vídeo de **5:00** com os 6 integrantes (mínimo exigido: 2) e salvar em `pitch/psiconecta-pitch.mp4`.
+- [ ] (Opcional) Exportar os slides para PDF/PPTX para apoiar a gravação.
+- [ ] Publicar o repositório com commits por etapa e README (branch local: `master`).
+- [x] Manter os `.svg` exportados ao lado das fontes — já estão em `diagramas/exportados/`.
+- [ ] Enviar o ZIP final (`AV3-PsiConecta-entrega.zip`) para o Drive/plataforma.

@@ -70,11 +70,13 @@ A ferramenta utilizada para os diagramas foi **PlantUML**. Portanto, atendemos l
 
 ## 3. Antes de entregar
 
-1. Substitua `[Aluno 1]` … `[Aluno 6]` pelos nomes reais em `dossie/00-capa-e-resumo.md`, `relatorio-equipe/funcoes-e-atuacao.md`, `pitch/roteiro.md`, `pitch/slides.md` e neste README.
-2. Confirme a turma, o professor e a data no resumo.
-3. Grave o vídeo com **pelo menos dois alunos falando**, usando `pitch/roteiro.md` e `pitch/slides.md`.
-4. Publique esta pasta em um repositório (pastas organizadas + README + histórico de versões), conforme o item 15 do enunciado.
-5. Anexe as exportações legíveis dos diagramas ao dossiê ou referencie os `.svg`.
+1. Substitua `[Aluno 1]` … `[Aluno 6]` pelos nomes e matrículas em `dossie/00-capa-e-resumo.md`, `relatorio-equipe/funcoes-e-atuacao.md`, `pitch/roteiro.md`, `pitch/slides.md` e neste README.
+2. Preencha **turma, professor(a) e data de entrega** na capa do dossiê.
+3. Preencha **nome, matrícula e assinatura** na declaração de participação do relatório de equipe.
+4. Grave o vídeo de **5:00** com os 6 integrantes (mínimo exigido: 2) e salve em `pitch/psiconecta-pitch.mp4`.
+5. Publique esta pasta em um repositório (pastas organizadas + README + histórico de versões), conforme o item 15 do enunciado. O branch local é `master`.
+6. Confira as exportações legíveis em `diagramas/exportados/`; elas já estão ao lado das fontes `.puml`.
+7. Envie o ZIP final (`AV3-PsiConecta-entrega.zip`) para o Drive ou para a plataforma de entrega.
 
 ## 4. Convenção de identificadores
 

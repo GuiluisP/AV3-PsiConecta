@@ -2,7 +2,7 @@
 
 **Pergunta respondida:** “tudo o que o trabalho pede está aqui?”
 
-**Resumo:** todo o conteúdo **documentável e modelável** está presente. Restam **4 pendências que dependem de você**, porque não podem ser produzidas por este pacote: gravação real do vídeo, nomes/matrículas reais, publicação do repositório remoto e preenchimento de turma/professor/prazo.
+**Resumo:** todo o conteúdo **documentável e modelável** está presente. Restam **5 pendências que dependem de você**, porque não podem ser produzidas por este pacote: gravação real do vídeo, nomes/matrículas reais, publicação do repositório remoto, preenchimento de turma/professor/prazo e envio final do ZIP/Drive.
 
 Legenda: ✅ atendido · ⚠️ parcial/depende de você
 
@@ -144,7 +144,7 @@ Legenda: ✅ atendido · ⚠️ parcial/depende de você
 | Arquivos editáveis e exportações legíveis | `.puml` (fonte nativa na ferramenta utilizada, PlantUML), `.sql` e `.svg` (exportações legíveis); instruções no README §2 | ✅ |
 | Persistência (DER, relacional, dicionário, mapeamento) | capítulo 8 + DDL | ✅ |
 | Qualidade e normas | capítulos 9 e 10 | ✅ |
-| Repositório com histórico, pastas e README | Git local com 1 commit, pastas e README | ⚠️ |
+| Repositório com histórico, pastas e README | Git local com commits por etapa, pastas e README | ⚠️ |
 | Vídeo-pitch | `pitch/roteiro.md` e `pitch/slides.md` | ⚠️ |
 
 **Ajustes necessários nestes itens:**
@@ -174,14 +174,14 @@ Legenda: ✅ atendido · ⚠️ parcial/depende de você
 
 | Parte esperada | Onde está no roteiro/slides | Status do texto |
 |---|---|---|
-| Abertura (nome, integrantes, problema) | 0:00–0:45 / slide 1 | ✅ |
-| Contexto (usuários e necessidade) | 0:45–1:45 / slide 2 | ✅ |
-| Solução e inovação | 1:45–2:45 / slide 3 | ✅ |
-| Modelagem (UC, classes, sequência, estados, arquitetura, persistência) | 2:45–4:45 / slides 4–7 | ✅ |
-| Qualidade (normas, rastreabilidade, critérios) | 4:45–5:45 / slides 8–9 | ✅ |
-| Decisões e justificativas | 5:45–6:45 / slide 10 | ✅ |
-| Encerramento (valor, limitações, próximos passos) | 6:45–7:40 / slide 11 | ✅ |
-| Pelo menos dois alunos falando | Roteiro com falas dos 6 integrantes; [Aluno 1] e [Aluno 2] como falantes principais | ⚠️ grave |
+| Abertura (nome, integrantes, problema) | 0:00–0:25 / slide 1 | ✅ |
+| Contexto (usuários e necessidade) | 0:25–0:55 / slide 2 | ✅ |
+| Solução e inovação | 0:55–1:30 / slide 3 | ✅ |
+| Modelagem (UC, classes, sequência, estados, arquitetura, persistência) | 1:30–2:50 / slides 4–7 | ✅ |
+| Qualidade (normas, rastreabilidade, critérios) | 2:50–3:30 / slide 8 | ✅ |
+| Decisões e justificativas | 3:30–4:05 / slide 9 | ✅ |
+| Encerramento (valor, limitações, próximos passos) | 4:05–5:00 / slide 10 | ✅ |
+| Pelo menos dois alunos falando | Roteiro com falas dos 6 integrantes (mínimo exigido: 2) | ✅ no roteiro; ⚠️ falta gravar |
 
 ## 13. Seções 18 a 24 — avaliação, condições, organização, checklist e referências
 
@@ -202,10 +202,11 @@ Legenda: ✅ atendido · ⚠️ parcial/depende de você
 
 | # | Pendência | Arquivos afetados | Como resolver |
 |---|---|---|---|
-| 1 | Gravar o vídeo com pelo menos dois alunos | `pitch/roteiro.md`, `pitch/slides.md` | Gravar seguindo o roteiro e salvar o MP4 na pasta `pitch/` |
+| 1 | Gravar o vídeo de 5:00 com os 6 integrantes (mínimo exigido: 2) | `pitch/roteiro.md`, `pitch/slides.md` | Gravar seguindo o roteiro e salvar o MP4 em `pitch/psiconecta-pitch.mp4` |
 | 2 | Substituir `[Aluno 1]` … `[Aluno 6]` por nomes e matrículas | capa, relatório, roteiro, slides, README | Buscar e substituir os marcadores |
-| 3 | Publicar o repositório remoto | `.git` local + `README.md` | `git remote add origin <URL>` e `git push -u origin main` |
-| 4 | Preencher turma, professor e data de entrega | `00-capa-e-resumo.md` e `DOSSIE-COMPLETO.md` | Editar a tabela da capa e rodar o script de consolidação |
+| 3 | Publicar o repositório remoto | `.git` local + `README.md` | `git remote add origin <URL>` e `git push -u origin master` (o branch local é `master`) |
+| 4 | Preencher turma, professor e data de entrega | `00-capa-e-resumo.md` e `DOSSIE-COMPLETO.md` | Editar as linhas `Turma`, `Professor(a)` e `Data de entrega` na capa |
 | 5 | Confirmar se o professor exige outra ferramenta além do PlantUML | `diagramas/plantuml/` | Se ele pedir draw.io/StarUML/Visio, converter os `.puml` para o formato pedido; caso contrário, nada a fazer |
+| 6 | Enviar o ZIP/PDF final para o Drive ou plataforma | `AV3-PsiConecta-entrega.zip`, `pitch/roteiro-pitch.pdf` | Upload manual (o Drive não está sincronizado nesta máquina) |
 
 **Conclusão da auditoria:** nada do que é competência da modelagem e da documentação ficou de fora. As pendências são exclusivamente de execução humana/publicação.
