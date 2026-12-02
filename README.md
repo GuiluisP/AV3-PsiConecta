@@ -91,3 +91,5 @@ A ferramenta usada é **PlantUML**. Cada tipo de diagrama fica na sua pasta em `
 | Theo Tavares Argolo | 2250105092 | Segurança, inovação e ética |
 
 Detalhamento por etapa em [`09-relatorio-equipe/`](09-relatorio-equipe/).
+
+Vídeo Pitch  https://youtu.be/_uTwiEjdXjg
