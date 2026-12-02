@@ -38,7 +38,7 @@
 
 **[A2]:** “Identificamos seis atores: administrador, psicólogo, atendente, cliente/paciente, comitê de ética como destinatário autorizado e serviço externo de notificação. Os quatro atores internos compartilham autenticação, por isso os generalizamos em vez de desenhar quatro vezes o mesmo usuário.”
 
-**[TELA]** Abrir `diagramas/exportados/01-contexto.svg` e apontar a fronteira.
+**[TELA]** Abrir `03-uml/contexto/01-contexto.svg` e apontar a fronteira.
 
 **[A1]:** “A fronteira foi deliberada: prontuário clínico de terceiros e instrumentos psicológicos validados ficaram **fora**. Dentro ficaram identidade, administração, agenda, atendimento conceitual e a triagem. Delimitar evita que o modelo cresça sem propósito.”
 
@@ -54,7 +54,7 @@
 
 **[A6]:** “A inovação é a **triagem de risco com consentimento**. Durante o atendimento registramos sinais, classificamos em baixo, moderado ou alto e criamos um plano de segurança. O ponto sensível vem depois: só encaminhamos a notificação se o consentimento estiver **ativo e vigente**. Se o consentimento for revogado, o encaminhamento é bloqueado, mas a triagem continua registrada e auditada.”
 
-**[TELA]** Abrir `diagramas/exportados/04-objetos.svg` e apontar `tri1`, `cons1` e `not1`.
+**[TELA]** Abrir `03-uml/objetos/04-objetos.svg` e apontar `tri1`, `cons1` e `not1`.
 
 ---
 
@@ -128,7 +128,7 @@
 
 **[A5]:** “Registramos oito processos, de planejamento a lições aprendidas, com objetivo, atividades, produto, evidência e melhoria. Cinco deles estão no nível 3 da escala 330xx e três no nível 2. Cada um dos seis integrantes tem função e atuação por etapa no relatório — ninguém ficou de fora.”
 
-**[TELA]** Mostrar `relatorio-equipe/funcoes-e-atuacao.md` rapidamente.
+**[TELA]** Mostrar `09-relatorio-equipe/funcoes-e-atuacao.md` rapidamente.
 
 ---
 
@@ -153,5 +153,5 @@
 - **Voz:** falas curtas e alternadas; quem não fala opera a tela ou aponta o artefato no momento certo.
 - **Áudio:** ambiente silencioso; microfone externo se disponível; evitar ler diretamente o dossiê.
 - **Imagem:** SVG em tela cheia, com 2 a 3 segundos de zoom antes de apontar um elemento.
-- **Arquivo final:** `pitch/psiconecta-pitch.mp4` (ou formato aceito pelo professor), anexo ao repositório.
+- **Arquivo final:** `08-pitch/psiconecta-pitch.mp4` (ou formato aceito pelo professor), anexo ao repositório.
 - **Coerência:** se alterar qualquer afirmação do vídeo, revisar a matriz em `dossie/11-rastreabilidade.md`.

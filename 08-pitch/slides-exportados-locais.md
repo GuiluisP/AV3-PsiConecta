@@ -28,7 +28,7 @@ Guilherme Luis Paixão Costa · Cláudio Correa · Glebson S. Dos S Júnior · T
 - Dentro: identidade, agenda, atendimento conceitual, triagem
 - Ética: apenas sinais categóricos
 
-![Contexto](../diagramas/exportados/01-contexto.svg)
+![Contexto](../03-uml/contexto/01-contexto.svg)
 
 ---
 
@@ -44,7 +44,7 @@ Interface → Aplicação → Domínio → Infraestrutura · Segurança transver
 - envio só com consentimento ativo e vigente
 - revogação bloqueia o envio, mas preserva a triagem e a auditoria
 
-![Objetos](../diagramas/exportados/04-objetos.svg)
+![Objetos](../03-uml/objetos/04-objetos.svg)
 
 ---
 
@@ -58,7 +58,7 @@ Interface → Aplicação → Domínio → Infraestrutura · Segurança transver
 - `UC-012` **include** `UC-019` (consentimento)
 - `UC-014` **extend** `UC-012` (risco alto + consentimento)
 
-![Casos de uso](../diagramas/exportados/02-casos-de-uso.svg)
+![Casos de uso](../03-uml/casos-de-uso/02-casos-de-uso.svg)
 
 ---
 
@@ -73,7 +73,7 @@ Interface → Aplicação → Domínio → Infraestrutura · Segurança transver
 - Agregação: Perfil o– Permissão
 - `INotificador`: e-mail, SMS, push
 
-![Classes](../diagramas/exportados/03-classes-dominio.svg)
+![Classes](../03-uml/classes/03-classes-dominio.svg)
 
 ---
 
@@ -86,7 +86,7 @@ Interface → Aplicação → Domínio → Infraestrutura · Segurança transver
 - Agendamento: 6 estados com evento, guarda e ação
 - Pacotes sem ciclos; API `/api/v1`
 
-![Sequência](../diagramas/exportados/05-sequencia-triagem.svg)
+![Sequência](../03-uml/sequencias/05-sequencia-triagem.svg)
 
 ---
 
@@ -101,7 +101,7 @@ Interface → Aplicação → Domínio → Infraestrutura · Segurança transver
 - Um vínculo ativo por cliente: coluna gerada + índice único
 - Auditoria append-only por 5 anos
 
-![DER](../diagramas/exportados/13-der.svg)
+![DER](../04-persistencia/der/13-der.svg)
 
 ---
 
