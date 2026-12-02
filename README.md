@@ -28,15 +28,15 @@ O repositório é organizado em **fases numeradas**; cada fase tem o seu `README
 
 | Fase | Pasta | Situação |
 |---|---|---|
-| 1. Planejamento e conferência | `01-planejamento/` | ✅ checklist e auditoria concluídos |
-| 2. Requisitos | `02-requisitos/` | ✅ 17 RF, 12 RNF, 18 RN, 18 CA, 19 UC (dossiê §2–§4) |
-| 3. Modelagem UML | `03-uml/` | ✅ 15 diagramas UML com fonte e exportação |
-| 4. Persistência | `04-persistencia/` | ✅ DER + DDL MySQL 8 |
-| 5. Qualidade e normas | `05-qualidade/` | ✅ plano ISO/IEC 25010 (dossiê §9–§10) |
-| 6. Rastreabilidade | `06-rastreabilidade/` | ✅ 20 tabelas, zero órfãos (dossiê §11) |
-| 7. Dossiê | `07-dossie/` | ✅ PDF de 75 páginas, 16 figuras vetoriais |
-| 8. Pitch | `08-pitch/` | ⚠️ roteiro e slides prontos; vídeo não gravado |
-| 9. Relatório de equipe | `09-relatorio-equipe/` | ⚠️ documento pronto; assinaturas pendentes |
+| 1. Planejamento e conferência | `01-planejamento/` |  checklist e auditoria concluídos |
+| 2. Requisitos | `02-requisitos/` |  17 RF, 12 RNF, 18 RN, 18 CA, 19 UC (dossiê §2–§4) |
+| 3. Modelagem UML | `03-uml/` |  15 diagramas UML com fonte e exportação |
+| 4. Persistência | `04-persistencia/` |  DER + DDL MySQL 8 |
+| 5. Qualidade e normas | `05-qualidade/` |  plano ISO/IEC 25010 (dossiê §9–§10) |
+| 6. Rastreabilidade | `06-rastreabilidade/` |  20 tabelas, zero órfãos (dossiê §11) |
+| 7. Dossiê | `07-dossie/` |  PDF de 75 páginas, 16 figuras vetoriais |
+| 8. Pitch | `08-pitch/` |  Roteiro e Vídeo Pronto|
+| 9. Relatório de equipe | `09-relatorio-equipe/` |  documento prontos |
 
 ## Onde está cada coisa
 
